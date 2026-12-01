@@ -106,7 +106,7 @@ export const modelThumbnails: Record<string, { image: string; source: string }> 
   },
   "mcipcb9": {
     "image": "/assets/products/thumbnails/mcipcb9.webp",
-    "source": "/assets/products/industrial/b-series/mcipcb9/images/main-transparent.png"
+    "source": "/assets/products/industrial/reviewed/mcipcb9/front.webp"
   },
   "mcipc1": {
     "image": "/assets/products/thumbnails/mcipc1.webp",
@@ -213,8 +213,8 @@ export const modelThumbnails: Record<string, { image: string; source: string }> 
     "source": "/assets/products/industrial/merged/mcipcb15/front.webp"
   },
   "mcipcb16": {
-    "image": "/assets/products/thumbnails/mcipcb16.webp",
-    "source": "/assets/products/industrial/merged/mcipcb16/front.webp"
+    "image": "/assets/products/thumbnails/mcipcb9.webp",
+    "source": "/assets/products/industrial/reviewed/mcipcb9/front.webp"
   },
   "mcsrp1": {
     "image": "/assets/products/thumbnails/mcsrp1.webp",
@@ -253,8 +253,8 @@ export const modelThumbnails: Record<string, { image: string; source: string }> 
     "source": "/assets/products/firewall/ver2/mc30w/front.webp"
   },
   "mcsrg31f": {
-    "image": "/assets/products/thumbnails/mcsrg31f.webp",
-    "source": "/assets/products/firewall/quad-port-series/mcsrg31f/images/main-square.png"
+    "image": "/assets/products/thumbnails/mcsrg2.webp",
+    "source": "/assets/products/firewall/reviewed/mcsrg2/front.webp"
   },
   "mcsrh30x": {
     "image": "/assets/products/thumbnails/mcsrh30x.webp",
@@ -418,7 +418,7 @@ export const modelThumbnails: Record<string, { image: string; source: string }> 
   },
   "mcipca2": {
     "image": "/assets/products/thumbnails/mcipca2.webp",
-    "source": "/assets/products/industrial/a-series/mcipca2/images/main-square-srgb.jpg"
+    "source": "/assets/products/industrial/reviewed/mcipca2/front.webp"
   },
   "mcipc9": {
     "image": "/assets/products/thumbnails/mcipc9.webp",
@@ -531,5 +531,13 @@ export const modelThumbnails: Record<string, { image: string; source: string }> 
   "mcnucm1": {
     "image": "/assets/products/thumbnails/mcdpc-s1.webp",
     "source": "/assets/products/commercial/dpc/mcdpc-s1/front.webp"
+  },
+  "mcsrg1": {
+    "image": "/assets/products/thumbnails/mcsrg1.webp",
+    "source": "/assets/products/firewall/reviewed/mcsrg1/front.webp"
+  },
+  "mcsrg2": {
+    "image": "/assets/products/thumbnails/mcsrg2.webp",
+    "source": "/assets/products/firewall/reviewed/mcsrg2/front.webp"
   }
 };

@@ -31,7 +31,7 @@ export type SearchEntry = {
   matchedSpecs?: string[];
 };
 
-const curatedIndustrialSearchIds = new Set(['mcipca2', 'mcipc9', 'mctpc-1506e', 'mcipcb12', 'mcipcd3']);
+const curatedIndustrialSearchIds = new Set([ 'mcipc9', 'mctpc-1506e', 'mcipcb12', 'mcipcd3']);
 const catalogIndustrialSearchEntries: SearchEntry[] = industrialCatalog
   .filter((item) => !curatedIndustrialSearchIds.has(item.id))
   .flatMap((item): SearchEntry[] => [{
@@ -115,14 +115,6 @@ const baseSearchIndex: SearchEntry[] = [
   ...catalogIndustrialSearchEntries,
   ...catalogFirewallSearchEntries,
   ...catalogCommercialSearchEntries,
-  {
-    title: 'MCIPCA2',
-    description: 'Compact A-series industrial Mini PC with one RS232 COM port and four Intel Gigabit LAN ports.',
-    href: '/products/industrial-mini-pc/mcipca2',
-    type: 'product',
-    keywords: ['industrial mini pc', 'a series', 'single com', 'four lan', 'gateway', 'j4125'],
-    image: '/assets/products/industrial/a-series/mcipca2/images/main-square-srgb.jpg',
-  },
   {
     title: 'MCIPC9',
     description: 'C-series industrial Mini PC with Intel Core Ultra, six DB9 COM ports, dual Intel LAN, and wide-voltage input.',

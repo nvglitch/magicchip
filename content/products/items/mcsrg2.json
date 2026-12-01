@@ -1,0 +1,710 @@
+{
+  "id": "mcsrg2",
+  "name": "MCSRG2",
+  "category": "firewall-mini-pc",
+  "series": "4L",
+  "published": true,
+  "image": "/assets/products/firewall/reviewed/mcsrg2/front.webp",
+  "images": [
+    "/assets/products/firewall/reviewed/mcsrg2/front.webp"
+  ],
+  "galleryImages": [
+    "/assets/products/firewall/reviewed/mcsrg2/front.webp",
+    "/assets/products/firewall/reviewed/mcsrg2/rear.webp"
+  ],
+  "operatingRange": "0°C to +60°C",
+  "tagline": "Intel Core network appliance with four 2.5GbE ports",
+  "description": "MCSRG2 offers 11th, 12th or 13th Gen Intel Core i3/i5/i7 options, two DDR4-3200 SO-DIMM slots supporting up to 64 GB and four Intel i226 2.5GbE ports. M.2 2280 NVMe, SATA for a 2.5-inch drive, HDMI, DisplayPort and an RJ45 console support network appliance configurations in a 178 × 126 × 56 mm enclosure.",
+  "highlights": [
+    "Intel Core i3 / i5 / i7",
+    "4 × Intel i226 2.5GbE",
+    "DDR4-3200 · 64 GB",
+    "178 × 126 × 56 mm"
+  ],
+  "specs": [
+    {
+      "label": "Model",
+      "value": "MCSRG2"
+    },
+    {
+      "label": "CPU",
+      "value": "11th / 12th / 13th Gen Intel Core i3 / i5 / i7"
+    },
+    {
+      "label": "Memory",
+      "value": "2 × DDR4-3200 SO-DIMM, up to 64 GB"
+    },
+    {
+      "label": "Graphics",
+      "value": "Intel UHD Graphics"
+    },
+    {
+      "label": "Network",
+      "value": "4 × Intel i226 2.5GbE RJ45"
+    },
+    {
+      "label": "Display",
+      "value": "1 × HDMI + 1 × DisplayPort"
+    },
+    {
+      "label": "USB",
+      "value": "4 × USB 3.0"
+    },
+    {
+      "label": "Storage",
+      "value": "1 × M.2 2280 NVMe + 1 × SATA 6 Gb/s for 2.5-inch HDD/SSD"
+    },
+    {
+      "label": "Expansion",
+      "value": "1 × Mini PCIe for optional Wi-Fi / Bluetooth / 4G; 1 × SIM"
+    },
+    {
+      "label": "Power",
+      "value": "12 V DC, 7 / 10 A; 5.5 × 2.5 mm"
+    },
+    {
+      "label": "Dimensions",
+      "value": "178 × 126 × 56 mm"
+    },
+    {
+      "label": "Material",
+      "value": "Aluminum alloy"
+    },
+    {
+      "label": "BIOS",
+      "value": "AMI EFI BIOS"
+    },
+    {
+      "label": "Power-on features",
+      "value": "AC power-on, scheduled power-on, Wake-on-LAN, PXE boot and watchdog"
+    },
+    {
+      "label": "TDP",
+      "value": "Depends on CPU"
+    },
+    {
+      "label": "System",
+      "value": "Windows 10 / Windows 11 / Linux"
+    },
+    {
+      "label": "Operating Environment",
+      "value": "0 to +60 °C; 10–90% RH, non-condensing"
+    },
+    {
+      "label": "Front I/O",
+      "value": "4 × RJ45 LAN; RJ45 console; DC input; power/HDD LEDs"
+    },
+    {
+      "label": "Rear I/O",
+      "value": "4 × USB 3.0; HDMI with audio; DisplayPort; power button; SIM slot"
+    },
+    {
+      "label": "Internal I/O",
+      "value": "2 × DDR4 SO-DIMM; Mini PCIe; M.2 2280 NVMe; SATA 6 Gb/s; SIM"
+    }
+  ],
+  "galleryCards": [
+    {
+      "image": "/assets/products/firewall/reviewed/mcsrg2/front.webp",
+      "title": "MCSRG2 · front panel"
+    },
+    {
+      "image": "/assets/products/firewall/reviewed/mcsrg2/rear.webp",
+      "title": "MCSRG2 · rear panel"
+    }
+  ],
+  "specificationHeading": "MCSRG2 hardware specifications",
+  "featureHeading": "Hardware and connections",
+  "advantageSummary": "Intel Core network appliance with four 2.5GbE ports",
+  "features": [
+    {
+      "icon": "Cpu",
+      "title": "CPU",
+      "description": "11th / 12th / 13th Gen Intel Core i3 / i5 / i7"
+    },
+    {
+      "icon": "Network",
+      "title": "Network",
+      "description": "4 × Intel i226 2.5GbE RJ45"
+    },
+    {
+      "icon": "HardDrive",
+      "title": "Storage",
+      "description": "1 × M.2 2280 NVMe + 1 × SATA 6 Gb/s for 2.5-inch HDD/SSD"
+    }
+  ],
+  "translations": {
+    "de": {
+      "tagline": "Intel-Core-Netzwerkgerät mit vier 2,5GbE-Ports",
+      "description": "MCSRG2 bietet Intel Core i3/i5/i7 der 11., 12. oder 13. Generation, zwei DDR4-3200-SO-DIMM-Steckplätze für bis zu 64 GB und vier Intel-i226-2,5GbE-Ports. M.2-2280-NVMe, SATA für ein 2,5-Zoll-Laufwerk, HDMI, DisplayPort und eine RJ45-Konsole unterstützen Netzwerkkonfigurationen im 178 × 126 × 56 mm großen Gehäuse.",
+      "highlights": [
+        "Intel Core i3 / i5 / i7",
+        "4 × Intel i226 2.5GbE",
+        "DDR4-3200 · 64 GB",
+        "178 × 126 × 56 mm"
+      ],
+      "specs": [
+        {
+          "label": "Modell",
+          "value": "MCSRG2"
+        },
+        {
+          "label": "Prozessor",
+          "value": "Intel Core i3 / i5 / i7 der 11. / 12. / 13. Generation"
+        },
+        {
+          "label": "Arbeitsspeicher",
+          "value": "2 × DDR4-3200 SO-DIMM, bis zu 64 GB"
+        },
+        {
+          "label": "Grafik",
+          "value": "Intel UHD Graphics"
+        },
+        {
+          "label": "Netzwerk",
+          "value": "4 × Intel i226 2.5GbE RJ45"
+        },
+        {
+          "label": "Bildausgabe",
+          "value": "1 × HDMI + 1 × DisplayPort"
+        },
+        {
+          "label": "USB",
+          "value": "4 × USB 3.0"
+        },
+        {
+          "label": "Massenspeicher",
+          "value": "1 × M.2 2280 NVMe + 1 × SATA 6 Gbit/s für 2,5-Zoll-HDD/SSD"
+        },
+        {
+          "label": "Erweiterung",
+          "value": "1 × Mini PCIe für optionale WLAN-/Bluetooth-/4G-Module; 1 × SIM"
+        },
+        {
+          "label": "Stromversorgung",
+          "value": "12 V DC, 7 / 10 A; 5.5 × 2.5 mm"
+        },
+        {
+          "label": "Abmessungen",
+          "value": "178 × 126 × 56 mm"
+        },
+        {
+          "label": "Material",
+          "value": "Aluminiumlegierung"
+        },
+        {
+          "label": "BIOS",
+          "value": "AMI EFI BIOS"
+        },
+        {
+          "label": "Einschaltfunktionen",
+          "value": "Einschalten bei Stromzufuhr, zeitgesteuertes Einschalten, Wake-on-LAN, PXE-Boot und Watchdog"
+        },
+        {
+          "label": "TDP",
+          "value": "Abhängig vom Prozessor"
+        },
+        {
+          "label": "Betriebssystem",
+          "value": "Windows 10 / Windows 11 / Linux"
+        },
+        {
+          "label": "Betriebsbedingungen",
+          "value": "0 bis +60 °C; 10–90 % relative Luftfeuchtigkeit, nicht kondensierend"
+        },
+        {
+          "label": "Frontanschlüsse",
+          "value": "4 × RJ45 LAN; RJ45-Konsole; DC-Eingang; Betriebs-/HDD-LEDs"
+        },
+        {
+          "label": "Rückseitige Anschlüsse",
+          "value": "4 × USB 3.0; HDMI mit Audio; DisplayPort; Ein-/Ausschalter; SIM-Steckplatz"
+        },
+        {
+          "label": "Interne Anschlüsse",
+          "value": "2 × DDR4 SO-DIMM; Mini PCIe; M.2 2280 NVMe; SATA 6 Gb/s; SIM"
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrg2/front.webp",
+          "title": "MCSRG2 · Vorderseite"
+        },
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrg2/rear.webp",
+          "title": "MCSRG2 · Rückseite"
+        }
+      ],
+      "specificationHeading": "Technische Daten des MCSRG2",
+      "featureHeading": "Hardware und Anschlüsse",
+      "advantageSummary": "Intel-Core-Netzwerkgerät mit vier 2,5GbE-Ports",
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Prozessor",
+          "description": "Intel Core i3 / i5 / i7 der 11. / 12. / 13. Generation"
+        },
+        {
+          "icon": "Network",
+          "title": "Netzwerk",
+          "description": "4 × Intel i226 2.5GbE RJ45"
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Massenspeicher",
+          "description": "1 × M.2 2280 NVMe + 1 × SATA 6 Gbit/s für 2,5-Zoll-HDD/SSD"
+        }
+      ]
+    },
+    "fr": {
+      "tagline": "Appliance réseau Intel Core avec quatre ports 2,5GbE",
+      "description": "MCSRG2 propose Intel Core i3/i5/i7 de 11e, 12e ou 13e génération, deux emplacements SO-DIMM DDR4-3200 jusqu’à 64 Go et quatre ports Intel i226 2,5GbE. M.2 2280 NVMe, SATA pour disque 2,5 pouces, HDMI, DisplayPort et console RJ45 équipent un boîtier de 178 × 126 × 56 mm pour les configurations réseau.",
+      "highlights": [
+        "Intel Core i3 / i5 / i7",
+        "4 × Intel i226 2.5GbE",
+        "DDR4-3200 · 64 GB",
+        "178 × 126 × 56 mm"
+      ],
+      "specs": [
+        {
+          "label": "Modèle",
+          "value": "MCSRG2"
+        },
+        {
+          "label": "Processeur",
+          "value": "Intel Core i3 / i5 / i7 de 11e / 12e / 13e génération"
+        },
+        {
+          "label": "Mémoire",
+          "value": "2 × SO-DIMM DDR4-3200, jusqu’à 64 Go"
+        },
+        {
+          "label": "Graphiques",
+          "value": "Intel UHD Graphics"
+        },
+        {
+          "label": "Réseau",
+          "value": "4 × Intel i226 2.5GbE RJ45"
+        },
+        {
+          "label": "Affichage",
+          "value": "1 × HDMI + 1 × DisplayPort"
+        },
+        {
+          "label": "USB",
+          "value": "4 × USB 3.0"
+        },
+        {
+          "label": "Stockage",
+          "value": "1 × M.2 2280 NVMe + 1 × SATA 6 Gbit/s pour HDD/SSD 2,5 pouces"
+        },
+        {
+          "label": "Extension",
+          "value": "1 × Mini PCIe pour Wi-Fi / Bluetooth / 4G en option ; 1 × SIM"
+        },
+        {
+          "label": "Alimentation",
+          "value": "12 V DC, 7 / 10 A; 5.5 × 2.5 mm"
+        },
+        {
+          "label": "Dimensions",
+          "value": "178 × 126 × 56 mm"
+        },
+        {
+          "label": "Matériau",
+          "value": "Alliage d’aluminium"
+        },
+        {
+          "label": "BIOS",
+          "value": "AMI EFI BIOS"
+        },
+        {
+          "label": "Fonctions de démarrage",
+          "value": "Démarrage à la mise sous tension, démarrage programmé, Wake-on-LAN, démarrage PXE et chien de garde"
+        },
+        {
+          "label": "TDP",
+          "value": "Selon le processeur"
+        },
+        {
+          "label": "Système",
+          "value": "Windows 10 / Windows 11 / Linux"
+        },
+        {
+          "label": "Conditions de fonctionnement",
+          "value": "0 à +60 °C ; 10–90 % HR, sans condensation"
+        },
+        {
+          "label": "Connectique avant",
+          "value": "4 × RJ45 LAN ; console RJ45 ; entrée CC ; voyants alimentation/HDD"
+        },
+        {
+          "label": "Connectique arrière",
+          "value": "4 × USB 3.0 ; HDMI avec audio ; DisplayPort ; bouton marche/arrêt ; emplacement SIM"
+        },
+        {
+          "label": "Connectique interne",
+          "value": "2 × DDR4 SO-DIMM; Mini PCIe; M.2 2280 NVMe; SATA 6 Gb/s; SIM"
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrg2/front.webp",
+          "title": "MCSRG2 · face avant"
+        },
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrg2/rear.webp",
+          "title": "MCSRG2 · face arrière"
+        }
+      ],
+      "specificationHeading": "Caractéristiques techniques du MCSRG2",
+      "featureHeading": "Matériel et connexions",
+      "advantageSummary": "Appliance réseau Intel Core avec quatre ports 2,5GbE",
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Processeur",
+          "description": "Intel Core i3 / i5 / i7 de 11e / 12e / 13e génération"
+        },
+        {
+          "icon": "Network",
+          "title": "Réseau",
+          "description": "4 × Intel i226 2.5GbE RJ45"
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Stockage",
+          "description": "1 × M.2 2280 NVMe + 1 × SATA 6 Gbit/s pour HDD/SSD 2,5 pouces"
+        }
+      ]
+    },
+    "it": {
+      "tagline": "Appliance di rete Intel Core con quattro porte 2,5GbE",
+      "description": "MCSRG2 offre Intel Core i3/i5/i7 di 11ª, 12ª o 13ª generazione, due slot SO-DIMM DDR4-3200 fino a 64 GB e quattro porte Intel i226 2,5GbE. M.2 2280 NVMe, SATA per unità da 2,5 pollici, HDMI, DisplayPort e console RJ45 equipaggiano uno chassis di 178 × 126 × 56 mm per configurazioni di rete.",
+      "highlights": [
+        "Intel Core i3 / i5 / i7",
+        "4 × Intel i226 2.5GbE",
+        "DDR4-3200 · 64 GB",
+        "178 × 126 × 56 mm"
+      ],
+      "specs": [
+        {
+          "label": "Modello",
+          "value": "MCSRG2"
+        },
+        {
+          "label": "Processore",
+          "value": "Intel Core i3 / i5 / i7 di 11ª / 12ª / 13ª generazione"
+        },
+        {
+          "label": "Memoria",
+          "value": "2 × SO-DIMM DDR4-3200, fino a 64 GB"
+        },
+        {
+          "label": "Grafica",
+          "value": "Intel UHD Graphics"
+        },
+        {
+          "label": "Rete",
+          "value": "4 × Intel i226 2.5GbE RJ45"
+        },
+        {
+          "label": "Uscite video",
+          "value": "1 × HDMI + 1 × DisplayPort"
+        },
+        {
+          "label": "USB",
+          "value": "4 × USB 3.0"
+        },
+        {
+          "label": "Archiviazione",
+          "value": "1 × M.2 2280 NVMe + 1 × SATA 6 Gbit/s per HDD/SSD da 2,5 pollici"
+        },
+        {
+          "label": "Espansione",
+          "value": "1 × Mini PCIe per Wi-Fi / Bluetooth / 4G opzionali; 1 × SIM"
+        },
+        {
+          "label": "Alimentazione",
+          "value": "12 V DC, 7 / 10 A; 5.5 × 2.5 mm"
+        },
+        {
+          "label": "Dimensioni",
+          "value": "178 × 126 × 56 mm"
+        },
+        {
+          "label": "Materiale",
+          "value": "Lega di alluminio"
+        },
+        {
+          "label": "BIOS",
+          "value": "AMI EFI BIOS"
+        },
+        {
+          "label": "Funzioni di accensione",
+          "value": "Accensione al ripristino dell’alimentazione, accensione programmata, Wake-on-LAN, avvio PXE e watchdog"
+        },
+        {
+          "label": "TDP",
+          "value": "In base al processore"
+        },
+        {
+          "label": "Sistema operativo",
+          "value": "Windows 10 / Windows 11 / Linux"
+        },
+        {
+          "label": "Condizioni operative",
+          "value": "Da 0 a +60 °C; 10–90 % UR, senza condensa"
+        },
+        {
+          "label": "Porte anteriori",
+          "value": "4 × RJ45 LAN; console RJ45; ingresso CC; LED alimentazione/HDD"
+        },
+        {
+          "label": "Porte posteriori",
+          "value": "4 × USB 3.0; HDMI con audio; DisplayPort; pulsante di accensione; slot SIM"
+        },
+        {
+          "label": "Connettori interni",
+          "value": "2 × DDR4 SO-DIMM; Mini PCIe; M.2 2280 NVMe; SATA 6 Gb/s; SIM"
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrg2/front.webp",
+          "title": "MCSRG2 · pannello anteriore"
+        },
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrg2/rear.webp",
+          "title": "MCSRG2 · pannello posteriore"
+        }
+      ],
+      "specificationHeading": "Specifiche tecniche di MCSRG2",
+      "featureHeading": "Hardware e connessioni",
+      "advantageSummary": "Appliance di rete Intel Core con quattro porte 2,5GbE",
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Processore",
+          "description": "Intel Core i3 / i5 / i7 di 11ª / 12ª / 13ª generazione"
+        },
+        {
+          "icon": "Network",
+          "title": "Rete",
+          "description": "4 × Intel i226 2.5GbE RJ45"
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Archiviazione",
+          "description": "1 × M.2 2280 NVMe + 1 × SATA 6 Gbit/s per HDD/SSD da 2,5 pollici"
+        }
+      ]
+    },
+    "es": {
+      "tagline": "Dispositivo de red Intel Core con cuatro puertos 2,5GbE",
+      "description": "MCSRG2 ofrece Intel Core i3/i5/i7 de 11.ª, 12.ª o 13.ª generación, dos ranuras SO-DIMM DDR4-3200 de hasta 64 GB y cuatro puertos Intel i226 2,5GbE. M.2 2280 NVMe, SATA para unidad de 2,5 pulgadas, HDMI, DisplayPort y consola RJ45 equipan una carcasa de 178 × 126 × 56 mm para configuraciones de red.",
+      "highlights": [
+        "Intel Core i3 / i5 / i7",
+        "4 × Intel i226 2.5GbE",
+        "DDR4-3200 · 64 GB",
+        "178 × 126 × 56 mm"
+      ],
+      "specs": [
+        {
+          "label": "Modelo",
+          "value": "MCSRG2"
+        },
+        {
+          "label": "Procesador",
+          "value": "Intel Core i3 / i5 / i7 de 11.ª / 12.ª / 13.ª generación"
+        },
+        {
+          "label": "Memoria",
+          "value": "2 × SO-DIMM DDR4-3200, hasta 64 GB"
+        },
+        {
+          "label": "Gráficos",
+          "value": "Intel UHD Graphics"
+        },
+        {
+          "label": "Red",
+          "value": "4 × Intel i226 2.5GbE RJ45"
+        },
+        {
+          "label": "Salidas de vídeo",
+          "value": "1 × HDMI + 1 × DisplayPort"
+        },
+        {
+          "label": "USB",
+          "value": "4 × USB 3.0"
+        },
+        {
+          "label": "Almacenamiento",
+          "value": "1 × M.2 2280 NVMe + 1 × SATA 6 Gbit/s para HDD/SSD de 2,5 pulgadas"
+        },
+        {
+          "label": "Ampliación",
+          "value": "1 × Mini PCIe para Wi-Fi / Bluetooth / 4G opcionales; 1 × SIM"
+        },
+        {
+          "label": "Alimentación",
+          "value": "12 V DC, 7 / 10 A; 5.5 × 2.5 mm"
+        },
+        {
+          "label": "Dimensiones",
+          "value": "178 × 126 × 56 mm"
+        },
+        {
+          "label": "Material",
+          "value": "Aleación de aluminio"
+        },
+        {
+          "label": "BIOS",
+          "value": "AMI EFI BIOS"
+        },
+        {
+          "label": "Funciones de encendido",
+          "value": "Encendido al recibir alimentación, encendido programado, Wake-on-LAN, arranque PXE y watchdog"
+        },
+        {
+          "label": "TDP",
+          "value": "Según el procesador"
+        },
+        {
+          "label": "Sistema operativo",
+          "value": "Windows 10 / Windows 11 / Linux"
+        },
+        {
+          "label": "Condiciones de funcionamiento",
+          "value": "De 0 a +60 °C; 10–90 % HR, sin condensación"
+        },
+        {
+          "label": "Puertos frontales",
+          "value": "4 × RJ45 LAN; consola RJ45; entrada CC; LED de alimentación/HDD"
+        },
+        {
+          "label": "Puertos traseros",
+          "value": "4 × USB 3.0; HDMI con audio; DisplayPort; botón de encendido; ranura SIM"
+        },
+        {
+          "label": "Conectores internos",
+          "value": "2 × DDR4 SO-DIMM; Mini PCIe; M.2 2280 NVMe; SATA 6 Gb/s; SIM"
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrg2/front.webp",
+          "title": "MCSRG2 · panel frontal"
+        },
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrg2/rear.webp",
+          "title": "MCSRG2 · panel trasero"
+        }
+      ],
+      "specificationHeading": "Especificaciones de MCSRG2",
+      "featureHeading": "Hardware y conexiones",
+      "advantageSummary": "Dispositivo de red Intel Core con cuatro puertos 2,5GbE",
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Procesador",
+          "description": "Intel Core i3 / i5 / i7 de 11.ª / 12.ª / 13.ª generación"
+        },
+        {
+          "icon": "Network",
+          "title": "Red",
+          "description": "4 × Intel i226 2.5GbE RJ45"
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Almacenamiento",
+          "description": "1 × M.2 2280 NVMe + 1 × SATA 6 Gbit/s para HDD/SSD de 2,5 pulgadas"
+        }
+      ]
+    }
+  },
+  "sourceBrochure": "软路由SR/MCSRG2 Brochure.pdf",
+  "sourceSha256": "556509320f4f912734c448d1d412b1cfba1fedfd4d924a7fb716c625c82c1469",
+  "specifications": [
+    {
+      "label": "Model",
+      "value": "MCSRG2"
+    },
+    {
+      "label": "CPU",
+      "value": "11th / 12th / 13th Gen Intel Core i3 / i5 / i7"
+    },
+    {
+      "label": "Memory",
+      "value": "2 × DDR4-3200 SO-DIMM, up to 64 GB"
+    },
+    {
+      "label": "Graphics",
+      "value": "Intel UHD Graphics"
+    },
+    {
+      "label": "Network",
+      "value": "4 × Intel i226 2.5GbE RJ45"
+    },
+    {
+      "label": "Display",
+      "value": "1 × HDMI + 1 × DisplayPort"
+    },
+    {
+      "label": "USB",
+      "value": "4 × USB 3.0"
+    },
+    {
+      "label": "Storage",
+      "value": "1 × M.2 2280 NVMe + 1 × SATA 6 Gb/s for 2.5-inch HDD/SSD"
+    },
+    {
+      "label": "Expansion",
+      "value": "1 × Mini PCIe for optional Wi-Fi / Bluetooth / 4G; 1 × SIM"
+    },
+    {
+      "label": "Power",
+      "value": "12 V DC, 7 / 10 A; 5.5 × 2.5 mm"
+    },
+    {
+      "label": "Dimensions",
+      "value": "178 × 126 × 56 mm"
+    },
+    {
+      "label": "Material",
+      "value": "Aluminum alloy"
+    },
+    {
+      "label": "BIOS",
+      "value": "AMI EFI BIOS"
+    },
+    {
+      "label": "Power-on features",
+      "value": "AC power-on, scheduled power-on, Wake-on-LAN, PXE boot and watchdog"
+    },
+    {
+      "label": "TDP",
+      "value": "Depends on CPU"
+    },
+    {
+      "label": "System",
+      "value": "Windows 10 / Windows 11 / Linux"
+    },
+    {
+      "label": "Operating Environment",
+      "value": "0 to +60 °C; 10–90% RH, non-condensing"
+    },
+    {
+      "label": "Front I/O",
+      "value": "4 × RJ45 LAN; RJ45 console; DC input; power/HDD LEDs"
+    },
+    {
+      "label": "Rear I/O",
+      "value": "4 × USB 3.0; HDMI with audio; DisplayPort; power button; SIM slot"
+    },
+    {
+      "label": "Internal I/O",
+      "value": "2 × DDR4 SO-DIMM; Mini PCIe; M.2 2280 NVMe; SATA 6 Gb/s; SIM"
+    }
+  ]
+}

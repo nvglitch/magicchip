@@ -34,8 +34,8 @@ const sampleProducts: Record<string, Array<{ id: string; name: string; tagline: 
       id: 'mcipca2',
       name: 'MCIPCA2',
       tagline: 'Compact single-COM industrial mini PC with four Intel Gigabit LAN ports',
-      image: '/assets/products/industrial/a-series/mcipca2/images/main-square-srgb.jpg',
-      specs: ['Intel Celeron J4125', '4 x Intel GbE LAN', '1 x DB9 RS232 COM', '-20°C to +60°C'],
+      image: '/assets/products/industrial/reviewed/mcipca2/front.webp',
+      specs: ['Intel J4125 / J5005 / J4105', '4 x Intel GbE LAN', '1 x DB9 RS232 COM', '-20°C to +60°C'],
     },
     {
       id: 'mcipcb13',
@@ -114,7 +114,7 @@ const industrialSeries = [
     code: 'A',
     title: 'A Series',
     description: 'Single COM or COM-less compact industrial computers',
-    image: '/assets/products/industrial/a-series/mcipca2/images/main-square-srgb.jpg',
+    image: '/assets/products/industrial/reviewed/mcipca2/front.webp',
     models: industrialCatalog.filter((product) => product.series === 'A').map(({ id, name, image }) => ({ id, name, image })),
   },
   {

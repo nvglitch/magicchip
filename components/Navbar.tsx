@@ -109,7 +109,7 @@ const industrialMegaSeries: ProductMegaSeries[] = [
     code: 'A',
     title: 'A Series',
     description: 'Single COM or COM-less compact industrial computers',
-    image: '/assets/products/industrial/a-series/mcipca2/images/main-square-srgb.jpg',
+    image: '/assets/products/industrial/reviewed/mcipca2/front.webp',
     href: '/products/industrial-mini-pc#series-a',
   },
   {

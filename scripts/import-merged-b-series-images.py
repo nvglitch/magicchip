@@ -20,7 +20,8 @@ BROCHURES = {
     # its approved front.webp hero and model thumbnail must remain unchanged.
     "mcipcb14": "MCIPCB14 Brochure.pdf",
     "mcipcb15": "MCIPCB15 brochure.pdf",
-    "mcipcb16": "MCIPCB16 brochure.pdf",
+    # MCIPCB16 was renamed to MCIPCB9; its revised Form artwork is rendered
+    # by import-december-2026-product-assets.py.
 }
 
 

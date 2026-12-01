@@ -1,5 +1,6 @@
 // Confirmed renamed / merged SR models. MCSR613U stays available while N4 is deferred.
 export const firewallProductAliases: Record<string, string> = {
+  mcsrg31f: '/products/firewall-mini-pc/mcsrg2',
   'mc30s-ddr4': '/products/firewall-mini-pc/mc30s#sku-ddr4',
   'mc30s-n100': '/products/firewall-mini-pc/mc30s#sku-ddr5',
   'mc30w-n100': '/products/firewall-mini-pc/mc30w',
@@ -9,6 +10,7 @@ export const firewallProductAliases: Record<string, string> = {
 };
 
 export const firewallLegacyNames: Record<string, string[]> = {
+  mcsrg2: ['MCSRG31F'],
   mc30s: ['MC30S DDR4', 'MC30S N100'],
   mc30w: ['MC30W N100'],
   mcsr6n1: ['MCSR6N12U'],

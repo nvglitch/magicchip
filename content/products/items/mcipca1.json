@@ -14,11 +14,11 @@
   ],
   "operatingRange": "-20°C to 60°C",
   "sourceBrochure": "工控机IPC/A系列/MCIPCA1 brochure.pdf",
-  "sourceSha256": "e9b189510a6b2b23c1aa33f18e6e05c06ea71a12df41e9f3f2a18f9bf2f097fa",
-  "tagline": "Elkhart Lake industrial computer with one Gigabit LAN port",
-  "description": "MCIPCA1 combines Intel Celeron J6412 or Pentium J6426 with up to 32 GB DDR4, one Gigabit Ethernet port and two DB9 RS-232 ports. Dual HDMI and DisplayPort outputs, eight USB ports and NVMe, SATA and mSATA connections support machine-side integration. The enclosure measures 135 × 127 × 38.7 mm.",
+  "sourceSha256": "0e9f93a7baab087e65d9db8d26753286efb90b65b1aeaf7cb66d463fd19e788c",
+  "tagline": "J6412 / N100 / N150 industrial computer with one Gigabit LAN port",
+  "description": "MCIPCA1 combines Intel Celeron J6412 or Intel N100 / N150 with up to 32 GB DDR4, one Gigabit Ethernet port and two DB9 RS-232 ports. Dual HDMI and DisplayPort outputs, eight USB ports and NVMe, SATA and mSATA connections support machine-side integration. The enclosure measures 135 × 127 × 38.7 mm.",
   "highlights": [
-    "Intel Celeron J6412 / Pentium J6426",
+    "Intel Celeron J6412 / Intel N100 / N150",
     "1 × DDR4 SO-DIMM, up to 32 GB",
     "1 × Realtek Gigabit RJ45 LAN",
     "2 × HDMI + 1 × DisplayPort"
@@ -30,11 +30,11 @@
     },
     {
       "label": "CPU",
-      "value": "Intel Celeron J6412 / Pentium J6426"
+      "value": "Intel Celeron J6412 / Intel N100 / N150"
     },
     {
       "label": "Chipset",
-      "value": "Intel Elkhart Lake"
+      "value": "Elkhart Lake for J6412; platform varies by CPU"
     },
     {
       "label": "Display",
@@ -132,7 +132,7 @@
   ],
   "specificationHeading": "Hardware specifications",
   "featureHeading": "Network, storage and display connections",
-  "advantageSummary": "Elkhart Lake industrial computer with one Gigabit LAN port",
+  "advantageSummary": "J6412 / N100 / N150 industrial computer with one Gigabit LAN port",
   "galleryCards": [
     {
       "image": "/assets/products/industrial/reviewed/mcipca1/front.webp",
@@ -150,11 +150,11 @@
     },
     {
       "label": "CPU",
-      "value": "Intel Celeron J6412 / Pentium J6426"
+      "value": "Intel Celeron J6412 / Intel N100 / N150"
     },
     {
       "label": "Chipset",
-      "value": "Intel Elkhart Lake"
+      "value": "Elkhart Lake for J6412; platform varies by CPU"
     },
     {
       "label": "Display",
@@ -235,10 +235,10 @@
   ],
   "translations": {
     "de": {
-      "tagline": "Elkhart-Lake-Industriecomputer mit einem Gigabit-LAN-Port",
-      "description": "MCIPCA1 kombiniert Intel Celeron J6412 oder Pentium J6426 mit bis zu 32 GB DDR4, einem Gigabit-Ethernet-Port und zwei DB9-RS-232-Ports. Zwei HDMI-Ausgänge, DisplayPort, acht USB-Ports sowie NVMe-, SATA- und mSATA-Anschlüsse unterstützen die maschinennahe Integration. Das Gehäuse misst 135 × 127 × 38,7 mm.",
+      "tagline": "Industriecomputer mit J6412 / N100 / N150 und einem Gigabit-LAN-Port",
+      "description": "MCIPCA1 kombiniert Intel Celeron J6412 oder Intel N100 / N150 mit bis zu 32 GB DDR4, einem Gigabit-Ethernet-Port und zwei DB9-RS-232-Ports. Zwei HDMI-Ausgänge, DisplayPort, acht USB-Ports sowie NVMe-, SATA- und mSATA-Anschlüsse unterstützen die maschinennahe Integration. Das Gehäuse misst 135 × 127 × 38,7 mm.",
       "highlights": [
-        "Intel Celeron J6412 / Pentium J6426",
+        "Intel Celeron J6412 / Intel N100 / N150",
         "1 × DDR4 SO-DIMM, bis zu 32 GB",
         "1 × Realtek Gigabit RJ45 LAN",
         "2 × HDMI + 1 × DisplayPort"
@@ -250,11 +250,11 @@
         },
         {
           "label": "Prozessor",
-          "value": "Intel Celeron J6412 / Pentium J6426"
+          "value": "Intel Celeron J6412 / Intel N100 / N150"
         },
         {
           "label": "Plattform",
-          "value": "Intel Elkhart Lake"
+          "value": "Elkhart Lake für J6412; Plattform abhängig vom Prozessor"
         },
         {
           "label": "Bildausgabe",
@@ -352,7 +352,7 @@
       ],
       "specificationHeading": "Technische Daten",
       "featureHeading": "Netzwerk-, Speicher- und Bildschirmanschlüsse",
-      "advantageSummary": "Elkhart-Lake-Industriecomputer mit einem Gigabit-LAN-Port",
+      "advantageSummary": "Industriecomputer mit J6412 / N100 / N150 und einem Gigabit-LAN-Port",
       "galleryCards": [
         {
           "image": "/assets/products/industrial/reviewed/mcipca1/front.webp",
@@ -365,10 +365,10 @@
       ]
     },
     "fr": {
-      "tagline": "Ordinateur industriel Elkhart Lake avec un port LAN Gigabit",
-      "description": "Le MCIPCA1 associe un Intel Celeron J6412 ou Pentium J6426 à jusqu’à 32 Go de DDR4, un port Ethernet Gigabit et deux ports DB9 RS-232. Deux sorties HDMI, un DisplayPort, huit ports USB et des connexions NVMe, SATA et mSATA facilitent l’intégration à proximité des machines. Le boîtier mesure 135 × 127 × 38,7 mm.",
+      "tagline": "Ordinateur industriel J6412 / N100 / N150 avec un port LAN Gigabit",
+      "description": "Le MCIPCA1 associe un Intel Celeron J6412 ou Intel N100 / N150 à jusqu’à 32 Go de DDR4, un port Ethernet Gigabit et deux ports DB9 RS-232. Deux sorties HDMI, un DisplayPort, huit ports USB et des connexions NVMe, SATA et mSATA facilitent l’intégration à proximité des machines. Le boîtier mesure 135 × 127 × 38,7 mm.",
       "highlights": [
-        "Intel Celeron J6412 / Pentium J6426",
+        "Intel Celeron J6412 / Intel N100 / N150",
         "1 × SO-DIMM DDR4, jusqu’à 32 Go",
         "1 × Realtek Gigabit RJ45 LAN",
         "2 × HDMI + 1 × DisplayPort"
@@ -380,11 +380,11 @@
         },
         {
           "label": "Processeur",
-          "value": "Intel Celeron J6412 / Pentium J6426"
+          "value": "Intel Celeron J6412 / Intel N100 / N150"
         },
         {
           "label": "Plateforme",
-          "value": "Intel Elkhart Lake"
+          "value": "Elkhart Lake pour J6412 ; plateforme selon le processeur"
         },
         {
           "label": "Affichage",
@@ -482,7 +482,7 @@
       ],
       "specificationHeading": "Caractéristiques techniques",
       "featureHeading": "Connexions réseau, stockage et vidéo",
-      "advantageSummary": "Ordinateur industriel Elkhart Lake avec un port LAN Gigabit",
+      "advantageSummary": "Ordinateur industriel J6412 / N100 / N150 avec un port LAN Gigabit",
       "galleryCards": [
         {
           "image": "/assets/products/industrial/reviewed/mcipca1/front.webp",
@@ -495,10 +495,10 @@
       ]
     },
     "it": {
-      "tagline": "Computer industriale Elkhart Lake con una porta LAN Gigabit",
-      "description": "MCIPCA1 combina Intel Celeron J6412 o Pentium J6426 con fino a 32 GB di DDR4, una porta Ethernet Gigabit e due porte DB9 RS-232. Due uscite HDMI, DisplayPort, otto porte USB e connessioni NVMe, SATA e mSATA supportano l’integrazione a bordo macchina. Lo chassis misura 135 × 127 × 38,7 mm.",
+      "tagline": "Computer industriale J6412 / N100 / N150 con una porta LAN Gigabit",
+      "description": "MCIPCA1 combina Intel Celeron J6412 o Intel N100 / N150 con fino a 32 GB di DDR4, una porta Ethernet Gigabit e due porte DB9 RS-232. Due uscite HDMI, DisplayPort, otto porte USB e connessioni NVMe, SATA e mSATA supportano l’integrazione a bordo macchina. Lo chassis misura 135 × 127 × 38,7 mm.",
       "highlights": [
-        "Intel Celeron J6412 / Pentium J6426",
+        "Intel Celeron J6412 / Intel N100 / N150",
         "1 × SO-DIMM DDR4, fino a 32 GB",
         "1 × Realtek Gigabit RJ45 LAN",
         "2 × HDMI + 1 × DisplayPort"
@@ -510,11 +510,11 @@
         },
         {
           "label": "Processore",
-          "value": "Intel Celeron J6412 / Pentium J6426"
+          "value": "Intel Celeron J6412 / Intel N100 / N150"
         },
         {
           "label": "Piattaforma",
-          "value": "Intel Elkhart Lake"
+          "value": "Elkhart Lake per J6412; piattaforma in base al processore"
         },
         {
           "label": "Uscita video",
@@ -612,7 +612,7 @@
       ],
       "specificationHeading": "Specifiche tecniche",
       "featureHeading": "Connessioni di rete, archiviazione e video",
-      "advantageSummary": "Computer industriale Elkhart Lake con una porta LAN Gigabit",
+      "advantageSummary": "Computer industriale J6412 / N100 / N150 con una porta LAN Gigabit",
       "galleryCards": [
         {
           "image": "/assets/products/industrial/reviewed/mcipca1/front.webp",
@@ -625,10 +625,10 @@
       ]
     },
     "es": {
-      "tagline": "Ordenador industrial Elkhart Lake con un puerto LAN Gigabit",
-      "description": "MCIPCA1 combina Intel Celeron J6412 o Pentium J6426 con hasta 32 GB de DDR4, un puerto Ethernet Gigabit y dos puertos DB9 RS-232. Dos salidas HDMI, DisplayPort, ocho puertos USB y conexiones NVMe, SATA y mSATA facilitan la integración junto a la máquina. El chasis mide 135 × 127 × 38,7 mm.",
+      "tagline": "Ordenador industrial J6412 / N100 / N150 con un puerto LAN Gigabit",
+      "description": "MCIPCA1 combina Intel Celeron J6412 o Intel N100 / N150 con hasta 32 GB de DDR4, un puerto Ethernet Gigabit y dos puertos DB9 RS-232. Dos salidas HDMI, DisplayPort, ocho puertos USB y conexiones NVMe, SATA y mSATA facilitan la integración junto a la máquina. El chasis mide 135 × 127 × 38,7 mm.",
       "highlights": [
-        "Intel Celeron J6412 / Pentium J6426",
+        "Intel Celeron J6412 / Intel N100 / N150",
         "1 × SO-DIMM DDR4, hasta 32 GB",
         "1 × Realtek Gigabit RJ45 LAN",
         "2 × HDMI + 1 × DisplayPort"
@@ -640,11 +640,11 @@
         },
         {
           "label": "Procesador",
-          "value": "Intel Celeron J6412 / Pentium J6426"
+          "value": "Intel Celeron J6412 / Intel N100 / N150"
         },
         {
           "label": "Plataforma",
-          "value": "Intel Elkhart Lake"
+          "value": "Elkhart Lake para J6412; plataforma según el procesador"
         },
         {
           "label": "Salida de vídeo",
@@ -742,7 +742,7 @@
       ],
       "specificationHeading": "Especificaciones técnicas",
       "featureHeading": "Conexiones de red, almacenamiento y vídeo",
-      "advantageSummary": "Ordenador industrial Elkhart Lake con un puerto LAN Gigabit",
+      "advantageSummary": "Ordenador industrial J6412 / N100 / N150 con un puerto LAN Gigabit",
       "galleryCards": [
         {
           "image": "/assets/products/industrial/reviewed/mcipca1/front.webp",

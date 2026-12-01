@@ -14,12 +14,12 @@
   ],
   "operatingRange": "0°C to 50°C",
   "sourceBrochure": "工控机IPC/B系列/MCIPCB11 brochure.pdf",
-  "sourceSha256": "bb010cb8007e5bb501a7566c06201458df579a799d504d01e304402b3272b66a",
-  "tagline": "Intel N100 industrial computer with dual Gigabit LAN and dual COM",
-  "description": "MCIPCB11 combines Intel N100, DDR4 SO-DIMM memory and two Realtek RTL8111 Gigabit Ethernet ports. Two RS-232/RS-485 COM ports, HDMI, DisplayPort and display-capable Type-C connections support equipment integration. SATA and M.2 storage and wireless module slots are provided in a 138 × 126 × 48 mm enclosure.",
+  "sourceSha256": "6945c7dc17a592ec197fab85fb61c0e3f5ee2941395330921e105831efd6ea3d",
+  "tagline": "Intel Core i3/i5/i7 industrial computer with dual Gigabit LAN and dual COM",
+  "description": "MCIPCB11 combines Intel Core i3/i5/i7, DDR3L SO-DIMM memory and two Realtek RTL8111 Gigabit Ethernet ports. Two RS-232/RS-485 COM ports, HDMI, DisplayPort and display-capable Type-C connections support equipment integration. SATA and M.2 storage and wireless module slots are provided in a 138 × 126 × 48 mm enclosure.",
   "highlights": [
-    "Intel N100, 4 cores, up to 3.40 GHz, 6 MB cache",
-    "1 × DDR4 SO-DIMM",
+    "Intel Core i3 / i5 / i7",
+    "1 × DDR3L SO-DIMM",
     "2 × Realtek RTL8111 Gigabit RJ45 LAN",
     "2 × HDMI + 1 × DisplayPort + 1 × USB-C with display output"
   ],
@@ -30,11 +30,15 @@
     },
     {
       "label": "CPU",
-      "value": "Intel N100, 4 cores, up to 3.40 GHz, 6 MB cache"
+      "value": "Intel Core i3 / i5 / i7"
     },
     {
       "label": "Chipset",
-      "value": "Intel N100"
+      "value": "Varies by configuration"
+    },
+    {
+      "label": "Graphics",
+      "value": "Intel integrated graphics; varies by processor"
     },
     {
       "label": "Display",
@@ -42,7 +46,7 @@
     },
     {
       "label": "Memory",
-      "value": "1 × DDR4 SO-DIMM"
+      "value": "1 × DDR3L SO-DIMM"
     },
     {
       "label": "Weight",
@@ -82,7 +86,7 @@
     },
     {
       "label": "TDP",
-      "value": "6 W"
+      "value": "Varies by processor"
     },
     {
       "label": "System",
@@ -102,7 +106,7 @@
     },
     {
       "label": "Internal I/O",
-      "value": "M.2 2230, Mini PCIe, M.2 SSD, GPIO, DDR4 SO-DIMM, F_PANEL, SATA data/power, eDP, CLR_CMOS"
+      "value": "M.2 2230, Mini PCIe, M.2 SSD, GPIO, SO-DIMM, F_PANEL, SATA data/power, eDP, CLR_CMOS"
     }
   ],
   "features": [
@@ -124,7 +128,7 @@
   ],
   "specificationHeading": "Hardware specifications",
   "featureHeading": "Network, storage and display connections",
-  "advantageSummary": "Intel N100 industrial computer with dual Gigabit LAN and dual COM",
+  "advantageSummary": "Intel Core i3/i5/i7 industrial computer with dual Gigabit LAN and dual COM",
   "galleryCards": [
     {
       "image": "/assets/products/industrial/reviewed/mcipcb11/front.webp",
@@ -142,11 +146,15 @@
     },
     {
       "label": "CPU",
-      "value": "Intel N100, 4 cores, up to 3.40 GHz, 6 MB cache"
+      "value": "Intel Core i3 / i5 / i7"
     },
     {
       "label": "Chipset",
-      "value": "Intel N100"
+      "value": "Varies by configuration"
+    },
+    {
+      "label": "Graphics",
+      "value": "Intel integrated graphics; varies by processor"
     },
     {
       "label": "Display",
@@ -154,7 +162,7 @@
     },
     {
       "label": "Memory",
-      "value": "1 × DDR4 SO-DIMM"
+      "value": "1 × DDR3L SO-DIMM"
     },
     {
       "label": "Weight",
@@ -194,7 +202,7 @@
     },
     {
       "label": "TDP",
-      "value": "6 W"
+      "value": "Varies by processor"
     },
     {
       "label": "System",
@@ -214,16 +222,16 @@
     },
     {
       "label": "Internal I/O",
-      "value": "M.2 2230, Mini PCIe, M.2 SSD, GPIO, DDR4 SO-DIMM, F_PANEL, SATA data/power, eDP, CLR_CMOS"
+      "value": "M.2 2230, Mini PCIe, M.2 SSD, GPIO, SO-DIMM, F_PANEL, SATA data/power, eDP, CLR_CMOS"
     }
   ],
   "translations": {
     "de": {
-      "tagline": "Intel-N100-Industriecomputer mit zwei Gigabit-LAN- und zwei COM-Ports",
-      "description": "MCIPCB11 kombiniert Intel N100, DDR4-SO-DIMM-Arbeitsspeicher und zwei Realtek-RTL8111-Gigabit-Ethernet-Ports. Zwei RS-232/RS-485-COM-Ports, HDMI, DisplayPort und Type-C mit Bildausgabe unterstützen die Geräteintegration. SATA- und M.2-Speicheranschlüsse sowie Funkmodulsteckplätze befinden sich im 138 × 126 × 48 mm großen Gehäuse.",
+      "tagline": "Intel-Core-i3/i5/i7-Industriecomputer mit zwei Gigabit-LAN- und zwei COM-Ports",
+      "description": "MCIPCB11 kombiniert Intel Core i3/i5/i7, DDR3L-SO-DIMM-Arbeitsspeicher und zwei Realtek-RTL8111-Gigabit-Ethernet-Ports. Zwei RS-232/RS-485-COM-Ports, HDMI, DisplayPort und Type-C mit Bildausgabe unterstützen die Geräteintegration. SATA- und M.2-Speicheranschlüsse sowie Funkmodulsteckplätze befinden sich im 138 × 126 × 48 mm großen Gehäuse.",
       "highlights": [
-        "Intel N100, 4 Kerne, bis zu 3,40 GHz, 6 MB Cache",
-        "1 × DDR4 SO-DIMM",
+        "Intel Core i3 / i5 / i7",
+        "1 × DDR3L SO-DIMM",
         "2 × Realtek RTL8111 Gigabit RJ45 LAN",
         "2 × HDMI + 1 × DisplayPort + 1 × USB-C mit Bildausgabe"
       ],
@@ -234,11 +242,15 @@
         },
         {
           "label": "Prozessor",
-          "value": "Intel N100, 4 Kerne, bis zu 3,40 GHz, 6 MB Cache"
+          "value": "Intel Core i3 / i5 / i7"
         },
         {
           "label": "Plattform",
-          "value": "Intel N100"
+          "value": "Abhängig von der Konfiguration"
+        },
+        {
+          "label": "Grafik",
+          "value": "Integrierte Intel-Grafik; abhängig vom Prozessor"
         },
         {
           "label": "Bildausgabe",
@@ -246,7 +258,7 @@
         },
         {
           "label": "Arbeitsspeicher",
-          "value": "1 × DDR4 SO-DIMM"
+          "value": "1 × DDR3L SO-DIMM"
         },
         {
           "label": "Gewicht",
@@ -286,7 +298,7 @@
         },
         {
           "label": "TDP",
-          "value": "6 W"
+          "value": "Abhängig vom Prozessor"
         },
         {
           "label": "Betriebssystem",
@@ -306,7 +318,7 @@
         },
         {
           "label": "Interne Anschlüsse",
-          "value": "M.2 2230, Mini PCIe, M.2-SSD, GPIO, DDR4 SO-DIMM, F_PANEL, SATA-Daten/Strom, eDP, CLR_CMOS"
+          "value": "M.2 2230, Mini PCIe, M.2-SSD, GPIO, SO-DIMM, F_PANEL, SATA-Daten/Strom, eDP, CLR_CMOS"
         }
       ],
       "features": [
@@ -328,7 +340,7 @@
       ],
       "specificationHeading": "Technische Daten",
       "featureHeading": "Netzwerk-, Speicher- und Bildschirmanschlüsse",
-      "advantageSummary": "Intel-N100-Industriecomputer mit zwei Gigabit-LAN- und zwei COM-Ports",
+      "advantageSummary": "Intel-Core-i3/i5/i7-Industriecomputer mit zwei Gigabit-LAN- und zwei COM-Ports",
       "galleryCards": [
         {
           "image": "/assets/products/industrial/reviewed/mcipcb11/front.webp",
@@ -341,11 +353,11 @@
       ]
     },
     "fr": {
-      "tagline": "Ordinateur industriel Intel N100 avec deux ports LAN Gigabit et deux ports COM",
-      "description": "Le MCIPCB11 associe Intel N100, mémoire DDR4 SO-DIMM et deux ports Ethernet Gigabit Realtek RTL8111. Deux ports COM RS-232/RS-485, HDMI, DisplayPort et Type-C avec sortie vidéo facilitent l’intégration des équipements. Des connexions de stockage SATA et M.2 et des emplacements pour modules sans fil sont proposés dans un boîtier de 138 × 126 × 48 mm.",
+      "tagline": "Ordinateur industriel Intel Core i3/i5/i7 avec deux ports LAN Gigabit et deux COM",
+      "description": "Le MCIPCB11 associe Intel Core i3/i5/i7, mémoire DDR3L SO-DIMM et deux ports Ethernet Gigabit Realtek RTL8111. Deux ports COM RS-232/RS-485, HDMI, DisplayPort et Type-C avec sortie vidéo facilitent l’intégration des équipements. Des connexions de stockage SATA et M.2 et des emplacements pour modules sans fil sont proposés dans un boîtier de 138 × 126 × 48 mm.",
       "highlights": [
-        "Intel N100, 4 cœurs, jusqu’à 3,40 GHz, 6 Mo de cache",
-        "1 × DDR4 SO-DIMM",
+        "Intel Core i3 / i5 / i7",
+        "1 × DDR3L SO-DIMM",
         "2 × Realtek RTL8111 Gigabit RJ45 LAN",
         "2 × HDMI + 1 × DisplayPort + 1 × USB-C avec sortie vidéo"
       ],
@@ -356,11 +368,15 @@
         },
         {
           "label": "Processeur",
-          "value": "Intel N100, 4 cœurs, jusqu’à 3,40 GHz, 6 Mo de cache"
+          "value": "Intel Core i3 / i5 / i7"
         },
         {
           "label": "Plateforme",
-          "value": "Intel N100"
+          "value": "Selon la configuration"
+        },
+        {
+          "label": "Graphiques",
+          "value": "Circuit graphique Intel intégré ; selon le processeur"
         },
         {
           "label": "Affichage",
@@ -368,7 +384,7 @@
         },
         {
           "label": "Mémoire",
-          "value": "1 × DDR4 SO-DIMM"
+          "value": "1 × DDR3L SO-DIMM"
         },
         {
           "label": "Poids",
@@ -408,7 +424,7 @@
         },
         {
           "label": "TDP",
-          "value": "6 W"
+          "value": "Selon le processeur"
         },
         {
           "label": "Système d’exploitation",
@@ -428,7 +444,7 @@
         },
         {
           "label": "Connectique interne",
-          "value": "M.2 2230, Mini PCIe, SSD M.2, GPIO, DDR4 SO-DIMM, F_PANEL, SATA données/alimentation, eDP, CLR_CMOS"
+          "value": "M.2 2230, Mini PCIe, SSD M.2, GPIO, SO-DIMM, F_PANEL, SATA données/alimentation, eDP, CLR_CMOS"
         }
       ],
       "features": [
@@ -450,7 +466,7 @@
       ],
       "specificationHeading": "Caractéristiques techniques",
       "featureHeading": "Connexions réseau, stockage et vidéo",
-      "advantageSummary": "Ordinateur industriel Intel N100 avec deux ports LAN Gigabit et deux ports COM",
+      "advantageSummary": "Ordinateur industriel Intel Core i3/i5/i7 avec deux ports LAN Gigabit et deux COM",
       "galleryCards": [
         {
           "image": "/assets/products/industrial/reviewed/mcipcb11/front.webp",
@@ -463,11 +479,11 @@
       ]
     },
     "it": {
-      "tagline": "Computer industriale Intel N100 con due porte LAN Gigabit e due COM",
-      "description": "MCIPCB11 combina Intel N100, memoria DDR4 SO-DIMM e due porte Ethernet Gigabit Realtek RTL8111. Due porte COM RS-232/RS-485, HDMI, DisplayPort e Type-C con uscita video supportano l’integrazione delle apparecchiature. Connessioni di archiviazione SATA e M.2 e slot per moduli wireless sono integrati in uno chassis di 138 × 126 × 48 mm.",
+      "tagline": "Computer industriale Intel Core i3/i5/i7 con due porte LAN Gigabit e due COM",
+      "description": "MCIPCB11 combina Intel Core i3/i5/i7, memoria DDR3L SO-DIMM e due porte Ethernet Gigabit Realtek RTL8111. Due porte COM RS-232/RS-485, HDMI, DisplayPort e Type-C con uscita video supportano l’integrazione delle apparecchiature. Connessioni di archiviazione SATA e M.2 e slot per moduli wireless sono integrati in uno chassis di 138 × 126 × 48 mm.",
       "highlights": [
-        "Intel N100, 4 core, fino a 3,40 GHz, 6 MB di cache",
-        "1 × DDR4 SO-DIMM",
+        "Intel Core i3 / i5 / i7",
+        "1 × DDR3L SO-DIMM",
         "2 × Realtek RTL8111 Gigabit RJ45 LAN",
         "2 × HDMI + 1 × DisplayPort + 1 × USB-C con uscita video"
       ],
@@ -478,11 +494,15 @@
         },
         {
           "label": "Processore",
-          "value": "Intel N100, 4 core, fino a 3,40 GHz, 6 MB di cache"
+          "value": "Intel Core i3 / i5 / i7"
         },
         {
           "label": "Piattaforma",
-          "value": "Intel N100"
+          "value": "In base alla configurazione"
+        },
+        {
+          "label": "Grafica",
+          "value": "Grafica Intel integrata; in base al processore"
         },
         {
           "label": "Uscita video",
@@ -490,7 +510,7 @@
         },
         {
           "label": "Memoria",
-          "value": "1 × DDR4 SO-DIMM"
+          "value": "1 × DDR3L SO-DIMM"
         },
         {
           "label": "Peso",
@@ -530,7 +550,7 @@
         },
         {
           "label": "TDP",
-          "value": "6 W"
+          "value": "In base al processore"
         },
         {
           "label": "Sistema operativo",
@@ -550,7 +570,7 @@
         },
         {
           "label": "Connettori interni",
-          "value": "M.2 2230, Mini PCIe, SSD M.2, GPIO, DDR4 SO-DIMM, F_PANEL, SATA dati/alimentazione, eDP, CLR_CMOS"
+          "value": "M.2 2230, Mini PCIe, SSD M.2, GPIO, SO-DIMM, F_PANEL, SATA dati/alimentazione, eDP, CLR_CMOS"
         }
       ],
       "features": [
@@ -572,7 +592,7 @@
       ],
       "specificationHeading": "Specifiche tecniche",
       "featureHeading": "Connessioni di rete, archiviazione e video",
-      "advantageSummary": "Computer industriale Intel N100 con due porte LAN Gigabit e due COM",
+      "advantageSummary": "Computer industriale Intel Core i3/i5/i7 con due porte LAN Gigabit e due COM",
       "galleryCards": [
         {
           "image": "/assets/products/industrial/reviewed/mcipcb11/front.webp",
@@ -585,11 +605,11 @@
       ]
     },
     "es": {
-      "tagline": "Ordenador industrial Intel N100 con dos puertos LAN Gigabit y dos COM",
-      "description": "MCIPCB11 combina Intel N100, memoria DDR4 SO-DIMM y dos puertos Ethernet Gigabit Realtek RTL8111. Dos puertos COM RS-232/RS-485, HDMI, DisplayPort y Type-C con salida de vídeo facilitan la integración de equipos. El chasis de 138 × 126 × 48 mm incorpora conexiones de almacenamiento SATA y M.2 y ranuras para módulos inalámbricos.",
+      "tagline": "Ordenador industrial Intel Core i3/i5/i7 con dos puertos LAN Gigabit y dos COM",
+      "description": "MCIPCB11 combina Intel Core i3/i5/i7, memoria DDR3L SO-DIMM y dos puertos Ethernet Gigabit Realtek RTL8111. Dos puertos COM RS-232/RS-485, HDMI, DisplayPort y Type-C con salida de vídeo facilitan la integración de equipos. El chasis de 138 × 126 × 48 mm incorpora conexiones de almacenamiento SATA y M.2 y ranuras para módulos inalámbricos.",
       "highlights": [
-        "Intel N100, 4 núcleos, hasta 3,40 GHz, 6 MB de caché",
-        "1 × DDR4 SO-DIMM",
+        "Intel Core i3 / i5 / i7",
+        "1 × DDR3L SO-DIMM",
         "2 × Realtek RTL8111 Gigabit RJ45 LAN",
         "2 × HDMI + 1 × DisplayPort + 1 × USB-C con salida de vídeo"
       ],
@@ -600,11 +620,15 @@
         },
         {
           "label": "Procesador",
-          "value": "Intel N100, 4 núcleos, hasta 3,40 GHz, 6 MB de caché"
+          "value": "Intel Core i3 / i5 / i7"
         },
         {
           "label": "Plataforma",
-          "value": "Intel N100"
+          "value": "Según la configuración"
+        },
+        {
+          "label": "Gráficos",
+          "value": "Gráficos Intel integrados; según el procesador"
         },
         {
           "label": "Salida de vídeo",
@@ -612,7 +636,7 @@
         },
         {
           "label": "Memoria",
-          "value": "1 × DDR4 SO-DIMM"
+          "value": "1 × DDR3L SO-DIMM"
         },
         {
           "label": "Peso",
@@ -652,7 +676,7 @@
         },
         {
           "label": "TDP",
-          "value": "6 W"
+          "value": "Según el procesador"
         },
         {
           "label": "Sistema operativo",
@@ -672,7 +696,7 @@
         },
         {
           "label": "Conectores internos",
-          "value": "M.2 2230, Mini PCIe, SSD M.2, GPIO, DDR4 SO-DIMM, F_PANEL, SATA datos/alimentación, eDP, CLR_CMOS"
+          "value": "M.2 2230, Mini PCIe, SSD M.2, GPIO, SO-DIMM, F_PANEL, SATA datos/alimentación, eDP, CLR_CMOS"
         }
       ],
       "features": [
@@ -694,7 +718,7 @@
       ],
       "specificationHeading": "Especificaciones técnicas",
       "featureHeading": "Conexiones de red, almacenamiento y vídeo",
-      "advantageSummary": "Ordenador industrial Intel N100 con dos puertos LAN Gigabit y dos COM",
+      "advantageSummary": "Ordenador industrial Intel Core i3/i5/i7 con dos puertos LAN Gigabit y dos COM",
       "galleryCards": [
         {
           "image": "/assets/products/industrial/reviewed/mcipcb11/front.webp",

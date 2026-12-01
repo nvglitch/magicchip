@@ -1,0 +1,1064 @@
+{
+  "id": "mcipcb9",
+  "name": "MCIPCB9",
+  "category": "industrial-mini-pc",
+  "series": "B",
+  "published": true,
+  "image": "/assets/products/industrial/reviewed/mcipcb9/front.webp",
+  "images": [
+    "/assets/products/industrial/reviewed/mcipcb9/front.webp"
+  ],
+  "galleryImages": [
+    "/assets/products/industrial/reviewed/mcipcb9/front.webp",
+    "/assets/products/industrial/reviewed/mcipcb9/rear.webp"
+  ],
+  "operatingRange": "−20°C to +60°C",
+  "tagline": "Dual-LAN industrial PC with DDR3L and DDR4 platform options",
+  "description": "MCIPCB9 uses Bay Trail J1900/N2840 with DDR3L in Type A, or Gemini Lake-R J4125 with DDR4 in Type B. The two configurations differ in HDMI capability, USB allocation and SATA/mSATA speed. A 145 × 127 × 38 mm enclosure combines dual RTL8111H LAN with serial headers and wireless expansion.",
+  "highlights": [
+    "J1900 / N2840 / J4125",
+    "DDR3L / DDR4 by Type",
+    "2 × RTL8111H LAN",
+    "145 × 127 × 38 mm"
+  ],
+  "specs": [
+    {
+      "label": "Model",
+      "value": "MCIPCB9"
+    },
+    {
+      "label": "Network",
+      "value": "2 × Realtek RTL8111H LAN"
+    },
+    {
+      "label": "Serial",
+      "value": "2 × COM RS-232 / RS-485 via internal headers; COM3/COM4 expansion headers, 2.0 mm pitch"
+    },
+    {
+      "label": "Audio",
+      "value": "Realtek ALC897, 7.1-channel HDA codec"
+    },
+    {
+      "label": "Wireless",
+      "value": "Mini PCIe (PCIe protocol) for optional Wi-Fi / 4G; 1 × Nano SIM"
+    },
+    {
+      "label": "GPIO",
+      "value": "8 GPIO channels"
+    },
+    {
+      "label": "Watchdog",
+      "value": "Watchdog timer"
+    },
+    {
+      "label": "BIOS",
+      "value": "AMI 64M BIOS; Winbond 25Q64JWSIQ"
+    },
+    {
+      "label": "Power-on features",
+      "value": "Auto Power On, PXE, Wake-on-LAN; AX-ATX pins 1–2: normal, pins 2–3: auto power-on"
+    },
+    {
+      "label": "Power",
+      "value": "12 V DC; 5.5 × 2.5 mm"
+    },
+    {
+      "label": "Dimensions",
+      "value": "145 × 127 × 38 mm; PCB 120 × 120 mm"
+    },
+    {
+      "label": "Operating Environment",
+      "value": "−20 to +60 °C; 5–95% RH, non-condensing"
+    },
+    {
+      "label": "Storage Environment",
+      "value": "−20 to +70 °C; 5–95% RH, non-condensing"
+    },
+    {
+      "label": "Configuration notes",
+      "value": "Processor, memory, USB, display and storage depend on Type A/B. Panel photos are reference views; optional routing changes the exposed ports."
+    }
+  ],
+  "galleryCards": [
+    {
+      "image": "/assets/products/industrial/reviewed/mcipcb9/front.webp",
+      "title": "MCIPCB9 · front panel"
+    },
+    {
+      "image": "/assets/products/industrial/reviewed/mcipcb9/rear.webp",
+      "title": "MCIPCB9 · rear panel"
+    }
+  ],
+  "specificationHeading": "MCIPCB9 hardware specifications",
+  "featureHeading": "Hardware and connections",
+  "advantageSummary": "Dual-LAN industrial PC with DDR3L and DDR4 platform options",
+  "features": [
+    {
+      "icon": "Network",
+      "title": "Network",
+      "description": "2 × Realtek RTL8111H LAN"
+    },
+    {
+      "icon": "Usb",
+      "title": "Serial",
+      "description": "2 × COM RS-232 / RS-485 via internal headers; COM3/COM4 expansion headers, 2.0 mm pitch"
+    },
+    {
+      "icon": "HardDrive",
+      "title": "Wireless",
+      "description": "Mini PCIe (PCIe protocol) for optional Wi-Fi / 4G; 1 × Nano SIM"
+    }
+  ],
+  "translations": {
+    "de": {
+      "tagline": "Dual-LAN-Industrie-PC mit DDR3L- und DDR4-Plattformen",
+      "description": "MCIPCB9 verwendet Bay Trail J1900/N2840 mit DDR3L in Typ A oder Gemini Lake-R J4125 mit DDR4 in Typ B. HDMI-Fähigkeiten, USB-Aufteilung und SATA/mSATA-Geschwindigkeit unterscheiden sich. Das 145 × 127 × 38 mm große Gehäuse kombiniert zwei RTL8111H-LAN-Ports mit seriellen Stiftleisten und Funkerweiterung.",
+      "highlights": [
+        "J1900 / N2840 / J4125",
+        "DDR3L / DDR4 je nach Typ",
+        "2 × RTL8111H LAN",
+        "145 × 127 × 38 mm"
+      ],
+      "specs": [
+        {
+          "label": "Modell",
+          "value": "MCIPCB9"
+        },
+        {
+          "label": "Netzwerk",
+          "value": "2 × Realtek RTL8111H LAN"
+        },
+        {
+          "label": "Serielle Schnittstellen",
+          "value": "2 × COM RS-232 / RS-485 über interne Stiftleisten; COM3/COM4-Erweiterungsleisten, Raster 2,0 mm"
+        },
+        {
+          "label": "Audio",
+          "value": "Realtek ALC897, 7.1-Kanal-HDA-Codec"
+        },
+        {
+          "label": "Funkverbindungen",
+          "value": "Mini PCIe (PCIe-Protokoll) für optionale WLAN-/4G-Module; 1 × Nano-SIM"
+        },
+        {
+          "label": "GPIO",
+          "value": "8 GPIO-Kanäle"
+        },
+        {
+          "label": "Watchdog",
+          "value": "Watchdog-Timer"
+        },
+        {
+          "label": "BIOS",
+          "value": "AMI 64M BIOS; Winbond 25Q64JWSIQ"
+        },
+        {
+          "label": "Einschaltfunktionen",
+          "value": "Automatisches Einschalten, PXE, Wake-on-LAN; AX-ATX Pins 1–2: normal, Pins 2–3: automatisches Einschalten"
+        },
+        {
+          "label": "Stromversorgung",
+          "value": "12 V DC; 5.5 × 2.5 mm"
+        },
+        {
+          "label": "Abmessungen",
+          "value": "145 × 127 × 38 mm; PCB 120 × 120 mm"
+        },
+        {
+          "label": "Betriebsbedingungen",
+          "value": "−20 bis +60 °C; 5–95 % relative Luftfeuchtigkeit, nicht kondensierend"
+        },
+        {
+          "label": "Lagerbedingungen",
+          "value": "−20 bis +70 °C; 5–95 % relative Luftfeuchtigkeit, nicht kondensierend"
+        },
+        {
+          "label": "Konfigurationshinweise",
+          "value": "Prozessor, Arbeitsspeicher, USB, Bildausgabe und Speicher hängen von Typ A/B ab. Die Fotos dienen als Referenz; optionale Signalführung verändert die externen Anschlüsse."
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/industrial/reviewed/mcipcb9/front.webp",
+          "title": "MCIPCB9 · Vorderseite"
+        },
+        {
+          "image": "/assets/products/industrial/reviewed/mcipcb9/rear.webp",
+          "title": "MCIPCB9 · Rückseite"
+        }
+      ],
+      "specificationHeading": "Technische Daten des MCIPCB9",
+      "featureHeading": "Hardware und Anschlüsse",
+      "advantageSummary": "Dual-LAN-Industrie-PC mit DDR3L- und DDR4-Plattformen",
+      "features": [
+        {
+          "icon": "Network",
+          "title": "Netzwerk",
+          "description": "2 × Realtek RTL8111H LAN"
+        },
+        {
+          "icon": "Usb",
+          "title": "Serielle Schnittstellen",
+          "description": "2 × COM RS-232 / RS-485 über interne Stiftleisten; COM3/COM4-Erweiterungsleisten, Raster 2,0 mm"
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Funkverbindungen",
+          "description": "Mini PCIe (PCIe-Protokoll) für optionale WLAN-/4G-Module; 1 × Nano-SIM"
+        }
+      ]
+    },
+    "fr": {
+      "tagline": "PC industriel à deux ports LAN avec plateformes DDR3L et DDR4",
+      "description": "Le MCIPCB9 utilise Bay Trail J1900/N2840 avec DDR3L pour le type A, ou Gemini Lake-R J4125 avec DDR4 pour le type B. Les capacités HDMI, la répartition USB et les débits SATA/mSATA diffèrent. Le boîtier de 145 × 127 × 38 mm réunit deux ports LAN RTL8111H, des connecteurs série internes et une extension sans fil.",
+      "highlights": [
+        "J1900 / N2840 / J4125",
+        "DDR3L / DDR4 selon le type",
+        "2 × RTL8111H LAN",
+        "145 × 127 × 38 mm"
+      ],
+      "specs": [
+        {
+          "label": "Modèle",
+          "value": "MCIPCB9"
+        },
+        {
+          "label": "Réseau",
+          "value": "2 × Realtek RTL8111H LAN"
+        },
+        {
+          "label": "Ports série",
+          "value": "2 × COM RS-232 / RS-485 par connecteurs internes ; extension COM3/COM4 au pas de 2,0 mm"
+        },
+        {
+          "label": "Audio",
+          "value": "Realtek ALC897, codec HDA 7.1 canaux"
+        },
+        {
+          "label": "Sans fil",
+          "value": "Mini PCIe (protocole PCIe) pour Wi-Fi / 4G en option ; 1 × Nano SIM"
+        },
+        {
+          "label": "GPIO",
+          "value": "8 voies GPIO"
+        },
+        {
+          "label": "Chien de garde",
+          "value": "Temporisateur de surveillance"
+        },
+        {
+          "label": "BIOS",
+          "value": "AMI 64M BIOS; Winbond 25Q64JWSIQ"
+        },
+        {
+          "label": "Fonctions de démarrage",
+          "value": "Démarrage automatique, PXE, Wake-on-LAN ; AX-ATX broches 1–2 : normal, broches 2–3 : démarrage automatique"
+        },
+        {
+          "label": "Alimentation",
+          "value": "12 V DC; 5.5 × 2.5 mm"
+        },
+        {
+          "label": "Dimensions",
+          "value": "145 × 127 × 38 mm; PCB 120 × 120 mm"
+        },
+        {
+          "label": "Conditions de fonctionnement",
+          "value": "−20 à +60 °C ; 5–95 % HR, sans condensation"
+        },
+        {
+          "label": "Conditions de stockage",
+          "value": "−20 à +70 °C ; 5–95 % HR, sans condensation"
+        },
+        {
+          "label": "Remarques de configuration",
+          "value": "Processeur, mémoire, USB, affichage et stockage dépendent du type A/B. Les photos sont indicatives ; le routage optionnel modifie les ports externes."
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/industrial/reviewed/mcipcb9/front.webp",
+          "title": "MCIPCB9 · face avant"
+        },
+        {
+          "image": "/assets/products/industrial/reviewed/mcipcb9/rear.webp",
+          "title": "MCIPCB9 · face arrière"
+        }
+      ],
+      "specificationHeading": "Caractéristiques techniques du MCIPCB9",
+      "featureHeading": "Matériel et connexions",
+      "advantageSummary": "PC industriel à deux ports LAN avec plateformes DDR3L et DDR4",
+      "features": [
+        {
+          "icon": "Network",
+          "title": "Réseau",
+          "description": "2 × Realtek RTL8111H LAN"
+        },
+        {
+          "icon": "Usb",
+          "title": "Ports série",
+          "description": "2 × COM RS-232 / RS-485 par connecteurs internes ; extension COM3/COM4 au pas de 2,0 mm"
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Sans fil",
+          "description": "Mini PCIe (protocole PCIe) pour Wi-Fi / 4G en option ; 1 × Nano SIM"
+        }
+      ]
+    },
+    "it": {
+      "tagline": "PC industriale dual LAN con piattaforme DDR3L e DDR4",
+      "description": "MCIPCB9 utilizza Bay Trail J1900/N2840 con DDR3L nel tipo A oppure Gemini Lake-R J4125 con DDR4 nel tipo B. Le capacità HDMI, la distribuzione USB e la velocità SATA/mSATA variano tra le configurazioni. Il case di 145 × 127 × 38 mm integra due LAN RTL8111H, connettori seriali interni ed espansione wireless.",
+      "highlights": [
+        "J1900 / N2840 / J4125",
+        "DDR3L / DDR4 in base al tipo",
+        "2 × RTL8111H LAN",
+        "145 × 127 × 38 mm"
+      ],
+      "specs": [
+        {
+          "label": "Modello",
+          "value": "MCIPCB9"
+        },
+        {
+          "label": "Rete",
+          "value": "2 × Realtek RTL8111H LAN"
+        },
+        {
+          "label": "Porte seriali",
+          "value": "2 × COM RS-232 / RS-485 tramite connettori interni; espansione COM3/COM4, passo 2,0 mm"
+        },
+        {
+          "label": "Audio",
+          "value": "Realtek ALC897, codec HDA a 7.1 canali"
+        },
+        {
+          "label": "Connettività wireless",
+          "value": "Mini PCIe (protocollo PCIe) per Wi-Fi / 4G opzionali; 1 × Nano SIM"
+        },
+        {
+          "label": "GPIO",
+          "value": "8 canali GPIO"
+        },
+        {
+          "label": "Watchdog",
+          "value": "Timer watchdog"
+        },
+        {
+          "label": "BIOS",
+          "value": "AMI 64M BIOS; Winbond 25Q64JWSIQ"
+        },
+        {
+          "label": "Funzioni di accensione",
+          "value": "Accensione automatica, PXE, Wake-on-LAN; AX-ATX pin 1–2: normale, pin 2–3: accensione automatica"
+        },
+        {
+          "label": "Alimentazione",
+          "value": "12 V DC; 5.5 × 2.5 mm"
+        },
+        {
+          "label": "Dimensioni",
+          "value": "145 × 127 × 38 mm; PCB 120 × 120 mm"
+        },
+        {
+          "label": "Condizioni operative",
+          "value": "Da −20 a +60 °C; 5–95 % UR, senza condensa"
+        },
+        {
+          "label": "Condizioni di stoccaggio",
+          "value": "Da −20 a +70 °C; 5–95 % UR, senza condensa"
+        },
+        {
+          "label": "Note sulla configurazione",
+          "value": "Processore, memoria, USB, video e archiviazione dipendono dal tipo A/B. Le foto sono indicative; l’instradamento opzionale modifica le porte esterne."
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/industrial/reviewed/mcipcb9/front.webp",
+          "title": "MCIPCB9 · pannello anteriore"
+        },
+        {
+          "image": "/assets/products/industrial/reviewed/mcipcb9/rear.webp",
+          "title": "MCIPCB9 · pannello posteriore"
+        }
+      ],
+      "specificationHeading": "Specifiche tecniche di MCIPCB9",
+      "featureHeading": "Hardware e connessioni",
+      "advantageSummary": "PC industriale dual LAN con piattaforme DDR3L e DDR4",
+      "features": [
+        {
+          "icon": "Network",
+          "title": "Rete",
+          "description": "2 × Realtek RTL8111H LAN"
+        },
+        {
+          "icon": "Usb",
+          "title": "Porte seriali",
+          "description": "2 × COM RS-232 / RS-485 tramite connettori interni; espansione COM3/COM4, passo 2,0 mm"
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Connettività wireless",
+          "description": "Mini PCIe (protocollo PCIe) per Wi-Fi / 4G opzionali; 1 × Nano SIM"
+        }
+      ]
+    },
+    "es": {
+      "tagline": "PC industrial de doble LAN con plataformas DDR3L y DDR4",
+      "description": "MCIPCB9 utiliza Bay Trail J1900/N2840 con DDR3L en el tipo A o Gemini Lake-R J4125 con DDR4 en el tipo B. Las capacidades HDMI, la distribución USB y la velocidad SATA/mSATA varían entre configuraciones. La carcasa de 145 × 127 × 38 mm combina dos LAN RTL8111H con conectores serie internos y ampliación inalámbrica.",
+      "highlights": [
+        "J1900 / N2840 / J4125",
+        "DDR3L / DDR4 según el tipo",
+        "2 × RTL8111H LAN",
+        "145 × 127 × 38 mm"
+      ],
+      "specs": [
+        {
+          "label": "Modelo",
+          "value": "MCIPCB9"
+        },
+        {
+          "label": "Red",
+          "value": "2 × Realtek RTL8111H LAN"
+        },
+        {
+          "label": "Puertos serie",
+          "value": "2 × COM RS-232 / RS-485 mediante conectores internos; ampliación COM3/COM4, paso de 2,0 mm"
+        },
+        {
+          "label": "Audio",
+          "value": "Realtek ALC897, códec HDA de 7.1 canales"
+        },
+        {
+          "label": "Conectividad inalámbrica",
+          "value": "Mini PCIe (protocolo PCIe) para Wi-Fi / 4G opcionales; 1 × Nano SIM"
+        },
+        {
+          "label": "GPIO",
+          "value": "8 canales GPIO"
+        },
+        {
+          "label": "Watchdog",
+          "value": "Temporizador watchdog"
+        },
+        {
+          "label": "BIOS",
+          "value": "AMI 64M BIOS; Winbond 25Q64JWSIQ"
+        },
+        {
+          "label": "Funciones de encendido",
+          "value": "Encendido automático, PXE, Wake-on-LAN; AX-ATX pines 1–2: normal, pines 2–3: encendido automático"
+        },
+        {
+          "label": "Alimentación",
+          "value": "12 V DC; 5.5 × 2.5 mm"
+        },
+        {
+          "label": "Dimensiones",
+          "value": "145 × 127 × 38 mm; PCB 120 × 120 mm"
+        },
+        {
+          "label": "Condiciones de funcionamiento",
+          "value": "De −20 a +60 °C; 5–95 % HR, sin condensación"
+        },
+        {
+          "label": "Condiciones de almacenamiento",
+          "value": "De −20 a +70 °C; 5–95 % HR, sin condensación"
+        },
+        {
+          "label": "Notas de configuración",
+          "value": "Procesador, memoria, USB, vídeo y almacenamiento dependen del tipo A/B. Las fotos son de referencia; el enrutamiento opcional cambia los puertos externos."
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/industrial/reviewed/mcipcb9/front.webp",
+          "title": "MCIPCB9 · panel frontal"
+        },
+        {
+          "image": "/assets/products/industrial/reviewed/mcipcb9/rear.webp",
+          "title": "MCIPCB9 · panel trasero"
+        }
+      ],
+      "specificationHeading": "Especificaciones de MCIPCB9",
+      "featureHeading": "Hardware y conexiones",
+      "advantageSummary": "PC industrial de doble LAN con plataformas DDR3L y DDR4",
+      "features": [
+        {
+          "icon": "Network",
+          "title": "Red",
+          "description": "2 × Realtek RTL8111H LAN"
+        },
+        {
+          "icon": "Usb",
+          "title": "Puertos serie",
+          "description": "2 × COM RS-232 / RS-485 mediante conectores internos; ampliación COM3/COM4, paso de 2,0 mm"
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Conectividad inalámbrica",
+          "description": "Mini PCIe (protocolo PCIe) para Wi-Fi / 4G opcionales; 1 × Nano SIM"
+        }
+      ]
+    }
+  },
+  "legacyNames": [
+    "MCIPCB16"
+  ],
+  "sourceBrochures": [
+    "工控机IPC/B系列/MCIPCB9 brochure.pdf"
+  ],
+  "skus": [
+    {
+      "key": "type-a",
+      "label": "Type A · J1900 / N2840",
+      "labelTranslations": {
+        "de": "Typ A · J1900 / N2840",
+        "fr": "Type A · J1900 / N2840",
+        "it": "Tipo A · J1900 / N2840",
+        "es": "Tipo A · J1900 / N2840"
+      },
+      "legacyNames": [
+        "MCIPCB9A",
+        "MCIPCB16A"
+      ],
+      "image": "/assets/products/industrial/reviewed/mcipcb9/front.webp",
+      "specs": [
+        {
+          "label": "CPU",
+          "value": "Intel Celeron J1900 / N2840 (Bay Trail)"
+        },
+        {
+          "label": "Graphics",
+          "value": "Intel HD Graphics"
+        },
+        {
+          "label": "Memory",
+          "value": "1 × DDR3L SO-DIMM 1333 MHz; 8 GB maximum"
+        },
+        {
+          "label": "Display",
+          "value": "HDMI 1.2: 1080p 60 Hz; VGA: 1080p 60 Hz; optional HDMI replaces VGA"
+        },
+        {
+          "label": "Storage",
+          "value": "1 × SATA 2.0 + 1 × mSATA 2.0; 3 Gb/s; optional Mini PCIe instead of mSATA"
+        },
+        {
+          "label": "USB",
+          "value": "5 × USB 2.0 (FE1) + 1 × USB 3.0; external; USB 2.0 may be routed to headers"
+        },
+        {
+          "label": "Internal USB",
+          "value": "1 × USB 2.0; one shared with 4G"
+        },
+        {
+          "label": "Network",
+          "value": "2 × RTL8111H Gigabit LAN"
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/industrial/reviewed/mcipcb9/front.webp",
+          "title": "MCIPCB9 · front panel"
+        },
+        {
+          "image": "/assets/products/industrial/reviewed/mcipcb9/rear.webp",
+          "title": "MCIPCB9 · rear panel"
+        }
+      ],
+      "translations": {
+        "de": {
+          "specs": [
+            {
+              "label": "Prozessor",
+              "value": "Intel Celeron J1900 / N2840 (Bay Trail)"
+            },
+            {
+              "label": "Grafik",
+              "value": "Intel HD Graphics"
+            },
+            {
+              "label": "Arbeitsspeicher",
+              "value": "1 × DDR3L SO-DIMM 1333 MHz; 8 GB maximal"
+            },
+            {
+              "label": "Bildausgabe",
+              "value": "HDMI 1.2: 1080p 60 Hz; VGA: 1080p 60 Hz; optional HDMI statt VGA"
+            },
+            {
+              "label": "Massenspeicher",
+              "value": "1 × SATA 2.0 + 1 × mSATA 2.0; 3 Gb/s; optional Mini PCIe statt mSATA"
+            },
+            {
+              "label": "USB",
+              "value": "5 × USB 2.0 (FE1) + 1 × USB 3.0; extern; USB 2.0 optional über Stiftleisten"
+            },
+            {
+              "label": "Interne USB-Anschlüsse",
+              "value": "1 × USB 2.0; einer gemeinsam mit 4G"
+            },
+            {
+              "label": "Netzwerk",
+              "value": "2 × RTL8111H Gigabit LAN"
+            }
+          ],
+          "galleryCards": [
+            {
+              "image": "/assets/products/industrial/reviewed/mcipcb9/front.webp",
+              "title": "MCIPCB9 · Vorderseite"
+            },
+            {
+              "image": "/assets/products/industrial/reviewed/mcipcb9/rear.webp",
+              "title": "MCIPCB9 · Rückseite"
+            }
+          ]
+        },
+        "fr": {
+          "specs": [
+            {
+              "label": "Processeur",
+              "value": "Intel Celeron J1900 / N2840 (Bay Trail)"
+            },
+            {
+              "label": "Graphiques",
+              "value": "Intel HD Graphics"
+            },
+            {
+              "label": "Mémoire",
+              "value": "1 × DDR3L SO-DIMM 1333 MHz; 8 GB maximum"
+            },
+            {
+              "label": "Affichage",
+              "value": "HDMI 1.2: 1080p 60 Hz; VGA: 1080p 60 Hz; HDMI en option à la place de VGA"
+            },
+            {
+              "label": "Stockage",
+              "value": "1 × SATA 2.0 + 1 × mSATA 2.0; 3 Gb/s; Mini PCIe en option à la place du mSATA"
+            },
+            {
+              "label": "USB",
+              "value": "5 × USB 2.0 (FE1) + 1 × USB 3.0; externes ; USB 2.0 orientable vers connecteurs internes"
+            },
+            {
+              "label": "USB interne",
+              "value": "1 × USB 2.0; un partagé avec la 4G"
+            },
+            {
+              "label": "Réseau",
+              "value": "2 × RTL8111H Gigabit LAN"
+            }
+          ],
+          "galleryCards": [
+            {
+              "image": "/assets/products/industrial/reviewed/mcipcb9/front.webp",
+              "title": "MCIPCB9 · face avant"
+            },
+            {
+              "image": "/assets/products/industrial/reviewed/mcipcb9/rear.webp",
+              "title": "MCIPCB9 · face arrière"
+            }
+          ]
+        },
+        "it": {
+          "specs": [
+            {
+              "label": "Processore",
+              "value": "Intel Celeron J1900 / N2840 (Bay Trail)"
+            },
+            {
+              "label": "Grafica",
+              "value": "Intel HD Graphics"
+            },
+            {
+              "label": "Memoria",
+              "value": "1 × DDR3L SO-DIMM 1333 MHz; 8 GB massimo"
+            },
+            {
+              "label": "Uscite video",
+              "value": "HDMI 1.2: 1080p 60 Hz; VGA: 1080p 60 Hz; HDMI opzionale al posto di VGA"
+            },
+            {
+              "label": "Archiviazione",
+              "value": "1 × SATA 2.0 + 1 × mSATA 2.0; 3 Gb/s; Mini PCIe opzionale al posto di mSATA"
+            },
+            {
+              "label": "USB",
+              "value": "5 × USB 2.0 (FE1) + 1 × USB 3.0; esterne; USB 2.0 instradabile sui connettori interni"
+            },
+            {
+              "label": "USB interni",
+              "value": "1 × USB 2.0; uno condiviso con 4G"
+            },
+            {
+              "label": "Rete",
+              "value": "2 × RTL8111H Gigabit LAN"
+            }
+          ],
+          "galleryCards": [
+            {
+              "image": "/assets/products/industrial/reviewed/mcipcb9/front.webp",
+              "title": "MCIPCB9 · pannello anteriore"
+            },
+            {
+              "image": "/assets/products/industrial/reviewed/mcipcb9/rear.webp",
+              "title": "MCIPCB9 · pannello posteriore"
+            }
+          ]
+        },
+        "es": {
+          "specs": [
+            {
+              "label": "Procesador",
+              "value": "Intel Celeron J1900 / N2840 (Bay Trail)"
+            },
+            {
+              "label": "Gráficos",
+              "value": "Intel HD Graphics"
+            },
+            {
+              "label": "Memoria",
+              "value": "1 × DDR3L SO-DIMM 1333 MHz; 8 GB máximo"
+            },
+            {
+              "label": "Salidas de vídeo",
+              "value": "HDMI 1.2: 1080p 60 Hz; VGA: 1080p 60 Hz; HDMI opcional en lugar de VGA"
+            },
+            {
+              "label": "Almacenamiento",
+              "value": "1 × SATA 2.0 + 1 × mSATA 2.0; 3 Gb/s; Mini PCIe opcional en lugar de mSATA"
+            },
+            {
+              "label": "USB",
+              "value": "5 × USB 2.0 (FE1) + 1 × USB 3.0; externos; USB 2.0 puede enrutarse a conectores internos"
+            },
+            {
+              "label": "USB internos",
+              "value": "1 × USB 2.0; uno compartido con 4G"
+            },
+            {
+              "label": "Red",
+              "value": "2 × RTL8111H Gigabit LAN"
+            }
+          ],
+          "galleryCards": [
+            {
+              "image": "/assets/products/industrial/reviewed/mcipcb9/front.webp",
+              "title": "MCIPCB9 · panel frontal"
+            },
+            {
+              "image": "/assets/products/industrial/reviewed/mcipcb9/rear.webp",
+              "title": "MCIPCB9 · panel trasero"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "type-b",
+      "label": "Type B · J4125",
+      "labelTranslations": {
+        "de": "Typ B · J4125",
+        "fr": "Type B · J4125",
+        "it": "Tipo B · J4125",
+        "es": "Tipo B · J4125"
+      },
+      "legacyNames": [
+        "MCIPCB9B",
+        "MCIPCB16B"
+      ],
+      "image": "/assets/products/industrial/reviewed/mcipcb9/front.webp",
+      "specs": [
+        {
+          "label": "CPU",
+          "value": "Intel Celeron J4125 (Gemini Lake-R)"
+        },
+        {
+          "label": "Graphics",
+          "value": "Intel UHD Graphics 600"
+        },
+        {
+          "label": "Memory",
+          "value": "1 × DDR4 SO-DIMM 2400 MHz; 16 GB maximum"
+        },
+        {
+          "label": "Display",
+          "value": "HDMI 1.4: 4K 30 Hz; VGA: 1080p 60 Hz (CS5212); optional HDMI replaces VGA"
+        },
+        {
+          "label": "Storage",
+          "value": "1 × SATA 3.0 + 1 × mSATA 3.0; 6 Gb/s; optional Mini PCIe instead of mSATA"
+        },
+        {
+          "label": "USB",
+          "value": "2 × USB 2.0 + 4 × USB 3.0; external; USB 2.0 may be routed to headers"
+        },
+        {
+          "label": "Internal USB",
+          "value": "2 × USB 2.0; one shared with 4G"
+        },
+        {
+          "label": "Network",
+          "value": "2 × RTL8111H LAN; LAN1 optional header; LAN2 optionally replaced by 2 × USB shared with internal USB"
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/industrial/reviewed/mcipcb9/front.webp",
+          "title": "MCIPCB9 · front panel"
+        },
+        {
+          "image": "/assets/products/industrial/reviewed/mcipcb9/rear.webp",
+          "title": "MCIPCB9 · rear panel"
+        }
+      ],
+      "translations": {
+        "de": {
+          "specs": [
+            {
+              "label": "Prozessor",
+              "value": "Intel Celeron J4125 (Gemini Lake-R)"
+            },
+            {
+              "label": "Grafik",
+              "value": "Intel UHD Graphics 600"
+            },
+            {
+              "label": "Arbeitsspeicher",
+              "value": "1 × DDR4 SO-DIMM 2400 MHz; 16 GB maximal"
+            },
+            {
+              "label": "Bildausgabe",
+              "value": "HDMI 1.4: 4K 30 Hz; VGA: 1080p 60 Hz (CS5212); optional HDMI statt VGA"
+            },
+            {
+              "label": "Massenspeicher",
+              "value": "1 × SATA 3.0 + 1 × mSATA 3.0; 6 Gb/s; optional Mini PCIe statt mSATA"
+            },
+            {
+              "label": "USB",
+              "value": "2 × USB 2.0 + 4 × USB 3.0; extern; USB 2.0 optional über Stiftleisten"
+            },
+            {
+              "label": "Interne USB-Anschlüsse",
+              "value": "2 × USB 2.0; einer gemeinsam mit 4G"
+            },
+            {
+              "label": "Netzwerk",
+              "value": "2 × RTL8111H LAN; LAN1 optional als Stiftleiste; LAN2 optional durch 2 × USB ersetzt, gemeinsam mit internen USB"
+            }
+          ],
+          "galleryCards": [
+            {
+              "image": "/assets/products/industrial/reviewed/mcipcb9/front.webp",
+              "title": "MCIPCB9 · Vorderseite"
+            },
+            {
+              "image": "/assets/products/industrial/reviewed/mcipcb9/rear.webp",
+              "title": "MCIPCB9 · Rückseite"
+            }
+          ]
+        },
+        "fr": {
+          "specs": [
+            {
+              "label": "Processeur",
+              "value": "Intel Celeron J4125 (Gemini Lake-R)"
+            },
+            {
+              "label": "Graphiques",
+              "value": "Intel UHD Graphics 600"
+            },
+            {
+              "label": "Mémoire",
+              "value": "1 × DDR4 SO-DIMM 2400 MHz; 16 GB maximum"
+            },
+            {
+              "label": "Affichage",
+              "value": "HDMI 1.4: 4K 30 Hz; VGA: 1080p 60 Hz (CS5212); HDMI en option à la place de VGA"
+            },
+            {
+              "label": "Stockage",
+              "value": "1 × SATA 3.0 + 1 × mSATA 3.0; 6 Gb/s; Mini PCIe en option à la place du mSATA"
+            },
+            {
+              "label": "USB",
+              "value": "2 × USB 2.0 + 4 × USB 3.0; externes ; USB 2.0 orientable vers connecteurs internes"
+            },
+            {
+              "label": "USB interne",
+              "value": "2 × USB 2.0; un partagé avec la 4G"
+            },
+            {
+              "label": "Réseau",
+              "value": "2 × RTL8111H LAN ; LAN1 orientable vers un connecteur interne ; LAN2 remplaçable par 2 × USB partagés avec les USB internes"
+            }
+          ],
+          "galleryCards": [
+            {
+              "image": "/assets/products/industrial/reviewed/mcipcb9/front.webp",
+              "title": "MCIPCB9 · face avant"
+            },
+            {
+              "image": "/assets/products/industrial/reviewed/mcipcb9/rear.webp",
+              "title": "MCIPCB9 · face arrière"
+            }
+          ]
+        },
+        "it": {
+          "specs": [
+            {
+              "label": "Processore",
+              "value": "Intel Celeron J4125 (Gemini Lake-R)"
+            },
+            {
+              "label": "Grafica",
+              "value": "Intel UHD Graphics 600"
+            },
+            {
+              "label": "Memoria",
+              "value": "1 × DDR4 SO-DIMM 2400 MHz; 16 GB massimo"
+            },
+            {
+              "label": "Uscite video",
+              "value": "HDMI 1.4: 4K 30 Hz; VGA: 1080p 60 Hz (CS5212); HDMI opzionale al posto di VGA"
+            },
+            {
+              "label": "Archiviazione",
+              "value": "1 × SATA 3.0 + 1 × mSATA 3.0; 6 Gb/s; Mini PCIe opzionale al posto di mSATA"
+            },
+            {
+              "label": "USB",
+              "value": "2 × USB 2.0 + 4 × USB 3.0; esterne; USB 2.0 instradabile sui connettori interni"
+            },
+            {
+              "label": "USB interni",
+              "value": "2 × USB 2.0; uno condiviso con 4G"
+            },
+            {
+              "label": "Rete",
+              "value": "2 × RTL8111H LAN; LAN1 opzionale su connettore interno; LAN2 sostituibile con 2 × USB condivise con USB interni"
+            }
+          ],
+          "galleryCards": [
+            {
+              "image": "/assets/products/industrial/reviewed/mcipcb9/front.webp",
+              "title": "MCIPCB9 · pannello anteriore"
+            },
+            {
+              "image": "/assets/products/industrial/reviewed/mcipcb9/rear.webp",
+              "title": "MCIPCB9 · pannello posteriore"
+            }
+          ]
+        },
+        "es": {
+          "specs": [
+            {
+              "label": "Procesador",
+              "value": "Intel Celeron J4125 (Gemini Lake-R)"
+            },
+            {
+              "label": "Gráficos",
+              "value": "Intel UHD Graphics 600"
+            },
+            {
+              "label": "Memoria",
+              "value": "1 × DDR4 SO-DIMM 2400 MHz; 16 GB máximo"
+            },
+            {
+              "label": "Salidas de vídeo",
+              "value": "HDMI 1.4: 4K 30 Hz; VGA: 1080p 60 Hz (CS5212); HDMI opcional en lugar de VGA"
+            },
+            {
+              "label": "Almacenamiento",
+              "value": "1 × SATA 3.0 + 1 × mSATA 3.0; 6 Gb/s; Mini PCIe opcional en lugar de mSATA"
+            },
+            {
+              "label": "USB",
+              "value": "2 × USB 2.0 + 4 × USB 3.0; externos; USB 2.0 puede enrutarse a conectores internos"
+            },
+            {
+              "label": "USB internos",
+              "value": "2 × USB 2.0; uno compartido con 4G"
+            },
+            {
+              "label": "Red",
+              "value": "2 × RTL8111H LAN; LAN1 opcional en conector interno; LAN2 sustituible por 2 × USB compartidos con USB internos"
+            }
+          ],
+          "galleryCards": [
+            {
+              "image": "/assets/products/industrial/reviewed/mcipcb9/front.webp",
+              "title": "MCIPCB9 · panel frontal"
+            },
+            {
+              "image": "/assets/products/industrial/reviewed/mcipcb9/rear.webp",
+              "title": "MCIPCB9 · panel trasero"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "sourceBrochure": "工控机IPC/B系列/MCIPCB9 brochure.pdf",
+  "sourceSha256": "7cefd756bbdec57d0ce51fc0f9bc10bf0c07ec64d1fdefb40f68b685091c3f1f",
+  "specifications": [
+    {
+      "label": "Model",
+      "value": "MCIPCB9"
+    },
+    {
+      "label": "Network",
+      "value": "2 × Realtek RTL8111H LAN"
+    },
+    {
+      "label": "Serial",
+      "value": "2 × COM RS-232 / RS-485 via internal headers; COM3/COM4 expansion headers, 2.0 mm pitch"
+    },
+    {
+      "label": "Audio",
+      "value": "Realtek ALC897, 7.1-channel HDA codec"
+    },
+    {
+      "label": "Wireless",
+      "value": "Mini PCIe (PCIe protocol) for optional Wi-Fi / 4G; 1 × Nano SIM"
+    },
+    {
+      "label": "GPIO",
+      "value": "8 GPIO channels"
+    },
+    {
+      "label": "Watchdog",
+      "value": "Watchdog timer"
+    },
+    {
+      "label": "BIOS",
+      "value": "AMI 64M BIOS; Winbond 25Q64JWSIQ"
+    },
+    {
+      "label": "Power-on features",
+      "value": "Auto Power On, PXE, Wake-on-LAN; AX-ATX pins 1–2: normal, pins 2–3: auto power-on"
+    },
+    {
+      "label": "Power",
+      "value": "12 V DC; 5.5 × 2.5 mm"
+    },
+    {
+      "label": "Dimensions",
+      "value": "145 × 127 × 38 mm; PCB 120 × 120 mm"
+    },
+    {
+      "label": "Operating Environment",
+      "value": "−20 to +60 °C; 5–95% RH, non-condensing"
+    },
+    {
+      "label": "Storage Environment",
+      "value": "−20 to +70 °C; 5–95% RH, non-condensing"
+    },
+    {
+      "label": "Configuration notes",
+      "value": "Processor, memory, USB, display and storage depend on Type A/B. Panel photos are reference views; optional routing changes the exposed ports."
+    }
+  ]
+}

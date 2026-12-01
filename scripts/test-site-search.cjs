@@ -101,6 +101,34 @@ for (const [id, legacyNames] of Object.entries(commercialLegacyNames)) {
   }
 }
 for (const entry of products) assert.equal(searchSite(entry.title)[0]?.href, entry.href);
+// December brochure revisions and the user-confirmed model renames.
+{
+  const reviewed = [...industrialCatalog, ...load('lib/firewall-catalog.ts').firewallCatalog];
+  for (const [query, id] of [
+    ['MCIPCA1 N150', 'mcipca1'], ['MCIPCA2 J5005', 'mcipca2'], ['MCIPCA2 J4105', 'mcipca2'],
+    ['MCIPCB11 DDR3L', 'mcipcb11'], ['MCSRG1 AMD 2.5GbE', 'mcsrg1'],
+    ['MCSRG31F', 'mcsrg2'], ['MCIPCB16', 'mcipcb9'],
+  ]) assert(searchSite(query).some(entry => entry.href.endsWith(`/${id}`)), query);
+  for (const query of ['MCIPCB11 N100', 'MCIPCB11 DDR4', 'MCIPCA1 J6426']) assert.equal(searchSite(query).length, 0, query);
+  assert(searchSite('MCIPCB9 DDR3L').some(entry => entry.href.endsWith('#sku-type-a')));
+  assert(searchSite('MCIPCB9 J4125 DDR4').some(entry => entry.href.endsWith('#sku-type-b')));
+  assert(!reviewed.some(item => ['mcipcb16', 'mcsrg31f'].includes(item.id)));
+  for (const id of ['mcipca1', 'mcipca2', 'mcipcb11', 'mcipcb9', 'mcsrg1', 'mcsrg2']) {
+    const item = reviewed.find(item => item.id === id);
+    assert(item);
+    assert.equal(Object.keys(item.translations).length, 4);
+    for (const copy of [item, ...Object.values(item.translations)]) {
+      assert.equal(copy.specs.length, item.specs.length);
+      assert.equal(copy.galleryCards.length, 2);
+      assert(copy.description && copy.features.length === 3);
+      assert.equal(new Set(copy.specs.map(spec => spec.label)).size, copy.specs.length);
+    }
+  }
+  const family = reviewed.find(item => item.id === 'mcipcb9');
+  for (const sku of family.skus) {
+    for (const lang of ['de', 'fr', 'it', 'es']) assert.equal(sku.translations[lang].specs.length, sku.specs.length);
+  }
+}
 const mcsrc26 = load('lib/firewall-catalog.ts').firewallCatalog.find(item => item.id === 'mcsrc26');
 assert.equal(mcsrc26.series, '10G');
 assert.equal(mcsrc26.skus, undefined);
@@ -229,7 +257,8 @@ for (const [name, target] of Object.entries({
   MCIPCB13A: 'mcipcb13#sku-type-a', MCIPCB13B: 'mcipcb13#sku-type-b',
   MCIPCB14F: 'mcipcb14#sku-fan',
   MCIPCB15A: 'mcipcb15#sku-type-a', MCIPCB15B: 'mcipcb15#sku-type-b', MCIPCB15C: 'mcipcb15#sku-type-c', MCIPCB15D: 'mcipcb15#sku-type-d', MCIPCB15E: 'mcipcb15#sku-fan',
-  MCIPCB16A: 'mcipcb16#sku-type-a', MCIPCB16B: 'mcipcb16#sku-type-b',
+  MCIPCB16A: 'mcipcb9#sku-type-a', MCIPCB16B: 'mcipcb9#sku-type-b',
+  MCIPCB9A: 'mcipcb9#sku-type-a', MCIPCB9B: 'mcipcb9#sku-type-b',
 })) assert.equal(searchSite(name)[0]?.href, `/products/industrial-mini-pc/${target}`);
 assert(searchSite('12-19V').some(item => item.href === '/products/industrial-mini-pc/mcipcb15#sku-fan'));
 assert(!searchSite('12-19V').some(item => item.href === '/products/industrial-mini-pc/mcipcb15#sku-type-a'));

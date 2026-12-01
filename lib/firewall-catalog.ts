@@ -1,3 +1,5 @@
+import mcsrg1 from '@/content/products/items/mcsrg1.json';
+import mcsrg2 from '@/content/products/items/mcsrg2.json';
 import { applyBrochureSpecCorrections } from '@/lib/brochure-spec-corrections';
 import { firewallBrochureSpecs } from '@/lib/firewall-brochure-specs';
 import { octoberFirewallProducts } from '@/lib/october-network-products';
@@ -311,6 +313,6 @@ export const firewallCatalog: FirewallCatalogItem[] = [
     dimensions: '1U, 440 x 319 x 45 mm', operatingRange: '0°C to 60°C', galleryCount: 3,
     highlights: ['Intel Celeron J6412', '6 x Intel 2.5GbE', 'DDR4 up to 64GB', '1U rackmount chassis'],
   }),
-].filter(item => !firewallProductAliases[item.id]).concat(octoberFirewallProducts).map(applyBrochureSpecCorrections);
+].filter(item => !firewallProductAliases[item.id]).concat(octoberFirewallProducts, [mcsrg1, mcsrg2] as FirewallCatalogItem[]).map(applyBrochureSpecCorrections);
 
 export const firewallSeriesOrder: FirewallSeriesCode[] = ['2L', '4L', '6L', '10G', '1U'];

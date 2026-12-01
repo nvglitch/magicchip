@@ -1,0 +1,638 @@
+{
+  "id": "mcipca2",
+  "name": "MCIPCA2",
+  "category": "industrial-mini-pc",
+  "series": "A",
+  "published": true,
+  "image": "/assets/products/industrial/reviewed/mcipca2/front.webp",
+  "images": [
+    "/assets/products/industrial/reviewed/mcipca2/front.webp"
+  ],
+  "galleryImages": [
+    "/assets/products/industrial/reviewed/mcipca2/front.webp",
+    "/assets/products/industrial/reviewed/mcipca2/rear.webp"
+  ],
+  "operatingRange": "−20°C to +60°C",
+  "tagline": "J4125 / J5005 / J4105 industrial PC with four Gigabit LAN ports",
+  "description": "MCIPCA2 offers Intel J4125, J5005 or J4105 with up to 8 GB DDR4, four Intel i211/i210 Gigabit LAN ports and one DB9 RS-232 port. HDMI, six USB ports, HDD/SSD and mSATA storage connections fit a 135 × 127 × 38.7 mm enclosure. Mini PCIe and a SIM slot support optional wireless or cellular modules.",
+  "highlights": [
+    "Intel J4125 / J5005 / J4105",
+    "4 × Intel Gigabit LAN",
+    "1 × DB9 RS-232 COM",
+    "135 × 127 × 38.7 mm"
+  ],
+  "specs": [
+    {
+      "label": "Model",
+      "value": "MCIPCA2"
+    },
+    {
+      "label": "CPU",
+      "value": "Intel J4125 / J5005 / J4105"
+    },
+    {
+      "label": "Memory",
+      "value": "1 × DDR4 SO-DIMM, up to 8 GB"
+    },
+    {
+      "label": "Network",
+      "value": "4 × Intel i211/i210 Gigabit RJ45 LAN"
+    },
+    {
+      "label": "Serial",
+      "value": "1 × DB9 RS-232 COM"
+    },
+    {
+      "label": "Display",
+      "value": "1 × HDMI"
+    },
+    {
+      "label": "USB",
+      "value": "4 × USB 2.0 + 2 × USB 3.0"
+    },
+    {
+      "label": "Storage",
+      "value": "1 × HDD/SSD + 1 × mSATA"
+    },
+    {
+      "label": "Expansion",
+      "value": "1 × full-size Mini PCIe; SIM; optional Wi-Fi / Bluetooth / 3G / 4G modules"
+    },
+    {
+      "label": "Power",
+      "value": "12 V DC"
+    },
+    {
+      "label": "Dimensions",
+      "value": "135 × 127 × 38.7 mm"
+    },
+    {
+      "label": "Weight",
+      "value": "1 kg"
+    },
+    {
+      "label": "System",
+      "value": "Windows 10 / WES 10 / Linux"
+    },
+    {
+      "label": "Operating Environment",
+      "value": "−20 to +60 °C; 10–90% RH, non-condensing"
+    },
+    {
+      "label": "Storage Environment",
+      "value": "−30 to +70 °C; 10–90% RH at 30 °C, non-condensing"
+    },
+    {
+      "label": "Front I/O",
+      "value": "Power / reset buttons; 4 × USB 2.0; 2 × USB 3.0; 1 × DB9 RS-232 COM"
+    },
+    {
+      "label": "Rear I/O",
+      "value": "4 × RJ45 Gigabit LAN; HDMI; power/HDD LEDs; 12 V DC input; 2 × antenna connectors"
+    }
+  ],
+  "galleryCards": [
+    {
+      "image": "/assets/products/industrial/reviewed/mcipca2/front.webp",
+      "title": "MCIPCA2 · front panel"
+    },
+    {
+      "image": "/assets/products/industrial/reviewed/mcipca2/rear.webp",
+      "title": "MCIPCA2 · rear panel"
+    }
+  ],
+  "specificationHeading": "MCIPCA2 hardware specifications",
+  "featureHeading": "Hardware and connections",
+  "advantageSummary": "J4125 / J5005 / J4105 industrial PC with four Gigabit LAN ports",
+  "features": [
+    {
+      "icon": "Cpu",
+      "title": "CPU",
+      "description": "Intel J4125 / J5005 / J4105"
+    },
+    {
+      "icon": "Network",
+      "title": "Network",
+      "description": "4 × Intel i211/i210 Gigabit RJ45 LAN"
+    },
+    {
+      "icon": "HardDrive",
+      "title": "Expansion",
+      "description": "1 × full-size Mini PCIe; SIM; optional Wi-Fi / Bluetooth / 3G / 4G modules"
+    }
+  ],
+  "translations": {
+    "de": {
+      "tagline": "Industrie-PC mit J4125 / J5005 / J4105 und vier Gigabit-LAN-Ports",
+      "description": "MCIPCA2 bietet Intel J4125, J5005 oder J4105 mit bis zu 8 GB DDR4, vier Intel-i211/i210-Gigabit-LAN-Ports und einem DB9-RS-232-Port. HDMI, sechs USB-Anschlüsse sowie HDD/SSD- und mSATA-Anschlüsse sind in einem 135 × 127 × 38,7 mm großen Gehäuse untergebracht. Mini PCIe und ein SIM-Steckplatz ermöglichen optionale Funk- oder Mobilfunkmodule.",
+      "highlights": [
+        "Intel J4125 / J5005 / J4105",
+        "4 × Intel Gigabit LAN",
+        "1 × DB9 RS-232 COM",
+        "135 × 127 × 38.7 mm"
+      ],
+      "specs": [
+        {
+          "label": "Modell",
+          "value": "MCIPCA2"
+        },
+        {
+          "label": "Prozessor",
+          "value": "Intel J4125 / J5005 / J4105"
+        },
+        {
+          "label": "Arbeitsspeicher",
+          "value": "1 × DDR4 SO-DIMM, bis zu 8 GB"
+        },
+        {
+          "label": "Netzwerk",
+          "value": "4 × Intel i211/i210 Gigabit RJ45 LAN"
+        },
+        {
+          "label": "Serielle Schnittstellen",
+          "value": "1 × DB9 RS-232 COM"
+        },
+        {
+          "label": "Bildausgabe",
+          "value": "1 × HDMI"
+        },
+        {
+          "label": "USB",
+          "value": "4 × USB 2.0 + 2 × USB 3.0"
+        },
+        {
+          "label": "Massenspeicher",
+          "value": "1 × HDD/SSD + 1 × mSATA"
+        },
+        {
+          "label": "Erweiterung",
+          "value": "1 × Full-Size-Mini-PCIe; SIM; optionale WLAN-/Bluetooth-/3G-/4G-Module"
+        },
+        {
+          "label": "Stromversorgung",
+          "value": "12 V DC"
+        },
+        {
+          "label": "Abmessungen",
+          "value": "135 × 127 × 38.7 mm"
+        },
+        {
+          "label": "Gewicht",
+          "value": "1 kg"
+        },
+        {
+          "label": "Betriebssystem",
+          "value": "Windows 10 / WES 10 / Linux"
+        },
+        {
+          "label": "Betriebsbedingungen",
+          "value": "−20 bis +60 °C; 10–90 % relative Luftfeuchtigkeit, nicht kondensierend"
+        },
+        {
+          "label": "Lagerbedingungen",
+          "value": "−30 bis +70 °C; 10–90 % relative Luftfeuchtigkeit bei 30 °C, nicht kondensierend"
+        },
+        {
+          "label": "Frontanschlüsse",
+          "value": "Ein-/Aus- und Reset-Taste; 4 × USB 2.0; 2 × USB 3.0; 1 × DB9 RS-232 COM"
+        },
+        {
+          "label": "Rückseitige Anschlüsse",
+          "value": "4 × RJ45-Gigabit-LAN; HDMI; Betriebs-/HDD-LEDs; 12-V-DC-Eingang; 2 × Antennenanschlüsse"
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/industrial/reviewed/mcipca2/front.webp",
+          "title": "MCIPCA2 · Vorderseite"
+        },
+        {
+          "image": "/assets/products/industrial/reviewed/mcipca2/rear.webp",
+          "title": "MCIPCA2 · Rückseite"
+        }
+      ],
+      "specificationHeading": "Technische Daten des MCIPCA2",
+      "featureHeading": "Hardware und Anschlüsse",
+      "advantageSummary": "Industrie-PC mit J4125 / J5005 / J4105 und vier Gigabit-LAN-Ports",
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Prozessor",
+          "description": "Intel J4125 / J5005 / J4105"
+        },
+        {
+          "icon": "Network",
+          "title": "Netzwerk",
+          "description": "4 × Intel i211/i210 Gigabit RJ45 LAN"
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Erweiterung",
+          "description": "1 × Full-Size-Mini-PCIe; SIM; optionale WLAN-/Bluetooth-/3G-/4G-Module"
+        }
+      ]
+    },
+    "fr": {
+      "tagline": "PC industriel J4125 / J5005 / J4105 avec quatre ports LAN Gigabit",
+      "description": "Le MCIPCA2 propose Intel J4125, J5005 ou J4105 avec jusqu’à 8 Go de DDR4, quatre ports LAN Gigabit Intel i211/i210 et un port DB9 RS-232. HDMI, six ports USB et les connexions HDD/SSD et mSATA équipent un boîtier de 135 × 127 × 38,7 mm. Mini PCIe et un emplacement SIM accueillent des modules sans fil ou cellulaires en option.",
+      "highlights": [
+        "Intel J4125 / J5005 / J4105",
+        "4 × Intel Gigabit LAN",
+        "1 × DB9 RS-232 COM",
+        "135 × 127 × 38.7 mm"
+      ],
+      "specs": [
+        {
+          "label": "Modèle",
+          "value": "MCIPCA2"
+        },
+        {
+          "label": "Processeur",
+          "value": "Intel J4125 / J5005 / J4105"
+        },
+        {
+          "label": "Mémoire",
+          "value": "1 × SO-DIMM DDR4, jusqu’à 8 Go"
+        },
+        {
+          "label": "Réseau",
+          "value": "4 × Intel i211/i210 Gigabit RJ45 LAN"
+        },
+        {
+          "label": "Ports série",
+          "value": "1 × DB9 RS-232 COM"
+        },
+        {
+          "label": "Affichage",
+          "value": "1 × HDMI"
+        },
+        {
+          "label": "USB",
+          "value": "4 × USB 2.0 + 2 × USB 3.0"
+        },
+        {
+          "label": "Stockage",
+          "value": "1 × HDD/SSD + 1 × mSATA"
+        },
+        {
+          "label": "Extension",
+          "value": "1 × Mini PCIe pleine taille ; SIM ; modules Wi-Fi / Bluetooth / 3G / 4G en option"
+        },
+        {
+          "label": "Alimentation",
+          "value": "12 V DC"
+        },
+        {
+          "label": "Dimensions",
+          "value": "135 × 127 × 38.7 mm"
+        },
+        {
+          "label": "Poids",
+          "value": "1 kg"
+        },
+        {
+          "label": "Système",
+          "value": "Windows 10 / WES 10 / Linux"
+        },
+        {
+          "label": "Conditions de fonctionnement",
+          "value": "−20 à +60 °C ; 10–90 % HR, sans condensation"
+        },
+        {
+          "label": "Conditions de stockage",
+          "value": "−30 à +70 °C ; 10–90 % HR à 30 °C, sans condensation"
+        },
+        {
+          "label": "Connectique avant",
+          "value": "Boutons marche/arrêt et réinitialisation ; 4 × USB 2.0 ; 2 × USB 3.0 ; 1 × DB9 RS-232 COM"
+        },
+        {
+          "label": "Connectique arrière",
+          "value": "4 × RJ45 LAN Gigabit ; HDMI ; voyants alimentation/HDD ; entrée 12 V CC ; 2 × connecteurs d’antenne"
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/industrial/reviewed/mcipca2/front.webp",
+          "title": "MCIPCA2 · face avant"
+        },
+        {
+          "image": "/assets/products/industrial/reviewed/mcipca2/rear.webp",
+          "title": "MCIPCA2 · face arrière"
+        }
+      ],
+      "specificationHeading": "Caractéristiques techniques du MCIPCA2",
+      "featureHeading": "Matériel et connexions",
+      "advantageSummary": "PC industriel J4125 / J5005 / J4105 avec quatre ports LAN Gigabit",
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Processeur",
+          "description": "Intel J4125 / J5005 / J4105"
+        },
+        {
+          "icon": "Network",
+          "title": "Réseau",
+          "description": "4 × Intel i211/i210 Gigabit RJ45 LAN"
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Extension",
+          "description": "1 × Mini PCIe pleine taille ; SIM ; modules Wi-Fi / Bluetooth / 3G / 4G en option"
+        }
+      ]
+    },
+    "it": {
+      "tagline": "PC industriale J4125 / J5005 / J4105 con quattro porte LAN Gigabit",
+      "description": "MCIPCA2 offre Intel J4125, J5005 o J4105 con fino a 8 GB DDR4, quattro porte LAN Gigabit Intel i211/i210 e una porta DB9 RS-232. HDMI, sei porte USB e connessioni HDD/SSD e mSATA sono racchiusi in uno chassis di 135 × 127 × 38,7 mm. Mini PCIe e uno slot SIM supportano moduli wireless o cellulari opzionali.",
+      "highlights": [
+        "Intel J4125 / J5005 / J4105",
+        "4 × Intel Gigabit LAN",
+        "1 × DB9 RS-232 COM",
+        "135 × 127 × 38.7 mm"
+      ],
+      "specs": [
+        {
+          "label": "Modello",
+          "value": "MCIPCA2"
+        },
+        {
+          "label": "Processore",
+          "value": "Intel J4125 / J5005 / J4105"
+        },
+        {
+          "label": "Memoria",
+          "value": "1 × SO-DIMM DDR4, fino a 8 GB"
+        },
+        {
+          "label": "Rete",
+          "value": "4 × Intel i211/i210 Gigabit RJ45 LAN"
+        },
+        {
+          "label": "Porte seriali",
+          "value": "1 × DB9 RS-232 COM"
+        },
+        {
+          "label": "Uscite video",
+          "value": "1 × HDMI"
+        },
+        {
+          "label": "USB",
+          "value": "4 × USB 2.0 + 2 × USB 3.0"
+        },
+        {
+          "label": "Archiviazione",
+          "value": "1 × HDD/SSD + 1 × mSATA"
+        },
+        {
+          "label": "Espansione",
+          "value": "1 × Mini PCIe a grandezza intera; SIM; moduli Wi-Fi / Bluetooth / 3G / 4G opzionali"
+        },
+        {
+          "label": "Alimentazione",
+          "value": "12 V DC"
+        },
+        {
+          "label": "Dimensioni",
+          "value": "135 × 127 × 38.7 mm"
+        },
+        {
+          "label": "Peso",
+          "value": "1 kg"
+        },
+        {
+          "label": "Sistema operativo",
+          "value": "Windows 10 / WES 10 / Linux"
+        },
+        {
+          "label": "Condizioni operative",
+          "value": "Da −20 a +60 °C; 10–90 % UR, senza condensa"
+        },
+        {
+          "label": "Condizioni di stoccaggio",
+          "value": "Da −30 a +70 °C; 10–90 % UR a 30 °C, senza condensa"
+        },
+        {
+          "label": "Porte anteriori",
+          "value": "Pulsanti di accensione e reset; 4 × USB 2.0; 2 × USB 3.0; 1 × DB9 RS-232 COM"
+        },
+        {
+          "label": "Porte posteriori",
+          "value": "4 × RJ45 LAN Gigabit; HDMI; LED alimentazione/HDD; ingresso 12 V CC; 2 × connettori antenna"
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/industrial/reviewed/mcipca2/front.webp",
+          "title": "MCIPCA2 · pannello anteriore"
+        },
+        {
+          "image": "/assets/products/industrial/reviewed/mcipca2/rear.webp",
+          "title": "MCIPCA2 · pannello posteriore"
+        }
+      ],
+      "specificationHeading": "Specifiche tecniche di MCIPCA2",
+      "featureHeading": "Hardware e connessioni",
+      "advantageSummary": "PC industriale J4125 / J5005 / J4105 con quattro porte LAN Gigabit",
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Processore",
+          "description": "Intel J4125 / J5005 / J4105"
+        },
+        {
+          "icon": "Network",
+          "title": "Rete",
+          "description": "4 × Intel i211/i210 Gigabit RJ45 LAN"
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Espansione",
+          "description": "1 × Mini PCIe a grandezza intera; SIM; moduli Wi-Fi / Bluetooth / 3G / 4G opzionali"
+        }
+      ]
+    },
+    "es": {
+      "tagline": "PC industrial J4125 / J5005 / J4105 con cuatro puertos LAN Gigabit",
+      "description": "MCIPCA2 ofrece Intel J4125, J5005 o J4105 con hasta 8 GB DDR4, cuatro puertos LAN Gigabit Intel i211/i210 y un puerto DB9 RS-232. HDMI, seis puertos USB y conexiones HDD/SSD y mSATA se integran en una carcasa de 135 × 127 × 38,7 mm. Mini PCIe y una ranura SIM admiten módulos inalámbricos o celulares opcionales.",
+      "highlights": [
+        "Intel J4125 / J5005 / J4105",
+        "4 × Intel Gigabit LAN",
+        "1 × DB9 RS-232 COM",
+        "135 × 127 × 38.7 mm"
+      ],
+      "specs": [
+        {
+          "label": "Modelo",
+          "value": "MCIPCA2"
+        },
+        {
+          "label": "Procesador",
+          "value": "Intel J4125 / J5005 / J4105"
+        },
+        {
+          "label": "Memoria",
+          "value": "1 × SO-DIMM DDR4, hasta 8 GB"
+        },
+        {
+          "label": "Red",
+          "value": "4 × Intel i211/i210 Gigabit RJ45 LAN"
+        },
+        {
+          "label": "Puertos serie",
+          "value": "1 × DB9 RS-232 COM"
+        },
+        {
+          "label": "Salidas de vídeo",
+          "value": "1 × HDMI"
+        },
+        {
+          "label": "USB",
+          "value": "4 × USB 2.0 + 2 × USB 3.0"
+        },
+        {
+          "label": "Almacenamiento",
+          "value": "1 × HDD/SSD + 1 × mSATA"
+        },
+        {
+          "label": "Ampliación",
+          "value": "1 × Mini PCIe de tamaño completo; SIM; módulos Wi-Fi / Bluetooth / 3G / 4G opcionales"
+        },
+        {
+          "label": "Alimentación",
+          "value": "12 V DC"
+        },
+        {
+          "label": "Dimensiones",
+          "value": "135 × 127 × 38.7 mm"
+        },
+        {
+          "label": "Peso",
+          "value": "1 kg"
+        },
+        {
+          "label": "Sistema operativo",
+          "value": "Windows 10 / WES 10 / Linux"
+        },
+        {
+          "label": "Condiciones de funcionamiento",
+          "value": "De −20 a +60 °C; 10–90 % HR, sin condensación"
+        },
+        {
+          "label": "Condiciones de almacenamiento",
+          "value": "De −30 a +70 °C; 10–90 % HR a 30 °C, sin condensación"
+        },
+        {
+          "label": "Puertos frontales",
+          "value": "Botones de encendido y reinicio; 4 × USB 2.0; 2 × USB 3.0; 1 × DB9 RS-232 COM"
+        },
+        {
+          "label": "Puertos traseros",
+          "value": "4 × RJ45 LAN Gigabit; HDMI; LED de alimentación/HDD; entrada de 12 V CC; 2 × conectores de antena"
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/industrial/reviewed/mcipca2/front.webp",
+          "title": "MCIPCA2 · panel frontal"
+        },
+        {
+          "image": "/assets/products/industrial/reviewed/mcipca2/rear.webp",
+          "title": "MCIPCA2 · panel trasero"
+        }
+      ],
+      "specificationHeading": "Especificaciones de MCIPCA2",
+      "featureHeading": "Hardware y conexiones",
+      "advantageSummary": "PC industrial J4125 / J5005 / J4105 con cuatro puertos LAN Gigabit",
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Procesador",
+          "description": "Intel J4125 / J5005 / J4105"
+        },
+        {
+          "icon": "Network",
+          "title": "Red",
+          "description": "4 × Intel i211/i210 Gigabit RJ45 LAN"
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Ampliación",
+          "description": "1 × Mini PCIe de tamaño completo; SIM; módulos Wi-Fi / Bluetooth / 3G / 4G opcionales"
+        }
+      ]
+    }
+  },
+  "sourceBrochure": "工控机IPC/A系列/MCIPCA2 brochure.pdf",
+  "sourceSha256": "e96701f3df9fb15ac5b2d567fc136726d3adbe6cce87d0c2976d6058778998fd",
+  "specifications": [
+    {
+      "label": "Model",
+      "value": "MCIPCA2"
+    },
+    {
+      "label": "CPU",
+      "value": "Intel J4125 / J5005 / J4105"
+    },
+    {
+      "label": "Memory",
+      "value": "1 × DDR4 SO-DIMM, up to 8 GB"
+    },
+    {
+      "label": "Network",
+      "value": "4 × Intel i211/i210 Gigabit RJ45 LAN"
+    },
+    {
+      "label": "Serial",
+      "value": "1 × DB9 RS-232 COM"
+    },
+    {
+      "label": "Display",
+      "value": "1 × HDMI"
+    },
+    {
+      "label": "USB",
+      "value": "4 × USB 2.0 + 2 × USB 3.0"
+    },
+    {
+      "label": "Storage",
+      "value": "1 × HDD/SSD + 1 × mSATA"
+    },
+    {
+      "label": "Expansion",
+      "value": "1 × full-size Mini PCIe; SIM; optional Wi-Fi / Bluetooth / 3G / 4G modules"
+    },
+    {
+      "label": "Power",
+      "value": "12 V DC"
+    },
+    {
+      "label": "Dimensions",
+      "value": "135 × 127 × 38.7 mm"
+    },
+    {
+      "label": "Weight",
+      "value": "1 kg"
+    },
+    {
+      "label": "System",
+      "value": "Windows 10 / WES 10 / Linux"
+    },
+    {
+      "label": "Operating Environment",
+      "value": "−20 to +60 °C; 10–90% RH, non-condensing"
+    },
+    {
+      "label": "Storage Environment",
+      "value": "−30 to +70 °C; 10–90% RH at 30 °C, non-condensing"
+    },
+    {
+      "label": "Front I/O",
+      "value": "Power / reset buttons; 4 × USB 2.0; 2 × USB 3.0; 1 × DB9 RS-232 COM"
+    },
+    {
+      "label": "Rear I/O",
+      "value": "4 × RJ45 Gigabit LAN; HDMI; power/HDD LEDs; 12 V DC input; 2 × antenna connectors"
+    }
+  ]
+}

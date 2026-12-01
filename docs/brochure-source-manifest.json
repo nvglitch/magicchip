@@ -1,20 +1,20 @@
 {
   "schemaVersion": 2,
   "sourceRoot": "D:\\本地资源库\\电脑相关\\电脑册子归档\\ver2",
-  "observedAtUtc": "2026-11-20T01:52:38.777006+00:00",
+  "observedAtUtc": "2026-12-01T06:51:16.394241+00:00",
   "observationOnly": false,
   "totalPdfCount": 125,
   "inScopePdfCount": 117,
   "statusCounts": {
     "deferred-by-user": 2,
     "excluded-custom": 7,
-    "pending-confirmation": 14,
+    "pending-confirmation": 13,
     "superseded-by-merged-brochure": 22,
-    "superseded-by-renamed-brochure": 8,
-    "updated": 53,
-    "verified-current": 52
+    "superseded-by-renamed-brochure": 10,
+    "updated": 56,
+    "verified-current": 50
   },
-  "previousObservation": "brochure-history/before-2026-11-20-nuc-brochure-update.json",
+  "previousObservation": "brochure-history/before-2026-12-01-mcsrg1-panel-update.json",
   "files": [
     {
       "relativePath": "AIPC/MCAIPC1 brochure.pdf",
@@ -493,10 +493,10 @@
     },
     {
       "relativePath": "工控机IPC/A系列/MCIPCA1 brochure.pdf",
-      "sizeBytes": 1169342,
-      "modifiedAtUtc": "2026-11-10T07:14:27.226191+00:00",
-      "observedSha256": "e9b189510a6b2b23c1aa33f18e6e05c06ea71a12df41e9f3f2a18f9bf2f097fa",
-      "appliedSha256": "e9b189510a6b2b23c1aa33f18e6e05c06ea71a12df41e9f3f2a18f9bf2f097fa",
+      "sizeBytes": 2268038,
+      "modifiedAtUtc": "2026-12-01T02:40:51.045195+00:00",
+      "observedSha256": "0e9f93a7baab087e65d9db8d26753286efb90b65b1aeaf7cb66d463fd19e788c",
+      "appliedSha256": "0e9f93a7baab087e65d9db8d26753286efb90b65b1aeaf7cb66d463fd19e788c",
       "excluded": false,
       "present": true,
       "status": "updated",
@@ -507,21 +507,21 @@
       "hrefs": [
         "/products/industrial-mini-pc/mcipca1"
       ],
-      "reviewedAtUtc": "2026-11-19T02:12:01.644178+00:00",
-      "notes": "2026-11-19 按新版同步单千兆网口、NVMe / SATA / mSATA、内存容量、前后面板、内部接口与工作/存储环境。完整五语内容采用 content/products/items/mcipca1.json。 已通过 20 个五语详情页、12 个资源、168 条产品/SKU 搜索回归及生产构建，并目视检查代表性页面。",
-      "appliedAtUtc": "2026-11-19T02:12:01.644178+00:00",
+      "reviewedAtUtc": "2026-12-01T06:25:28.827204+00:00",
+      "notes": "2026-12-01 处理器由 J6412 / J6426 改为 J6412 / N100 / N150；J6412 对应 Elkhart Lake，其余平台按 CPU 区分。保留 1 个千兆网口、2 个串口及新版其余参数；五语介绍、CPU、芯片组、CMS specifications 已同步。 六款五语页面、18 张图、参数搜索、生产构建及相关旧路由已验证。",
+      "appliedAtUtc": "2026-12-01T06:25:28.827204+00:00",
       "previousSha256": "6d4a39e462bbb90d57f2fb8e078eebb16cfb4ef4bf39bf5d43bddcb92d8eced7",
       "observedAtUtc": "2026-11-19T02:12:01.644178+00:00"
     },
     {
       "relativePath": "工控机IPC/A系列/MCIPCA2 brochure.pdf",
-      "sizeBytes": 2368356,
-      "modifiedAtUtc": "2026-08-24T10:07:49.853895+00:00",
-      "observedSha256": "0f99677ce83aae1b570431e73880be1529226033c39317e28ca6c456a20d7fea",
-      "appliedSha256": "0f99677ce83aae1b570431e73880be1529226033c39317e28ca6c456a20d7fea",
+      "sizeBytes": 3438784,
+      "modifiedAtUtc": "2026-12-01T02:40:51.576118+00:00",
+      "observedSha256": "e96701f3df9fb15ac5b2d567fc136726d3adbe6cce87d0c2976d6058778998fd",
+      "appliedSha256": "e96701f3df9fb15ac5b2d567fc136726d3adbe6cce87d0c2976d6058778998fd",
       "excluded": false,
       "present": true,
-      "status": "verified-current",
+      "status": "updated",
       "changeSincePreviousObservation": "unchanged",
       "modelIds": [
         "mcipca2"
@@ -529,9 +529,9 @@
       "hrefs": [
         "/products/industrial-mini-pc/mcipca2"
       ],
-      "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
-      "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
-      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。"
+      "reviewedAtUtc": "2026-12-01T06:25:28.827204+00:00",
+      "appliedAtUtc": "2026-12-01T06:25:28.827204+00:00",
+      "notes": "2026-12-01 处理器扩展为 J4125 / J5005 / J4105；完整核对 4 个 Intel i211/i210 千兆网口、8 GB DDR4、1 个 RS-232、无线/蜂窝扩展、前后面板和环境参数。移除手写详情/SEO/搜索旧覆盖项，改由同一五语记录驱动。 六款五语页面、18 张图、参数搜索、生产构建及相关旧路由已验证。"
     },
     {
       "relativePath": "工控机IPC/B系列/MCIPCB1 brochure.pdf",
@@ -551,8 +551,8 @@
       "hrefs": [
         "/products/industrial-mini-pc/mcipcb1"
       ],
-      "lastPendingReviewAtUtc": "2026-11-20T01:52:38.777006+00:00",
-      "lastPendingReviewResult": "来源 SHA-256 与上次一致，对应官网产品记录与更新前快照一致；既有疑点继续待确认，保留原应用指纹。"
+      "lastPendingReviewAtUtc": "2026-12-01T06:25:28.827204+00:00",
+      "lastPendingReviewResult": "重新读取未变动源册并对照当前限定参数；既有疑点未解除，保留原应用指纹。"
     },
     {
       "relativePath": "工控机IPC/B系列/MCIPCB10 brochure.pdf",
@@ -576,9 +576,9 @@
     },
     {
       "relativePath": "工控机IPC/B系列/MCIPCB11 brochure.pdf",
-      "sizeBytes": 562549,
-      "modifiedAtUtc": "2026-11-10T07:14:27.359102+00:00",
-      "observedSha256": "bb010cb8007e5bb501a7566c06201458df579a799d504d01e304402b3272b66a",
+      "sizeBytes": 562503,
+      "modifiedAtUtc": "2026-12-01T02:50:55.176632+00:00",
+      "observedSha256": "6945c7dc17a592ec197fab85fb61c0e3f5ee2941395330921e105831efd6ea3d",
       "appliedSha256": "9845fc0d5add7dc19109c423c471051a9deb471ac1d7de3cbff5fe76abeb7f9c",
       "excluded": false,
       "present": true,
@@ -590,14 +590,19 @@
       "hrefs": [
         "/products/industrial-mini-pc/mcipcb11"
       ],
-      "reviewedAtUtc": "2026-11-19T02:12:01.644178+00:00",
-      "notes": "2026-11-19 双 Realtek RTL8111 千兆网口与用户确认一致。已同步新版明确参数、SATA / M.2 存储、扩展与前后面板及五语内容。源册核显 HD Graphics 600 及 M.2 2880 / 2280 尺寸表述仍有疑点，官网不宣称该核显型号或存储模块尺寸。按本次指示暂缓问题处理，保留原已应用指纹，最新册子为部分同步。 已通过 20 个五语详情页、12 个资源、168 条产品/SKU 搜索回归及生产构建，并目视检查代表性页面。",
+      "reviewedAtUtc": "2026-12-01T06:25:28.827204+00:00",
+      "notes": "2026-12-01 处理器由 N100 改为 Intel Core i3/i5/i7；内存由 DDR4 改为 DDR3L；图形改为随处理器变化的 Intel 集成显卡，TDP 按处理器变化。旧 N100 频率/缓存、6 W 和 DDR4 内部描述从五语记录与 CMS 同步移除。M.2 2880 / 内部 2280 冲突仍在，网页不填写模块尺寸；保留原应用指纹并记录本次部分同步。 六款五语页面、18 张图、参数搜索、生产构建及相关旧路由已验证。",
       "appliedAtUtc": "2026-11-10T07:08:25.011639+00:00",
       "previousSha256": "9845fc0d5add7dc19109c423c471051a9deb471ac1d7de3cbff5fe76abeb7f9c",
       "observedAtUtc": "2026-11-19T02:12:01.644178+00:00",
       "partialUpdate": true,
       "lastPendingReviewAtUtc": "2026-11-20T01:52:38.777006+00:00",
-      "lastPendingReviewResult": "来源 SHA-256 与上次一致，对应官网产品记录与更新前快照一致；既有疑点继续待确认，保留原应用指纹。"
+      "lastPendingReviewResult": "来源 SHA-256 与上次一致，对应官网产品记录与更新前快照一致；既有疑点继续待确认，保留原应用指纹。",
+      "lastPartialUpdate": {
+        "sha256": "6945c7dc17a592ec197fab85fb61c0e3f5ee2941395330921e105831efd6ea3d",
+        "atUtc": "2026-12-01T06:25:28.827204+00:00",
+        "remainingIssue": "M.2 2880 / 2280 size conflict"
+      }
     },
     {
       "relativePath": "工控机IPC/B系列/MCIPCB12 brochure.pdf",
@@ -638,8 +643,8 @@
       "changeSincePreviousObservation": "unchanged",
       "reviewedAtUtc": "2026-11-10T06:30:23.838366+00:00",
       "previousSha256": "747e9e9214d76ab83c66e2fb5e187602209091d79eda292e1b8134cd0f5b8c4b",
-      "lastPendingReviewAtUtc": "2026-11-20T01:52:38.777006+00:00",
-      "lastPendingReviewResult": "来源 SHA-256 与上次一致，对应官网产品记录与更新前快照一致；既有疑点继续待确认，保留原应用指纹。"
+      "lastPendingReviewAtUtc": "2026-12-01T06:25:28.827204+00:00",
+      "lastPendingReviewResult": "重新读取未变动源册并对照当前限定参数；既有疑点未解除，保留原应用指纹。"
     },
     {
       "relativePath": "工控机IPC/B系列/MCIPCB13A brochure.pdf",
@@ -741,8 +746,8 @@
       "hrefs": [
         "/products/industrial-mini-pc/mcipcb15"
       ],
-      "lastPendingReviewAtUtc": "2026-11-20T01:52:38.777006+00:00",
-      "lastPendingReviewResult": "来源 SHA-256 与上次一致，对应官网产品记录与更新前快照一致；既有疑点继续待确认，保留原应用指纹。"
+      "lastPendingReviewAtUtc": "2026-12-01T06:25:28.827204+00:00",
+      "lastPendingReviewResult": "重新读取未变动源册并对照当前限定参数；既有疑点未解除，保留原应用指纹。"
     },
     {
       "relativePath": "工控机IPC/B系列/MCIPCB15A Brochure.pdf",
@@ -850,19 +855,26 @@
       "sizeBytes": 14902223,
       "modifiedAtUtc": "2026-09-30T01:44:34.063389+00:00",
       "observedSha256": "c10c59ec2959eec6800f73d3264b83829433ed6851511eaceb49a6b0b74af457",
-      "present": true,
+      "present": false,
       "excluded": false,
-      "changeSincePreviousObservation": "unchanged",
-      "status": "updated",
-      "reviewedAtUtc": "2026-09-30T04:27:50.166136+00:00",
+      "changeSincePreviousObservation": "still-missing",
+      "status": "superseded-by-renamed-brochure",
+      "reviewedAtUtc": "2026-12-01T06:25:28.827204+00:00",
       "appliedAtUtc": "2026-09-30T04:27:50.166136+00:00",
-      "notes": "已核对新版册子与官网；无争议的产品参数或系列配置已落实，旧型号入口保持跳转。",
+      "notes": "已核对新版册子与官网；无争议的产品参数或系列配置已落实，旧型号入口保持跳转。 2026-12-01 用户确认更名替代，由 工控机IPC/B系列/MCIPCB9 brochure.pdf 接替；旧网址永久跳转且兼容旧名称搜索，原指纹与应用时间仅作历史保留。",
       "modelIds": [
-        "mcipcb16"
+        "mcipcb9"
       ],
       "hrefs": [
-        "/products/industrial-mini-pc/mcipcb16"
-      ]
+        "/products/industrial-mini-pc/mcipcb9"
+      ],
+      "legacyModelIds": [
+        "mcipcb16"
+      ],
+      "canonicalHrefs": [
+        "/products/industrial-mini-pc/mcipcb9"
+      ],
+      "supersededBy": "工控机IPC/B系列/MCIPCB9 brochure.pdf"
     },
     {
       "relativePath": "工控机IPC/B系列/MCIPCB16A Brochure.pdf",
@@ -982,8 +994,8 @@
       "hrefs": [
         "/products/industrial-mini-pc/mcipcb2"
       ],
-      "lastPendingReviewAtUtc": "2026-11-20T01:52:38.777006+00:00",
-      "lastPendingReviewResult": "来源 SHA-256 与上次一致，对应官网产品记录与更新前快照一致；既有疑点继续待确认，保留原应用指纹。"
+      "lastPendingReviewAtUtc": "2026-12-01T06:25:28.827204+00:00",
+      "lastPendingReviewResult": "重新读取未变动源册并对照当前限定参数；既有疑点未解除，保留原应用指纹。"
     },
     {
       "relativePath": "工控机IPC/B系列/MCIPCB2-D3 Brochure.pdf",
@@ -1083,8 +1095,8 @@
       ],
       "reviewedAtUtc": "2026-11-10T06:30:23.838366+00:00",
       "notes": "已同步明确的网口和存储参数；册子将 N5105 芯片组误写为 Alder Lake-N，待来源核实。",
-      "lastPendingReviewAtUtc": "2026-11-20T01:52:38.777006+00:00",
-      "lastPendingReviewResult": "来源 SHA-256 与上次一致，对应官网产品记录与更新前快照一致；既有疑点继续待确认，保留原应用指纹。"
+      "lastPendingReviewAtUtc": "2026-12-01T06:25:28.827204+00:00",
+      "lastPendingReviewResult": "重新读取未变动源册并对照当前限定参数；既有疑点未解除，保留原应用指纹。"
     },
     {
       "relativePath": "工控机IPC/B系列/MCIPCB5 Brochure.pdf",
@@ -1104,8 +1116,8 @@
       ],
       "reviewedAtUtc": "2026-11-10T06:30:23.838366+00:00",
       "notes": "CPU/平台命名与芯片组表述冲突，未照搬存疑项目。",
-      "lastPendingReviewAtUtc": "2026-11-20T01:52:38.777006+00:00",
-      "lastPendingReviewResult": "来源 SHA-256 与上次一致，对应官网产品记录与更新前快照一致；既有疑点继续待确认，保留原应用指纹。"
+      "lastPendingReviewAtUtc": "2026-12-01T06:25:28.827204+00:00",
+      "lastPendingReviewResult": "重新读取未变动源册并对照当前限定参数；既有疑点未解除，保留原应用指纹。"
     },
     {
       "relativePath": "工控机IPC/B系列/MCIPCB6 Brochure.pdf",
@@ -1209,13 +1221,13 @@
     },
     {
       "relativePath": "工控机IPC/B系列/MCIPCB9 brochure.pdf",
-      "sizeBytes": 778071,
-      "modifiedAtUtc": "2026-09-30T01:44:35.115814+00:00",
-      "observedSha256": "fe4734c4f13ddb71ec74157322892b011d9735ded5bc3df374710d103e1ac2cf",
-      "appliedSha256": null,
+      "sizeBytes": 14821652,
+      "modifiedAtUtc": "2026-12-01T01:52:20.629009+00:00",
+      "observedSha256": "7cefd756bbdec57d0ce51fc0f9bc10bf0c07ec64d1fdefb40f68b685091c3f1f",
+      "appliedSha256": "7cefd756bbdec57d0ce51fc0f9bc10bf0c07ec64d1fdefb40f68b685091c3f1f",
       "excluded": false,
       "present": true,
-      "status": "pending-confirmation",
+      "status": "updated",
       "changeSincePreviousObservation": "unchanged",
       "modelIds": [
         "mcipcb9"
@@ -1223,10 +1235,17 @@
       "hrefs": [
         "/products/industrial-mini-pc/mcipcb9"
       ],
-      "reviewedAtUtc": "2026-11-10T06:30:23.838366+00:00",
-      "notes": "USB 总数与前后面板分项存在冲突，保留待核实。",
+      "reviewedAtUtc": "2026-12-01T06:25:28.827204+00:00",
+      "notes": "2026-12-01 用户确认 MCIPCB16 → MCIPCB9。同页 Type A（J1900/N2840、DDR3L 8 GB）与 Type B（J4125、DDR4 16 GB）分别显示 CPU、图形、HDMI、USB、网络选配和 SATA/mSATA 速度。串口明确为内部排针，保留 COM3/COM4 扩展；图库为参考照片，不用照片反推全部配置端口。新版已明确旧 USB 数量差异，原疑点解除。旧裸型号及 A/B 链接保留准确跳转和搜索。 六款五语页面、18 张图、参数搜索、生产构建及相关旧路由已验证。",
       "lastPendingReviewAtUtc": "2026-11-20T01:52:38.777006+00:00",
-      "lastPendingReviewResult": "来源 SHA-256 与上次一致，对应官网产品记录与更新前快照一致；既有疑点继续待确认，保留原应用指纹。"
+      "lastPendingReviewResult": "来源 SHA-256 与上次一致，对应官网产品记录与更新前快照一致；既有疑点继续待确认，保留原应用指纹。",
+      "appliedAtUtc": "2026-12-01T06:25:28.827204+00:00",
+      "legacyModelIds": [
+        "mcipcb16",
+        "mcipcb16a",
+        "mcipcb16b"
+      ],
+      "supersedes": "工控机IPC/B系列/MCIPCB16 brochure.pdf"
     },
     {
       "relativePath": "工控机IPC/B系列/MCIPCBP1 brochure.pdf",
@@ -2103,8 +2122,8 @@
       "reviewedAtUtc": "2026-11-10T06:30:23.838366+00:00",
       "notes": "用户要求暂缓：后面板 2×USB3.0 与整机 USB 数量矛盾，保留既有总数，暂不写冲突后面板数量。",
       "partialUpdate": true,
-      "lastPendingReviewAtUtc": "2026-11-20T01:52:38.777006+00:00",
-      "lastPendingReviewResult": "来源 SHA-256 与上次一致，对应官网产品记录与更新前快照一致；既有疑点继续待确认，保留原应用指纹。"
+      "lastPendingReviewAtUtc": "2026-12-01T06:25:28.827204+00:00",
+      "lastPendingReviewResult": "重新读取未变动源册并对照当前限定参数；既有疑点未解除，保留原应用指纹。"
     },
     {
       "relativePath": "桌面端DPC/MCAR9 brochure.pdf",
@@ -2152,7 +2171,7 @@
       "modifiedAtUtc": "2026-11-19T08:30:17.926196+00:00",
       "observedSha256": "ca92657bbfb1c4a02a1fe01a1b67d3c463f8f0a205e63794ac6536a79aa82892",
       "present": false,
-      "changeSincePreviousObservation": "missing",
+      "changeSincePreviousObservation": "still-missing",
       "appliedSha256": "ca92657bbfb1c4a02a1fe01a1b67d3c463f8f0a205e63794ac6536a79aa82892",
       "excluded": false,
       "status": "superseded-by-renamed-brochure",
@@ -2182,7 +2201,7 @@
       "excluded": false,
       "present": false,
       "status": "superseded-by-renamed-brochure",
-      "changeSincePreviousObservation": "missing",
+      "changeSincePreviousObservation": "still-missing",
       "modelIds": [
         "mcnuc-4"
       ],
@@ -2209,7 +2228,7 @@
       "excluded": false,
       "present": false,
       "status": "superseded-by-renamed-brochure",
-      "changeSincePreviousObservation": "missing",
+      "changeSincePreviousObservation": "still-missing",
       "modelIds": [
         "mcnuc-5"
       ],
@@ -2391,8 +2410,8 @@
       "reviewedAtUtc": "2026-11-10T06:30:23.838366+00:00",
       "notes": "用户要求暂缓：Memory 行 DDR5 与 Internal I/O 行 DDR4 矛盾；保留既有 DDR5，未采纳冲突 DDR4。",
       "partialUpdate": true,
-      "lastPendingReviewAtUtc": "2026-11-20T01:52:38.777006+00:00",
-      "lastPendingReviewResult": "来源 SHA-256 与上次一致，对应官网产品记录与更新前快照一致；既有疑点继续待确认，保留原应用指纹。"
+      "lastPendingReviewAtUtc": "2026-12-01T06:25:28.827204+00:00",
+      "lastPendingReviewResult": "重新读取未变动源册并对照当前限定参数；既有疑点未解除，保留原应用指纹。"
     },
     {
       "relativePath": "桌面端DPC/MCN7P Brochure.pdf",
@@ -2482,7 +2501,7 @@
       "modifiedAtUtc": "2026-11-19T09:34:55.609237+00:00",
       "observedSha256": "6ad4354326aaaca9c8555e8c7c70dac80baf9e14316e2124a521b3bb55bc9d77",
       "present": true,
-      "changeSincePreviousObservation": "added",
+      "changeSincePreviousObservation": "unchanged",
       "status": "updated",
       "modelIds": [
         "mcnuc-4"
@@ -2506,7 +2525,7 @@
       "modifiedAtUtc": "2026-11-19T09:34:56.021532+00:00",
       "observedSha256": "c5c325cc207c457a8b9bb3067ed7009aeffdb1e29931bcc0f411691a6710d03b",
       "present": true,
-      "changeSincePreviousObservation": "added",
+      "changeSincePreviousObservation": "unchanged",
       "status": "updated",
       "modelIds": [
         "mcnuc-5"
@@ -2530,7 +2549,7 @@
       "modifiedAtUtc": "2026-11-19T09:40:20.824198+00:00",
       "observedSha256": "5598347f21eb3abe9ae955f52c7c3029fb2fe6c76ce3e19e1146bbde2955c0d1",
       "present": true,
-      "changeSincePreviousObservation": "added",
+      "changeSincePreviousObservation": "unchanged",
       "status": "updated",
       "modelIds": [
         "mcnucm1"
@@ -2565,8 +2584,8 @@
       "reviewedAtUtc": "2026-11-10T06:30:23.838366+00:00",
       "notes": "用户要求暂缓：Ryzen AI 300 平台名与 Ryzen 4000/5000/7000 CPU 列表冲突，暂不采纳该平台名。",
       "partialUpdate": true,
-      "lastPendingReviewAtUtc": "2026-11-20T01:52:38.777006+00:00",
-      "lastPendingReviewResult": "来源 SHA-256 与上次一致，对应官网产品记录与更新前快照一致；既有疑点继续待确认，保留原应用指纹。"
+      "lastPendingReviewAtUtc": "2026-12-01T06:25:28.827204+00:00",
+      "lastPendingReviewResult": "重新读取未变动源册并对照当前限定参数；既有疑点未解除，保留原应用指纹。"
     },
     {
       "relativePath": "桌面端DPC/MCVX4 brochure.pdf",
@@ -2850,8 +2869,8 @@
       "status": "pending-confirmation",
       "partialUpdate": true,
       "partialAppliedAtUtc": "2026-10-13T09:54:12.159012+00:00",
-      "lastPendingReviewAtUtc": "2026-11-20T01:52:38.777006+00:00",
-      "lastPendingReviewResult": "来源 SHA-256 与上次一致，对应官网产品记录与更新前快照一致；既有疑点继续待确认，保留原应用指纹。"
+      "lastPendingReviewAtUtc": "2026-12-01T06:25:28.827204+00:00",
+      "lastPendingReviewResult": "重新读取未变动源册并对照当前限定参数；既有疑点未解除，保留原应用指纹。"
     },
     {
       "relativePath": "软路由SR/MCSR6N3 Brochure.pdf",
@@ -2909,24 +2928,76 @@
       "previousSha256": "8b3b1bb4a4734155bbb513d5ab3487c524f6144de36f6be0bfd8b32a722d1313"
     },
     {
+      "relativePath": "软路由SR/MCSRG1 Brochure.pdf",
+      "excluded": false,
+      "appliedSha256": "005ef8214012094e8b4aa3159fdf5ffccbafd7257386f758c42c02571d1eac1a",
+      "sizeBytes": 776889,
+      "modifiedAtUtc": "2026-12-01T06:45:45.863195+00:00",
+      "observedSha256": "005ef8214012094e8b4aa3159fdf5ffccbafd7257386f758c42c02571d1eac1a",
+      "present": true,
+      "changeSincePreviousObservation": "modified",
+      "modelIds": [
+        "mcsrg1"
+      ],
+      "hrefs": [
+        "/products/firewall-mini-pc/mcsrg1"
+      ],
+      "reviewedAtUtc": "2026-12-01T07:06:13.623544+00:00",
+      "notes": "2026-12-01 新增四网口 AMD R2314（FP5）设备，DDR4-2666 最高 16 GB、4 × Intel i226-V 2.5GbE、自动检测 SATA/NVMe M.2 及 SATA 3.0、独立 RJ45 串行 COM、M.2 B-key 选配 5G、Mini PCIe 选配 Wi-Fi/蓝牙/4G；不虚构未列出的操作系统或串口针脚。原图保留供应商标注；认证仅按供应商列出并提示核对所订配置文件。 六款五语页面、18 张图、参数搜索、生产构建及相关旧路由已验证。 同日补充更新：新册前面板的电源按钮和指示灯改为英文标注。已同步头图、图库和分类缩略图，核对了五语详情、参数搜索和生产构建。",
+      "status": "updated",
+      "appliedAtUtc": "2026-12-01T07:06:13.623544+00:00",
+      "previousSha256": "88e2c3e41fc13c934e047a657c21aa3f609306234799c8375c49e489391af6bf"
+    },
+    {
+      "relativePath": "软路由SR/MCSRG2 Brochure.pdf",
+      "excluded": false,
+      "appliedSha256": "556509320f4f912734c448d1d412b1cfba1fedfd4d924a7fb716c625c82c1469",
+      "sizeBytes": 1870646,
+      "modifiedAtUtc": "2026-11-27T06:42:46.766988+00:00",
+      "observedSha256": "556509320f4f912734c448d1d412b1cfba1fedfd4d924a7fb716c625c82c1469",
+      "present": true,
+      "changeSincePreviousObservation": "unchanged",
+      "modelIds": [
+        "mcsrg2"
+      ],
+      "hrefs": [
+        "/products/firewall-mini-pc/mcsrg2"
+      ],
+      "reviewedAtUtc": "2026-12-01T06:25:28.827204+00:00",
+      "notes": "2026-12-01 用户确认 MCSRG31F → MCSRG2。保留 11/12/13 代 Core i3/i5/i7、双 DDR4-3200 插槽最高 64 GB、4 × Intel i226 2.5GbE、NVMe 与 2.5 英寸 SATA、RJ45 Console 和 12 V 7/10 A 参数。五语内容、原册前后照片、搜索、分类、旧链接与 SEO 同步。 六款五语页面、18 张图、参数搜索、生产构建及相关旧路由已验证。",
+      "status": "updated",
+      "appliedAtUtc": "2026-12-01T06:25:28.827204+00:00",
+      "legacyModelIds": [
+        "mcsrg31f"
+      ],
+      "supersedes": "软路由SR/MCSRG31F Brochure.pdf"
+    },
+    {
       "relativePath": "软路由SR/MCSRG31F Brochure.pdf",
       "sizeBytes": 1829927,
       "modifiedAtUtc": "2026-08-24T10:03:23.769459+00:00",
       "observedSha256": "f30df02145ef6f0e23660f4d94a327a8f9c0522f2173c986c6c9b3d5a15ea35b",
       "appliedSha256": "f30df02145ef6f0e23660f4d94a327a8f9c0522f2173c986c6c9b3d5a15ea35b",
       "excluded": false,
-      "present": true,
-      "status": "verified-current",
-      "changeSincePreviousObservation": "unchanged",
+      "present": false,
+      "status": "superseded-by-renamed-brochure",
+      "changeSincePreviousObservation": "still-missing",
       "modelIds": [
-        "mcsrg31f"
+        "mcsrg2"
       ],
       "hrefs": [
-        "/products/firewall-mini-pc/mcsrg31f"
+        "/products/firewall-mini-pc/mcsrg2"
       ],
-      "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "reviewedAtUtc": "2026-12-01T06:25:28.827204+00:00",
       "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
-      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。"
+      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。 2026-12-01 用户确认更名替代，由 软路由SR/MCSRG2 Brochure.pdf 接替；旧网址永久跳转且兼容旧名称搜索，原指纹与应用时间仅作历史保留。",
+      "legacyModelIds": [
+        "mcsrg31f"
+      ],
+      "canonicalHrefs": [
+        "/products/firewall-mini-pc/mcsrg2"
+      ],
+      "supersededBy": "软路由SR/MCSRG2 Brochure.pdf"
     },
     {
       "relativePath": "软路由SR/MCSRG7 brochure.pdf",

@@ -153,13 +153,6 @@ export const productSeo: Record<string, SeoEntry & { category: string }> = {
   ...catalogProductSeo,
   ...catalogFirewallProductSeo,
   ...catalogCommercialProductSeo,
-  mcipca2: {
-    name: 'MCIPCA2 A-Series Industrial Mini PC',
-    description: 'Compact industrial mini PC with Intel J4125, one RS232 COM port, four Intel Gigabit LAN ports, six USB ports, and wireless expansion.',
-    path: '/products/industrial-mini-pc/mcipca2',
-    image: '/assets/products/industrial/a-series/mcipca2/images/main-square-srgb.jpg',
-    category: 'industrial-mini-pc',
-  },
   mcipc9: {
     name: 'MCIPC9 Six-COM Industrial Mini PC',
     description: 'Industrial mini PC with Intel Core Ultra processors, six DB9 serial ports, dual Intel LAN, DDR5 memory, and DC 9-36V input.',

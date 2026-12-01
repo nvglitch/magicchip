@@ -1,0 +1,734 @@
+{
+  "id": "mcsrg1",
+  "name": "MCSRG1",
+  "category": "firewall-mini-pc",
+  "series": "4L",
+  "published": true,
+  "image": "/assets/products/firewall/reviewed/mcsrg1/front.webp",
+  "images": [
+    "/assets/products/firewall/reviewed/mcsrg1/front.webp"
+  ],
+  "galleryImages": [
+    "/assets/products/firewall/reviewed/mcsrg1/front.webp",
+    "/assets/products/firewall/reviewed/mcsrg1/rear.webp"
+  ],
+  "operatingRange": "0°C to +60°C",
+  "tagline": "AMD R2314 network appliance with four Intel 2.5GbE ports",
+  "description": "MCSRG1 combines an AMD R2314 processor, up to 16 GB DDR4-2666 and four Intel i226-V 2.5GbE ports. An automatically detected SATA/NVMe M.2 slot and SATA 3.0 support storage. HDMI and DisplayPort provide mirrored or extended displays; Mini PCIe and M.2 B-key accept optional wireless and cellular modules.",
+  "highlights": [
+    "AMD R2314",
+    "4 × Intel i226-V 2.5GbE",
+    "DDR4-2666 · 16 GB",
+    "M.2 SATA / NVMe + SATA 3.0"
+  ],
+  "specs": [
+    {
+      "label": "Model",
+      "value": "MCSRG1"
+    },
+    {
+      "label": "CPU",
+      "value": "AMD R2314 (FP5)"
+    },
+    {
+      "label": "Memory",
+      "value": "1 × DDR4-2666 SO-DIMM, up to 16 GB"
+    },
+    {
+      "label": "Network",
+      "value": "4 × Intel i226-V 2.5GbE RJ45"
+    },
+    {
+      "label": "Display",
+      "value": "1 × HDMI + 1 × DisplayPort; mirrored and extended displays"
+    },
+    {
+      "label": "Storage",
+      "value": "1 × M.2 M-key, automatic SATA / NVMe (PCIe ×4) detection; 1 × SATA 3.0"
+    },
+    {
+      "label": "USB",
+      "value": "4 × USB 2.0 + 2 × USB 3.0"
+    },
+    {
+      "label": "Serial",
+      "value": "1 × RJ45 serial COM; separate from the four Ethernet ports"
+    },
+    {
+      "label": "Front I/O",
+      "value": "4 × USB 2.0; 2 × USB 3.0; HDMI; DisplayPort; 2 × SIM; power and reset/clear-CMOS buttons"
+    },
+    {
+      "label": "Rear I/O",
+      "value": "4 × RJ45 LAN; 1 × RJ45 serial COM; 1 × DC input"
+    },
+    {
+      "label": "Expansion",
+      "value": "1 × M.2 B-key for optional 5G; 1 × Mini PCIe for optional Wi-Fi / Bluetooth / 4G"
+    },
+    {
+      "label": "BIOS",
+      "value": "AMI BIOS"
+    },
+    {
+      "label": "Power-on features",
+      "value": "AC power-on, scheduled power-on, Wake-on-LAN, PXE boot and watchdog"
+    },
+    {
+      "label": "Power",
+      "value": "12 V DC"
+    },
+    {
+      "label": "Dimensions",
+      "value": "178 × 126 × 56 mm"
+    },
+    {
+      "label": "Weight",
+      "value": "Approx. 1.1 kg barebone / 1.5 kg configured"
+    },
+    {
+      "label": "Package size",
+      "value": "321 × 230 × 80 mm"
+    },
+    {
+      "label": "Operating Environment",
+      "value": "0 to +60 °C"
+    },
+    {
+      "label": "Storage Environment",
+      "value": "−20 to +75 °C"
+    },
+    {
+      "label": "Humidity",
+      "value": "0–95% RH, non-condensing"
+    },
+    {
+      "label": "Standards",
+      "value": "CE, CCC, FCC, RoHS; supplier-listed, confirm documents for the ordered configuration"
+    }
+  ],
+  "galleryCards": [
+    {
+      "image": "/assets/products/firewall/reviewed/mcsrg1/front.webp",
+      "title": "MCSRG1 · front panel"
+    },
+    {
+      "image": "/assets/products/firewall/reviewed/mcsrg1/rear.webp",
+      "title": "MCSRG1 · rear panel"
+    }
+  ],
+  "specificationHeading": "MCSRG1 hardware specifications",
+  "featureHeading": "Hardware and connections",
+  "advantageSummary": "AMD R2314 network appliance with four Intel 2.5GbE ports",
+  "features": [
+    {
+      "icon": "Cpu",
+      "title": "CPU",
+      "description": "AMD R2314 (FP5)"
+    },
+    {
+      "icon": "Network",
+      "title": "Network",
+      "description": "4 × Intel i226-V 2.5GbE RJ45"
+    },
+    {
+      "icon": "HardDrive",
+      "title": "Expansion",
+      "description": "1 × M.2 B-key for optional 5G; 1 × Mini PCIe for optional Wi-Fi / Bluetooth / 4G"
+    }
+  ],
+  "translations": {
+    "de": {
+      "tagline": "AMD-R2314-Netzwerkgerät mit vier Intel-2,5GbE-Ports",
+      "description": "MCSRG1 kombiniert einen AMD R2314, bis zu 16 GB DDR4-2666 und vier Intel-i226-V-2,5GbE-Ports. Ein M.2-Steckplatz mit automatischer SATA/NVMe-Erkennung und SATA 3.0 bieten Speicheranschlüsse. HDMI und DisplayPort ermöglichen gespiegelte oder erweiterte Anzeigen; Mini PCIe und M.2 B-Key nehmen optionale Funk- und Mobilfunkmodule auf.",
+      "highlights": [
+        "AMD R2314",
+        "4 × Intel i226-V 2.5GbE",
+        "DDR4-2666 · 16 GB",
+        "M.2 SATA / NVMe + SATA 3.0"
+      ],
+      "specs": [
+        {
+          "label": "Modell",
+          "value": "MCSRG1"
+        },
+        {
+          "label": "Prozessor",
+          "value": "AMD R2314 (FP5)"
+        },
+        {
+          "label": "Arbeitsspeicher",
+          "value": "1 × DDR4-2666 SO-DIMM, bis zu 16 GB"
+        },
+        {
+          "label": "Netzwerk",
+          "value": "4 × Intel i226-V 2.5GbE RJ45"
+        },
+        {
+          "label": "Bildausgabe",
+          "value": "1 × HDMI + 1 × DisplayPort; gespiegelte und erweiterte Anzeige"
+        },
+        {
+          "label": "Massenspeicher",
+          "value": "1 × M.2 M-Key mit automatischer SATA-/NVMe-Erkennung (PCIe ×4); 1 × SATA 3.0"
+        },
+        {
+          "label": "USB",
+          "value": "4 × USB 2.0 + 2 × USB 3.0"
+        },
+        {
+          "label": "Serielle Schnittstellen",
+          "value": "1 × serieller RJ45-COM-Anschluss; getrennt von den vier Ethernet-Ports"
+        },
+        {
+          "label": "Frontanschlüsse",
+          "value": "4 × USB 2.0; 2 × USB 3.0; HDMI; DisplayPort; 2 × SIM; Ein-/Aus- und Reset/CMOS-Löschtaste"
+        },
+        {
+          "label": "Rückseitige Anschlüsse",
+          "value": "4 × RJ45 LAN; 1 × serieller RJ45 COM; 1 × DC-Eingang"
+        },
+        {
+          "label": "Erweiterung",
+          "value": "1 × M.2 B-Key für optionales 5G; 1 × Mini PCIe für optionale WLAN-/Bluetooth-/4G-Module"
+        },
+        {
+          "label": "BIOS",
+          "value": "AMI BIOS"
+        },
+        {
+          "label": "Einschaltfunktionen",
+          "value": "Einschalten bei Stromzufuhr, zeitgesteuertes Einschalten, Wake-on-LAN, PXE-Boot und Watchdog"
+        },
+        {
+          "label": "Stromversorgung",
+          "value": "12 V DC"
+        },
+        {
+          "label": "Abmessungen",
+          "value": "178 × 126 × 56 mm"
+        },
+        {
+          "label": "Gewicht",
+          "value": "Ca. 1,1 kg Barebone / 1,5 kg konfiguriert"
+        },
+        {
+          "label": "Verpackungsmaße",
+          "value": "321 × 230 × 80 mm"
+        },
+        {
+          "label": "Betriebsbedingungen",
+          "value": "0 bis +60 °C"
+        },
+        {
+          "label": "Lagerbedingungen",
+          "value": "−20 bis +75 °C"
+        },
+        {
+          "label": "Luftfeuchtigkeit",
+          "value": "0–95 % relative Luftfeuchtigkeit, nicht kondensierend"
+        },
+        {
+          "label": "Normen",
+          "value": "CE, CCC, FCC, RoHS laut Lieferant; Unterlagen für die bestellte Konfiguration bestätigen"
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrg1/front.webp",
+          "title": "MCSRG1 · Vorderseite"
+        },
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrg1/rear.webp",
+          "title": "MCSRG1 · Rückseite"
+        }
+      ],
+      "specificationHeading": "Technische Daten des MCSRG1",
+      "featureHeading": "Hardware und Anschlüsse",
+      "advantageSummary": "AMD-R2314-Netzwerkgerät mit vier Intel-2,5GbE-Ports",
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Prozessor",
+          "description": "AMD R2314 (FP5)"
+        },
+        {
+          "icon": "Network",
+          "title": "Netzwerk",
+          "description": "4 × Intel i226-V 2.5GbE RJ45"
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Erweiterung",
+          "description": "1 × M.2 B-Key für optionales 5G; 1 × Mini PCIe für optionale WLAN-/Bluetooth-/4G-Module"
+        }
+      ]
+    },
+    "fr": {
+      "tagline": "Appliance réseau AMD R2314 avec quatre ports Intel 2,5GbE",
+      "description": "MCSRG1 associe un AMD R2314, jusqu’à 16 Go de DDR4-2666 et quatre ports Intel i226-V 2,5GbE. Un emplacement M.2 à détection automatique SATA/NVMe et SATA 3.0 assurent le stockage. HDMI et DisplayPort permettent l’affichage dupliqué ou étendu ; Mini PCIe et M.2 B-key accueillent des modules sans fil et cellulaires en option.",
+      "highlights": [
+        "AMD R2314",
+        "4 × Intel i226-V 2.5GbE",
+        "DDR4-2666 · 16 GB",
+        "M.2 SATA / NVMe + SATA 3.0"
+      ],
+      "specs": [
+        {
+          "label": "Modèle",
+          "value": "MCSRG1"
+        },
+        {
+          "label": "Processeur",
+          "value": "AMD R2314 (FP5)"
+        },
+        {
+          "label": "Mémoire",
+          "value": "1 × SO-DIMM DDR4-2666, jusqu’à 16 Go"
+        },
+        {
+          "label": "Réseau",
+          "value": "4 × Intel i226-V 2.5GbE RJ45"
+        },
+        {
+          "label": "Affichage",
+          "value": "1 × HDMI + 1 × DisplayPort ; affichage dupliqué et étendu"
+        },
+        {
+          "label": "Stockage",
+          "value": "1 × M.2 M-key, détection automatique SATA / NVMe (PCIe ×4) ; 1 × SATA 3.0"
+        },
+        {
+          "label": "USB",
+          "value": "4 × USB 2.0 + 2 × USB 3.0"
+        },
+        {
+          "label": "Ports série",
+          "value": "1 × COM série RJ45 ; distinct des quatre ports Ethernet"
+        },
+        {
+          "label": "Connectique avant",
+          "value": "4 × USB 2.0 ; 2 × USB 3.0 ; HDMI ; DisplayPort ; 2 × SIM ; boutons alimentation et réinitialisation/effacement CMOS"
+        },
+        {
+          "label": "Connectique arrière",
+          "value": "4 × RJ45 LAN ; 1 × COM série RJ45 ; 1 × entrée CC"
+        },
+        {
+          "label": "Extension",
+          "value": "1 × M.2 B-key pour 5G en option ; 1 × Mini PCIe pour Wi-Fi / Bluetooth / 4G en option"
+        },
+        {
+          "label": "BIOS",
+          "value": "AMI BIOS"
+        },
+        {
+          "label": "Fonctions de démarrage",
+          "value": "Démarrage à la mise sous tension, démarrage programmé, Wake-on-LAN, démarrage PXE et chien de garde"
+        },
+        {
+          "label": "Alimentation",
+          "value": "12 V DC"
+        },
+        {
+          "label": "Dimensions",
+          "value": "178 × 126 × 56 mm"
+        },
+        {
+          "label": "Poids",
+          "value": "Env. 1,1 kg barebone / 1,5 kg configuré"
+        },
+        {
+          "label": "Dimensions de l’emballage",
+          "value": "321 × 230 × 80 mm"
+        },
+        {
+          "label": "Conditions de fonctionnement",
+          "value": "0 à +60 °C"
+        },
+        {
+          "label": "Conditions de stockage",
+          "value": "−20 à +75 °C"
+        },
+        {
+          "label": "Humidité",
+          "value": "0–95 % HR, sans condensation"
+        },
+        {
+          "label": "Normes",
+          "value": "CE, CCC, FCC, RoHS indiqués par le fournisseur ; confirmer les documents de la configuration commandée"
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrg1/front.webp",
+          "title": "MCSRG1 · face avant"
+        },
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrg1/rear.webp",
+          "title": "MCSRG1 · face arrière"
+        }
+      ],
+      "specificationHeading": "Caractéristiques techniques du MCSRG1",
+      "featureHeading": "Matériel et connexions",
+      "advantageSummary": "Appliance réseau AMD R2314 avec quatre ports Intel 2,5GbE",
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Processeur",
+          "description": "AMD R2314 (FP5)"
+        },
+        {
+          "icon": "Network",
+          "title": "Réseau",
+          "description": "4 × Intel i226-V 2.5GbE RJ45"
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Extension",
+          "description": "1 × M.2 B-key pour 5G en option ; 1 × Mini PCIe pour Wi-Fi / Bluetooth / 4G en option"
+        }
+      ]
+    },
+    "it": {
+      "tagline": "Appliance di rete AMD R2314 con quattro porte Intel 2,5GbE",
+      "description": "MCSRG1 combina AMD R2314, fino a 16 GB DDR4-2666 e quattro porte Intel i226-V 2,5GbE. Uno slot M.2 con rilevamento automatico SATA/NVMe e SATA 3.0 offrono connessioni di archiviazione. HDMI e DisplayPort supportano schermi duplicati o estesi; Mini PCIe e M.2 B-key accolgono moduli wireless e cellulari opzionali.",
+      "highlights": [
+        "AMD R2314",
+        "4 × Intel i226-V 2.5GbE",
+        "DDR4-2666 · 16 GB",
+        "M.2 SATA / NVMe + SATA 3.0"
+      ],
+      "specs": [
+        {
+          "label": "Modello",
+          "value": "MCSRG1"
+        },
+        {
+          "label": "Processore",
+          "value": "AMD R2314 (FP5)"
+        },
+        {
+          "label": "Memoria",
+          "value": "1 × SO-DIMM DDR4-2666, fino a 16 GB"
+        },
+        {
+          "label": "Rete",
+          "value": "4 × Intel i226-V 2.5GbE RJ45"
+        },
+        {
+          "label": "Uscite video",
+          "value": "1 × HDMI + 1 × DisplayPort; schermi duplicati ed estesi"
+        },
+        {
+          "label": "Archiviazione",
+          "value": "1 × M.2 M-key, rilevamento automatico SATA / NVMe (PCIe ×4); 1 × SATA 3.0"
+        },
+        {
+          "label": "USB",
+          "value": "4 × USB 2.0 + 2 × USB 3.0"
+        },
+        {
+          "label": "Porte seriali",
+          "value": "1 × COM seriale RJ45; separato dalle quattro porte Ethernet"
+        },
+        {
+          "label": "Porte anteriori",
+          "value": "4 × USB 2.0; 2 × USB 3.0; HDMI; DisplayPort; 2 × SIM; pulsanti accensione e reset/cancellazione CMOS"
+        },
+        {
+          "label": "Porte posteriori",
+          "value": "4 × RJ45 LAN; 1 × COM seriale RJ45; 1 × ingresso CC"
+        },
+        {
+          "label": "Espansione",
+          "value": "1 × M.2 B-key per 5G opzionale; 1 × Mini PCIe per Wi-Fi / Bluetooth / 4G opzionali"
+        },
+        {
+          "label": "BIOS",
+          "value": "AMI BIOS"
+        },
+        {
+          "label": "Funzioni di accensione",
+          "value": "Accensione al ripristino dell’alimentazione, accensione programmata, Wake-on-LAN, avvio PXE e watchdog"
+        },
+        {
+          "label": "Alimentazione",
+          "value": "12 V DC"
+        },
+        {
+          "label": "Dimensioni",
+          "value": "178 × 126 × 56 mm"
+        },
+        {
+          "label": "Peso",
+          "value": "Circa 1,1 kg barebone / 1,5 kg configurato"
+        },
+        {
+          "label": "Dimensioni della confezione",
+          "value": "321 × 230 × 80 mm"
+        },
+        {
+          "label": "Condizioni operative",
+          "value": "Da 0 a +60 °C"
+        },
+        {
+          "label": "Condizioni di stoccaggio",
+          "value": "Da −20 a +75 °C"
+        },
+        {
+          "label": "Umidità",
+          "value": "0–95 % UR, senza condensa"
+        },
+        {
+          "label": "Standard",
+          "value": "CE, CCC, FCC, RoHS indicati dal fornitore; confermare i documenti per la configurazione ordinata"
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrg1/front.webp",
+          "title": "MCSRG1 · pannello anteriore"
+        },
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrg1/rear.webp",
+          "title": "MCSRG1 · pannello posteriore"
+        }
+      ],
+      "specificationHeading": "Specifiche tecniche di MCSRG1",
+      "featureHeading": "Hardware e connessioni",
+      "advantageSummary": "Appliance di rete AMD R2314 con quattro porte Intel 2,5GbE",
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Processore",
+          "description": "AMD R2314 (FP5)"
+        },
+        {
+          "icon": "Network",
+          "title": "Rete",
+          "description": "4 × Intel i226-V 2.5GbE RJ45"
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Espansione",
+          "description": "1 × M.2 B-key per 5G opzionale; 1 × Mini PCIe per Wi-Fi / Bluetooth / 4G opzionali"
+        }
+      ]
+    },
+    "es": {
+      "tagline": "Dispositivo de red AMD R2314 con cuatro puertos Intel 2,5GbE",
+      "description": "MCSRG1 combina AMD R2314, hasta 16 GB DDR4-2666 y cuatro puertos Intel i226-V 2,5GbE. Una ranura M.2 con detección automática SATA/NVMe y SATA 3.0 ofrecen almacenamiento. HDMI y DisplayPort admiten pantallas duplicadas o ampliadas; Mini PCIe y M.2 B-key admiten módulos inalámbricos y celulares opcionales.",
+      "highlights": [
+        "AMD R2314",
+        "4 × Intel i226-V 2.5GbE",
+        "DDR4-2666 · 16 GB",
+        "M.2 SATA / NVMe + SATA 3.0"
+      ],
+      "specs": [
+        {
+          "label": "Modelo",
+          "value": "MCSRG1"
+        },
+        {
+          "label": "Procesador",
+          "value": "AMD R2314 (FP5)"
+        },
+        {
+          "label": "Memoria",
+          "value": "1 × SO-DIMM DDR4-2666, hasta 16 GB"
+        },
+        {
+          "label": "Red",
+          "value": "4 × Intel i226-V 2.5GbE RJ45"
+        },
+        {
+          "label": "Salidas de vídeo",
+          "value": "1 × HDMI + 1 × DisplayPort; pantallas duplicadas y ampliadas"
+        },
+        {
+          "label": "Almacenamiento",
+          "value": "1 × M.2 M-key, detección automática SATA / NVMe (PCIe ×4); 1 × SATA 3.0"
+        },
+        {
+          "label": "USB",
+          "value": "4 × USB 2.0 + 2 × USB 3.0"
+        },
+        {
+          "label": "Puertos serie",
+          "value": "1 × COM serie RJ45; independiente de los cuatro puertos Ethernet"
+        },
+        {
+          "label": "Puertos frontales",
+          "value": "4 × USB 2.0; 2 × USB 3.0; HDMI; DisplayPort; 2 × SIM; botones encendido y reinicio/borrado CMOS"
+        },
+        {
+          "label": "Puertos traseros",
+          "value": "4 × RJ45 LAN; 1 × COM serie RJ45; 1 × entrada CC"
+        },
+        {
+          "label": "Ampliación",
+          "value": "1 × M.2 B-key para 5G opcional; 1 × Mini PCIe para Wi-Fi / Bluetooth / 4G opcionales"
+        },
+        {
+          "label": "BIOS",
+          "value": "AMI BIOS"
+        },
+        {
+          "label": "Funciones de encendido",
+          "value": "Encendido al recibir alimentación, encendido programado, Wake-on-LAN, arranque PXE y watchdog"
+        },
+        {
+          "label": "Alimentación",
+          "value": "12 V DC"
+        },
+        {
+          "label": "Dimensiones",
+          "value": "178 × 126 × 56 mm"
+        },
+        {
+          "label": "Peso",
+          "value": "Aprox. 1,1 kg barebone / 1,5 kg configurado"
+        },
+        {
+          "label": "Dimensiones del embalaje",
+          "value": "321 × 230 × 80 mm"
+        },
+        {
+          "label": "Condiciones de funcionamiento",
+          "value": "De 0 a +60 °C"
+        },
+        {
+          "label": "Condiciones de almacenamiento",
+          "value": "De −20 a +75 °C"
+        },
+        {
+          "label": "Humedad",
+          "value": "0–95 % HR, sin condensación"
+        },
+        {
+          "label": "Normas",
+          "value": "CE, CCC, FCC, RoHS indicados por el proveedor; confirmar documentos para la configuración solicitada"
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrg1/front.webp",
+          "title": "MCSRG1 · panel frontal"
+        },
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrg1/rear.webp",
+          "title": "MCSRG1 · panel trasero"
+        }
+      ],
+      "specificationHeading": "Especificaciones de MCSRG1",
+      "featureHeading": "Hardware y conexiones",
+      "advantageSummary": "Dispositivo de red AMD R2314 con cuatro puertos Intel 2,5GbE",
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Procesador",
+          "description": "AMD R2314 (FP5)"
+        },
+        {
+          "icon": "Network",
+          "title": "Red",
+          "description": "4 × Intel i226-V 2.5GbE RJ45"
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Ampliación",
+          "description": "1 × M.2 B-key para 5G opcional; 1 × Mini PCIe para Wi-Fi / Bluetooth / 4G opcionales"
+        }
+      ]
+    }
+  },
+  "sourceBrochure": "软路由SR/MCSRG1 Brochure.pdf",
+  "sourceSha256": "005ef8214012094e8b4aa3159fdf5ffccbafd7257386f758c42c02571d1eac1a",
+  "specifications": [
+    {
+      "label": "Model",
+      "value": "MCSRG1"
+    },
+    {
+      "label": "CPU",
+      "value": "AMD R2314 (FP5)"
+    },
+    {
+      "label": "Memory",
+      "value": "1 × DDR4-2666 SO-DIMM, up to 16 GB"
+    },
+    {
+      "label": "Network",
+      "value": "4 × Intel i226-V 2.5GbE RJ45"
+    },
+    {
+      "label": "Display",
+      "value": "1 × HDMI + 1 × DisplayPort; mirrored and extended displays"
+    },
+    {
+      "label": "Storage",
+      "value": "1 × M.2 M-key, automatic SATA / NVMe (PCIe ×4) detection; 1 × SATA 3.0"
+    },
+    {
+      "label": "USB",
+      "value": "4 × USB 2.0 + 2 × USB 3.0"
+    },
+    {
+      "label": "Serial",
+      "value": "1 × RJ45 serial COM; separate from the four Ethernet ports"
+    },
+    {
+      "label": "Front I/O",
+      "value": "4 × USB 2.0; 2 × USB 3.0; HDMI; DisplayPort; 2 × SIM; power and reset/clear-CMOS buttons"
+    },
+    {
+      "label": "Rear I/O",
+      "value": "4 × RJ45 LAN; 1 × RJ45 serial COM; 1 × DC input"
+    },
+    {
+      "label": "Expansion",
+      "value": "1 × M.2 B-key for optional 5G; 1 × Mini PCIe for optional Wi-Fi / Bluetooth / 4G"
+    },
+    {
+      "label": "BIOS",
+      "value": "AMI BIOS"
+    },
+    {
+      "label": "Power-on features",
+      "value": "AC power-on, scheduled power-on, Wake-on-LAN, PXE boot and watchdog"
+    },
+    {
+      "label": "Power",
+      "value": "12 V DC"
+    },
+    {
+      "label": "Dimensions",
+      "value": "178 × 126 × 56 mm"
+    },
+    {
+      "label": "Weight",
+      "value": "Approx. 1.1 kg barebone / 1.5 kg configured"
+    },
+    {
+      "label": "Package size",
+      "value": "321 × 230 × 80 mm"
+    },
+    {
+      "label": "Operating Environment",
+      "value": "0 to +60 °C"
+    },
+    {
+      "label": "Storage Environment",
+      "value": "−20 to +75 °C"
+    },
+    {
+      "label": "Humidity",
+      "value": "0–95% RH, non-condensing"
+    },
+    {
+      "label": "Standards",
+      "value": "CE, CCC, FCC, RoHS; supplier-listed, confirm documents for the ordered configuration"
+    }
+  ]
+}

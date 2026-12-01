@@ -1,6 +1,7 @@
 import type { IndustrialCatalogItem, IndustrialCatalogSpec } from '@/lib/industrial-catalog';
 import type { ProductConfiguration } from '@/lib/product-specifications';
 import mcipcb13 from '@/content/products/items/mcipcb13.json';
+import mcipcb9 from '@/content/products/items/mcipcb9.json';
 
 export type IndustrialSku = ProductConfiguration;
 
@@ -93,20 +94,7 @@ export const mergedBSeries: MergedProduct[] = [
       { key: 'fan', label: 'Fan-cooled · 12th Gen Core', legacyNames: ['MCIPCB15E'], image: view('mcipcb15', 'front-fan'), specs: [spec('CPU', 'Intel Core i3 / i5 / i7, 12th Gen Alder Lake-U / P / H'), spec('Memory', '1 × DDR4 SO-DIMM 3200 MHz, up to 32 GB'), spec('Display', 'HDMI 2.0 + VGA'), spec('USB', '4 × USB 3.2 Gen 1 + 2 × USB 2.0'), spec('Storage expansion', 'M.2 Key-M 2280'), spec('Power', '12–19 V DC; onboard ATX 4-pin power connector'), spec('Operating Environment', '-10°C to +60°C'), spec('Cooling', 'Fan-equipped enclosure'), spec('Dimensions', '148 × 125 × 56 mm')] },
     ],
   },
-  {
-    id: 'mcipcb16', name: 'MCIPCB16', series: 'B',
-    tagline: 'Compact dual-LAN Celeron PC with DDR3L and DDR4 platform types',
-    description: 'Type A uses Bay Trail processors and DDR3L; Type B uses J4125 and DDR4. HDMI version, USB mix and storage interface speed also differ by Type.',
-    image: view('mcipcb16', 'front'), galleryCards: gallery('mcipcb16'),
-    highlights: ['J1900 / N2840 / J4125', 'Dual LAN', 'Two COM', '145 × 127 × 38 mm'],
-    specs: [spec('Model', 'MCIPCB16 family'), spec('Series', 'B Series'), spec('Network', '2 × Realtek RTL8111H LAN'), spec('Serial', '2 × COM RS232 / RS485 via internal headers'), spec('Power', '12 V DC'), spec('Operating Environment', '-20°C to +60°C'), spec('Dimensions', '145 × 127 × 38 mm')],
-    operatingRange: '-20°C to +60°C',
-    sourceBrochures: ['工控机IPC/B系列/MCIPCB16 brochure.pdf'],
-    skus: [
-      { key: 'type-a', label: 'Type A · J1900 / N2840', legacyNames: ['MCIPCB16A'], image: view('mcipcb16', 'rear'), specs: [spec('CPU', 'Intel Celeron J1900 / N2840'), spec('Memory', '1 × DDR3L SO-DIMM 1333 MHz, up to 8 GB'), spec('Display', 'HDMI 1.2 up to 1080p 60 Hz + VGA'), spec('USB', '5 × USB 2.0 + 1 × USB 3.0 externally'), spec('Storage', 'SATA 2.0 + mSATA 2.0, each 3 Gb/s')] },
-      { key: 'type-b', label: 'Type B · J4125', legacyNames: ['MCIPCB16B'], image: view('mcipcb16', 'rear'), specs: [spec('CPU', 'Intel Celeron J4125'), spec('Memory', '1 × DDR4 SO-DIMM 2400 MHz, up to 16 GB'), spec('Display', 'HDMI 1.4 up to 4K 30 Hz + VGA'), spec('USB', '2 × USB 2.0 + 4 × USB 3.0 externally'), spec('Storage', 'SATA 3.0 + mSATA 3.0, each 6 Gb/s')] },
-    ],
-  },
+  mcipcb9 as MergedProduct,
 ];
 
 // J5005 has a different enclosure and its own brochure, so it keeps its own detail URL.

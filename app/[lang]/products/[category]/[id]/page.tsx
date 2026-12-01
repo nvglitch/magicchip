@@ -59,7 +59,6 @@ type ProductDetail = {
 
 const mcipcb12ImageBase = '/assets/products/industrial/b-series/mcipcb12/images';
 const mcipcd3ImageBase = '/assets/products/industrial/d-series/mcipcd3/images';
-const mcipca2ImageBase = '/assets/products/industrial/a-series/mcipca2/images';
 const mcipc9ImageBase = '/assets/products/industrial/c-series/mcipc9/images';
 const mctpc1506eImageBase = '/assets/products/industrial/tpc-series/mctpc-1506e/images';
 
@@ -556,39 +555,6 @@ const products: Record<string, ProductDetail> = {
     ],
     advantageSummary: 'MCTAR7 combines a broad AMD Ryzen processor range, dual DDR4 memory, two SSD formats, multiple display outputs, Wi-Fi 6, and practical commercial connectivity in a compact 105 x 115 x 35 mm enclosure.',
     operatingRange: '0°C to 50°C',
-  },
-  mcipca2: {
-    name: 'MCIPCA2',
-    tagline: 'Compact single-COM industrial mini PC with four Intel Gigabit LAN ports',
-    description: 'MCIPCA2 is a compact fanless industrial computer for gateway, embedded network, and machine-side deployments. It combines an Intel J4125 processor with four Intel Gigabit LAN ports, one RS232 serial port, six USB ports, wireless expansion, and a compact aluminum enclosure.',
-    images: [`${mcipca2ImageBase}/main-square-srgb.jpg`],
-    galleryImages: [`${mcipca2ImageBase}/view-1-square-srgb.jpg`, `${mcipca2ImageBase}/view-2-square-srgb.jpg`],
-    highlights: ['Intel Celeron J4125', '4 x Intel GbE LAN', '1 x DB9 RS232 COM', '135 x 127 x 38.7 mm'],
-    specs: [
-      { label: 'Model', value: 'MCIPCA2' },
-      { label: 'CPU', value: 'Intel Celeron J4125' },
-      { label: 'Video', value: '1 x HDMI' },
-      { label: 'RAM', value: '1 x DDR4 SO-DIMM slot, maximum 8GB' },
-      { label: 'USB', value: '2 x USB 3.0, 4 x USB 2.0' },
-      { label: 'Power Input', value: 'DC 12V' },
-      { label: 'COM', value: '1 x DB9 RS232 COM' },
-      { label: 'NIC', value: '4 x GbE RJ45 with Intel i211/i210 controllers' },
-      { label: 'Storage', value: '1 x 2.5-inch HDD/SSD, 1 x mSATA' },
-      { label: 'Expansion', value: '1 x full-size Mini-PCIe with onboard SIM slot, supporting 3G/4G module, WiFi, and Bluetooth' },
-      { label: 'Front I/O', value: '1 x power button, 1 x reset button, 2 x USB 3.0, 4 x USB 2.0, 1 x DB9 RS232 COM' },
-      { label: 'Rear I/O', value: '4 x GbE RJ45 LAN, 1 x HDMI, 1 x DC 12V input, 2 x antenna connectors, 1 x SIM card slot, power and HDD LEDs' },
-      { label: 'System', value: 'Windows 10, WES 10, Linux' },
-      { label: 'Working Environment', value: 'Operating temperature: -20°C to +60°C; storage temperature: -30°C to +70°C; storage humidity: 10%-90% @30°C, non-condensing' },
-      { label: 'Size', value: '135 x 127 x 38.7 mm' },
-      { label: 'Weight', value: '1 kg' },
-    ],
-    features: [
-      { icon: 'Network', title: 'Four Intel Gigabit LAN Ports', description: 'Four Intel i211/i210 network interfaces suit compact gateways and multi-network edge deployments.' },
-      { icon: 'Usb', title: 'Practical Peripheral I/O', description: 'Six USB ports and one RS232 serial port connect common industrial peripherals without unnecessary serial density.' },
-      { icon: 'Layers', title: 'Wireless Expansion', description: 'Full-size Mini-PCIe and an onboard SIM slot support compatible cellular, WiFi, and Bluetooth modules.' },
-    ],
-    advantageSummary: 'MCIPCA2 represents the A-series approach: compact deployment with a single serial interface, while retaining four Intel Gigabit LAN ports and practical storage and wireless expansion.',
-    operatingRange: '-20°C to +60°C',
   },
   mcipc9: {
     name: 'MCIPC9',

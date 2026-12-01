@@ -1,4 +1,5 @@
 import mcipca1 from '@/content/products/items/mcipca1.json';
+import mcipca2 from '@/content/products/items/mcipca2.json';
 import mcipcb11 from '@/content/products/items/mcipcb11.json';
 import mcipcd1 from '@/content/products/items/mcipcd1.json';
 import { applyBrochureSpecCorrections } from '@/lib/brochure-spec-corrections';
@@ -43,75 +44,7 @@ const industrialCatalogSource: IndustrialCatalogItem[] = [
   ...(brochureUpdates.filter(item => item.series === 'B' || item.series === 'E') as IndustrialCatalogItem[]),
   ...industrialBrochureProducts,
   mcipca1 as IndustrialCatalogItem,
-  {
-    "id": "mcipca2",
-    "name": "MCIPCA2",
-    "series": "A",
-    "tagline": "MCIPCA2 compact A Series industrial computer",
-    "description": "MCIPCA2 is a compact industrial computer with a single-COM or COM-less architecture. Review the processor, memory, storage, and interface options listed on this page to select a suitable configuration.",
-    "image": "/assets/products/industrial/a-series/mcipca2/images/main-square-srgb.jpg",
-    "highlights": [
-      "Intel® J4125",
-      "1 x HDMI",
-      "4 x GbE RJ45 LAN",
-      "1 x DB-9 COM RS-232"
-    ],
-    "specs": [
-      {
-        "label": "Model",
-        "value": "MCIPCA2"
-      },
-      {
-        "label": "Series",
-        "value": "A Series"
-      },
-      {
-        "label": "CPU",
-        "value": "Intel® J4125"
-      },
-      {
-        "label": "Display",
-        "value": "1 x HDMI"
-      },
-      {
-        "label": "Memory",
-        "value": "1 x DDR4 SODIMM slot, supports up to 8GB"
-      },
-      {
-        "label": "USB",
-        "value": "4 x USB 2.0, 2 x USB 3.0"
-      },
-      {
-        "label": "Network",
-        "value": "4 x GbE RJ45 LAN"
-      },
-      {
-        "label": "Serial",
-        "value": "1 x DB-9 COM RS-232"
-      },
-      {
-        "label": "Storage",
-        "value": "1 x HDD/SSD, 1 x mSATA"
-      },
-      {
-        "label": "Power",
-        "value": "DC 12V"
-      },
-      {
-        "label": "System",
-        "value": "Windows® 10, WES 10, LINUX"
-      },
-      {
-        "label": "Operating Environment",
-        "value": "Operating Temperature -20°C to +60°C."
-      },
-      {
-        "label": "Dimensions",
-        "value": "135 x 127 x 38.7 mm"
-      }
-    ],
-    "operatingRange": "Operating Temperature -20°C to +60°C."
-  },
+  mcipca2 as IndustrialCatalogItem,
   {
     "id": "mcipcb10",
     "name": "MCIPCB10",
@@ -758,63 +691,6 @@ const industrialCatalogSource: IndustrialCatalogItem[] = [
       }
     ],
     "operatingRange": "Working Temperature: -10°C to 60°C"
-  },
-  {
-    "id": "mcipcb9",
-    "name": "MCIPCB9",
-    "series": "B",
-    "tagline": "MCIPCB9 dual-LAN, dual-COM industrial computer",
-    "description": "MCIPCB9 is an industrial computer with dual-LAN and dual-COM architecture. Review the processor, memory, storage, and interface options listed on this page to select a suitable configuration.",
-    "image": "/assets/products/industrial/b-series/mcipcb9/images/main-transparent.png",
-    "highlights": [
-      "Intel N2840/ N2930/J1900(2core 2.0GHz)",
-      "1 x HDMI; 1 x VGA",
-      "2 x Realtek ECI-E RTL8106E/RTL8111H Gigabit LAN card",
-      "2 x COM(RS232/RS485)"
-    ],
-    "specs": [
-      {
-        "label": "Model",
-        "value": "MCIPCB9"
-      },
-      {
-        "label": "Series",
-        "value": "B Series"
-      },
-      {
-        "label": "CPU",
-        "value": "Intel N2840/ N2930/J1900(2core 2.0GHz)"
-      },
-      {
-        "label": "Display",
-        "value": "1 x HDMI; 1 x VGA"
-      },
-      {
-        "label": "Memory",
-        "value": "DDR3L 1333MHz Max 8GB"
-      },
-      {
-        "label": "USB",
-        "value": "1 x USB3.0; 3 x USB 2.0; (N2930/J1900: 5 x USB2.0; 1 x USB 3.0)"
-      },
-      {
-        "label": "Network",
-        "value": "2 x Realtek ECI-E RTL8106E/RTL8111H Gigabit LAN card"
-      },
-      {
-        "label": "Serial",
-        "value": "2 x COM(RS232/RS485)"
-      },
-      {
-        "label": "Power",
-        "value": "DC-12V (55 x 25)"
-      },
-      {
-        "label": "Operating Environment",
-        "value": "0~60℃;5%~95% Relative humidity,"
-      }
-    ],
-    "operatingRange": "0~60℃;5%~95% Relative humidity,"
   },
   {
     "id": "mcipc1",
@@ -2111,7 +1987,7 @@ const industrialCatalogSource: IndustrialCatalogItem[] = [
     "operatingRange": "Working Temp: -20°C to +60°C"
   }
 ];
-const replacedBSeriesIds = new Set([separateB2J5005.id, ...mergedBSeries.flatMap(product => [product.id, ...product.skus.flatMap(sku => sku.legacyNames.map(name => name.toLowerCase()))])]);
+const replacedBSeriesIds = new Set(['mcipcb16', separateB2J5005.id, ...mergedBSeries.flatMap(product => [product.id, ...product.skus.flatMap(sku => sku.legacyNames.map(name => name.toLowerCase()))])]);
 const correctedIndustrialCatalog = [
   ...industrialCatalogSource.filter(item => !replacedBSeriesIds.has(item.id)),
   ...mergedBSeries,
@@ -2131,6 +2007,7 @@ export const industrialCatalog = [
 ];
 
 export const industrialProductAliases: Record<string, string> = {
+  mcipcb16: '/products/industrial-mini-pc/mcipcb9',
   ...renamedIndustrialAliases,
   ...mergedBSeriesAliases,
   ...Object.fromEntries(mergedIndustrialFamilies.flatMap(product => product.skus!.flatMap(sku => sku.legacyNames
