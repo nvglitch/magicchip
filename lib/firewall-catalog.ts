@@ -221,16 +221,6 @@ export const firewallCatalog: FirewallCatalogItem[] = [
     highlights: ['13th Gen Intel Core U-series', '6 x Intel 2.5GbE', 'DDR4 up to 64GB', 'NVMe + dual SATA'],
   }),
   createProduct({
-    id: 'mcsrg7', name: 'MCSRG7', series: '6L',
-    tagline: 'Six-port Intel Core fanless network appliance',
-    description: 'MCSRG7 provides six Intel Gigabit Ethernet interfaces, broad 8th and 10th Gen Intel Core options, DDR4 memory, and mSATA plus SATA storage in a fanless enclosure.',
-    cpu: '8th / 10th Gen Intel Core i3 / i5 / i7 options', memory: 'DDR4, up to 32GB', network: '6 x Intel Gigabit Ethernet',
-    display: 'HDMI and DisplayPort', usb: '4 x USB 3.0', storage: 'mSATA and SATA', expansion: 'Mini PCIe', power: 'DC 12-19V',
-    dimensions: '209 x 150 x 57 mm', operatingRange: '-20°C to 60°C',
-    highlights: ['8th / 10th Gen Intel Core', '6 x Intel Gigabit Ethernet', 'DDR4 up to 32GB', 'mSATA + SATA storage'],
-  }),
-
-  createProduct({
     id: 'mcr10', name: 'MCR10', series: '10G',
     tagline: 'Dual-10GbE and dual-2.5GbE compact appliance',
     description: 'MCR10 combines two 10GbE interfaces with two Intel 2.5GbE ports, DDR5 memory, dual HDMI, and NVMe plus SATA storage for high-speed network edge deployments.',

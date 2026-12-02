@@ -4,15 +4,16 @@
   "observedAtUtc": "2026-12-01T06:51:16.394241+00:00",
   "observationOnly": false,
   "totalPdfCount": 125,
-  "inScopePdfCount": 117,
+  "inScopePdfCount": 116,
   "statusCounts": {
     "deferred-by-user": 2,
     "excluded-custom": 7,
     "pending-confirmation": 13,
+    "retired-by-user": 1,
     "superseded-by-merged-brochure": 22,
     "superseded-by-renamed-brochure": 10,
     "updated": 56,
-    "verified-current": 50
+    "verified-current": 49
   },
   "previousObservation": "brochure-history/before-2026-12-01-mcsrg1-panel-update.json",
   "files": [
@@ -3005,19 +3006,17 @@
       "modifiedAtUtc": "2026-08-24T10:03:24.225398+00:00",
       "observedSha256": "d3c235aa198d21dad0043d7e9ce0dff66b912ab1f89ba98bc331bc33de7afcab",
       "appliedSha256": "d3c235aa198d21dad0043d7e9ce0dff66b912ab1f89ba98bc331bc33de7afcab",
-      "excluded": false,
+      "excluded": true,
       "present": true,
-      "status": "verified-current",
+      "status": "retired-by-user",
       "changeSincePreviousObservation": "unchanged",
       "modelIds": [
         "mcsrg7"
       ],
-      "hrefs": [
-        "/products/firewall-mini-pc/mcsrg7"
-      ],
+      "hrefs": [],
       "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
       "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
-      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。"
+      "notes": "2026-12-02 用户要求删除 MCSRG7。产品已从官网下架，五语旧网址均返回 404。此册仅保留历史记录并排除在后续官网同步范围外。MCIPCD3 以其独立册子维护。"
     },
     {
       "relativePath": "软路由SR/MCSRH15 brochure.pdf",

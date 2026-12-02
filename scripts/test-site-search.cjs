@@ -83,7 +83,7 @@ assert.equal(matchSearch(fixture([{ label: 'Dimensions', value: '159 × 80 × 13
 assert(matchSearch(power('65 W USB-C PD input'), '65W'));
 assert(matchSearch(power('65W USB-C PD input'), '65 W'));
 const products = siteSearchIndex.filter(e => e.type === 'product');
-assert.equal(products.length, 169);
+assert.equal(products.length, 168);
 assert(products.every(e => e.specs?.length));
 assert.equal(new Set(products.map(e => e.href)).size, products.length);
 for (const query of ['MCDPC2', 'Core Ultra 96GB Thunderbolt 4', 'Dampfkammer', 'chambre à vapeur', 'camera di vapore', 'cámara de vapor']) {

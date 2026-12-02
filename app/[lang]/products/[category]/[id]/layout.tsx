@@ -8,7 +8,7 @@ import { industrialCatalog, industrialProductAliases } from '@/lib/industrial-ca
 import { aiCatalog, aiProductAliases } from '@/lib/ai-catalog';
 import { firewallProductAliases } from '@/lib/firewall-product-aliases';
 import { commercialProductAliases } from '@/lib/commercial-product-aliases';
-import { permanentRedirect } from 'next/navigation';
+import { notFound, permanentRedirect } from 'next/navigation';
 import { mergeSpecifications, type ProductConfiguration } from '@/lib/product-specifications';
 import { categorySeo, createPageMetadata, productSeo, serializeJsonLd, SITE_NAME, SITE_URL } from '@/lib/seo';
 import { germanAiCopy, translateAiConfigurationLabelDe, translateAiSpecsDe } from '@/lib/ai-product-german';
@@ -40,15 +40,14 @@ export default async function ProductLayout({ children, params }: ProductLayoutP
   if (category === 'firewall-mini-pc' && firewallProductAliases[id]) permanentRedirect(localizedHref(firewallProductAliases[id], lang));
   if (category === 'commercial-mini-pc' && commercialProductAliases[id]) permanentRedirect(localizedHref(commercialProductAliases[id], lang));
   const product = productSeo[id];
+  if (!product || product.category !== category) notFound();
+
   const categoryEntry = categorySeo[category];
   const catalogItem = [...industrialCatalog, ...firewallCatalog, ...commercialCatalog, ...aiCatalog].find((item) => item.id === id);
   const translatedCopy = lang === 'de' && category === 'ai-mini-pc' && germanAiCopy[id]
     ? { ...germanAiCopy[id], specs: translateAiSpecsDe(catalogItem?.specs || []) }
     : [...industrialCatalog, ...commercialCatalog, ...firewallCatalog].find(item => item.id === id)?.translations?.[isValidLanguage(lang) ? lang : 'en'];
   const configurationProduct = category === 'industrial-mini-pc' ? industrialCatalog.find(item => item.id === id) : category === 'ai-mini-pc' ? aiCatalog.find(item => item.id === id) : category === 'firewall-mini-pc' ? firewallCatalog.find(item => item.id === id) : undefined;
-  const isValidProduct = product && product.category === category;
-
-  if (!isValidProduct) return children;
   const configurationSkus: ProductConfiguration[] | undefined = configurationProduct?.skus;
 
   const productData = {

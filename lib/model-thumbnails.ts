@@ -276,10 +276,6 @@ export const modelThumbnails: Record<string, { image: string; source: string }> 
     "image": "/assets/products/thumbnails/mcsr6n2.webp",
     "source": "/assets/products/firewall/ver2/mcsr6n2/front.webp"
   },
-  "mcsrg7": {
-    "image": "/assets/products/thumbnails/mcsrg7.webp",
-    "source": "/assets/products/firewall/six-port-series/mcsrg7/images/main-square.png"
-  },
   "mcr10": {
     "image": "/assets/products/thumbnails/mcr10.webp",
     "source": "/assets/products/firewall/high-speed-series/mcr10/images/main-square.png"
