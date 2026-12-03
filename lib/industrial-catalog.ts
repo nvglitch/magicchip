@@ -2,6 +2,7 @@ import mcipca1 from '@/content/products/items/mcipca1.json';
 import mcipca2 from '@/content/products/items/mcipca2.json';
 import mcipcb11 from '@/content/products/items/mcipcb11.json';
 import mcipcd1 from '@/content/products/items/mcipcd1.json';
+import mcipce1 from '@/content/products/items/mcipce1.json';
 import { applyBrochureSpecCorrections } from '@/lib/brochure-spec-corrections';
 import { brochureUpdates } from '@/lib/brochure-updates';
 import { industrialBrochureProducts } from '@/lib/brochure-products';
@@ -45,6 +46,7 @@ const industrialCatalogSource: IndustrialCatalogItem[] = [
   ...industrialBrochureProducts,
   mcipca1 as IndustrialCatalogItem,
   mcipca2 as IndustrialCatalogItem,
+  mcipce1 as IndustrialCatalogItem,
   {
     "id": "mcipcb10",
     "name": "MCIPCB10",

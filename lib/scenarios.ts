@@ -4,7 +4,6 @@ import { firewallCatalog } from '@/lib/firewall-catalog';
 import { industrialCatalog } from '@/lib/industrial-catalog';
 import { modelThumbnails } from '@/lib/model-thumbnails';
 import mcai1 from '@/content/products/items/mcai1.json';
-import mc15uh from '@/content/products/items/mc15uh.json';
 
 export const scenarioIds = [
   'industrialAutomation', 'edgeAi', 'networkSecurity', 'digitalSignage',
@@ -27,7 +26,7 @@ type ScenarioModel = Pick<ScenarioProduct, 'id' | 'name' | 'image'> & {
 const catalogs: Record<ScenarioCategory, ScenarioModel[]> = {
   'industrial-mini-pc': industrialCatalog,
   'ai-mini-pc': [...aiCatalog, { ...mcai1, image: mcai1.images[0] }],
-  'commercial-mini-pc': [...commercialCatalog, { ...mc15uh, image: mc15uh.images[0] }],
+  'commercial-mini-pc': commercialCatalog,
   'firewall-mini-pc': firewallCatalog,
 };
 
@@ -64,12 +63,12 @@ export const scenarios: { id: ScenarioId; products: ScenarioProduct[]; keywords:
   },
   {
     id: 'digitalSignage',
-    products: [product('industrial-mini-pc', 'mcipcb12'), product('commercial-mini-pc', 'mcn7a'), product('commercial-mini-pc', 'mc15uh')],
+    products: [product('industrial-mini-pc', 'mcipcb12'), product('commercial-mini-pc', 'mcn5'), product('commercial-mini-pc', 'mc12')],
     keywords: ['display', 'signage', 'multi screen', 'kiosk', 'control room'],
   },
   {
     id: 'businessEducation',
-    products: [product('commercial-mini-pc', 'mc12'), product('commercial-mini-pc', 'mcn7p'), product('commercial-mini-pc', 'mc15uh')],
+    products: [product('commercial-mini-pc', 'mc12'), product('commercial-mini-pc', 'mcn1'), product('commercial-mini-pc', 'mcnuc-5')],
     keywords: ['office', 'classroom', 'meeting', 'desktop', 'education'],
   },
   {

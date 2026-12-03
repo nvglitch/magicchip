@@ -7,7 +7,7 @@ def module(name,file):
  s=importlib.util.spec_from_file_location(name,ROOT/'scripts'/file);m=importlib.util.module_from_spec(s);s.loader.exec_module(m);return m
 renderer=module('renderer','pdf-product-images.py'); importer=module('brochures','import-september-products.py')
 root=importer.SOURCE_ROOT
-models=['mcaipc3a','mcaipc3b','mcaipc3c','mcaipc3d','mcipc1','mcn7a','mcn7p']
+models=['mcaipc3a','mcaipc3b','mcaipc3c','mcaipc3d','mcipc1']
 for mid in models:
  source=next(p for p in root.rglob('*.pdf')
              if p.relative_to(root).parts[0] != '定制册子' and p.stem.lower().startswith(mid+' '))

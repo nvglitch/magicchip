@@ -433,129 +433,6 @@ const products: Record<string, ProductDetail> = {
     advantageSummary: 'MCR20 combines compact fanless edge computing with enterprise-oriented network bandwidth: dual 2.5GbE, optional dual 10GbE copper or SFP+, DDR5 memory, flexible storage, triple-display output, and broad internal expansion in one rugged appliance.',
     operatingRange: '0°C to 70°C',
   },
-  mc15uh: {
-    name: 'MC15UH',
-    tagline: 'Intel Core Ultra performance with USB4, OCuLink, and dual 2.5GbE',
-    description: 'MC15UH is a compact commercial mini PC based on the Intel Arrow Lake-H platform. It combines Intel Core Ultra processing and Intel Arc 140T graphics with dual DDR5 memory slots, two NVMe storage slots, dual 2.5GbE LAN, USB4, and OCuLink connectivity.',
-    images: ['/assets/products/commercial/mc15uh/images/1.jpg'],
-    galleryCards: [
-      {
-        image: '/assets/products/commercial/mc15uh/images/2.jpg',
-        title: 'Front and rear connectivity',
-        description: 'Front USB, USB4, audio, reset, and OCuLink connections are paired with dual 2.5GbE LAN, HDMI, DisplayPort, USB, and DC input on the rear panel.',
-      },
-      {
-        image: '/assets/products/commercial/mc15uh/images/3.jpg',
-        title: 'Compact ventilated enclosure',
-        description: 'The compact chassis uses ventilated side panels and a top intake pattern as part of its cooling design.',
-      },      {
-        image: '/assets/products/commercial/mc15uh/images/5.jpg',
-        title: 'Intel Core Ultra platform',
-        description: 'The Arrow Lake-H platform combines Intel Core Ultra processing with integrated Intel Arc 140T graphics.',
-      },
-    ],
-    highlights: ['Intel Core Ultra 7 / 9', 'Intel Arc 140T Graphics', '2 x DDR5 SO-DIMM, up to 128GB', '132 x 132 x 50.5 mm'],
-    specs: [
-      { label: 'Model', value: 'MC15UH' },
-      { label: 'CPU', value: 'Intel Core Ultra 7 255H or Intel Core Ultra 9 285H processor' },
-      { label: 'Platform', value: 'Intel Arrow Lake-H' },
-      { label: 'Graphics', value: 'Intel Arc 140T Graphics' },
-      { label: 'Memory', value: '2 x SO-DIMM DDR5-5600 slots, supporting up to 128GB' },
-      { label: 'Storage', value: '2 x M.2 2280 NVMe SSD slots' },
-      { label: 'Display', value: '1 x HDMI (up to 8K@60Hz / 4K@120Hz), 1 x DisplayPort (up to 8K@60Hz / 4K@160Hz), and display output through USB4 (up to 4K@120Hz)' },
-      { label: 'USB', value: '3 x USB 3.0 and 1 x USB 2.0' },
-      { label: 'Network', value: '2 x Intel i226-V 2.5GbE LAN' },
-      { label: 'Wireless', value: 'Wi-Fi 6E and Bluetooth 5.3' },
-      { label: 'Front I/O', value: '1 x power button, 1 x reset hole, 1 x 3.5 mm combined audio jack, 2 x USB 3.0, 1 x USB4 40Gbps, and 1 x OCuLink connector for an external graphics expansion dock' },
-      { label: 'Rear I/O', value: '1 x DC input, 2 x 2.5GbE LAN, 1 x HDMI 2.1, 1 x DisplayPort 2.1, and 2 x USB 3.0' },
-      { label: 'Power', value: '19V / 6.32A, 120W' },
-      { label: 'BIOS', value: 'AMI BIOS, Legacy or UEFI' },
-      { label: 'TDP', value: 'Depends on the selected processor' },
-      { label: 'System', value: 'Windows 10 or Windows 11' },
-      { label: 'Working Environment', value: '0°C to 50°C; 5%-90% relative humidity, non-condensing' },
-      { label: 'Dimensions', value: '132 x 132 x 50.5 mm' },
-    ],
-    features: [
-      { icon: 'Cpu', title: 'Intel Core Ultra Platform', description: 'Arrow Lake-H Core Ultra 7 255H and Core Ultra 9 285H processor options are paired with Intel Arc 140T graphics.' },
-      { icon: 'Zap', title: 'USB4 and OCuLink', description: 'USB4 40Gbps supports display output, while OCuLink provides a connection for an external graphics expansion dock.' },
-      { icon: 'Network', title: 'Dual 2.5GbE Networking', description: 'Two Intel i226-V 2.5GbE ports provide separate high-speed wired network connections.' },
-    ],
-    sellingPoints: [
-      {
-        image: '/assets/products/commercial/mc15uh/images/4.jpg',
-        title: 'Clearly labeled interface layout',
-        description: 'The panel overview identifies every front and rear connection, including USB4, OCuLink, dual 2.5GbE LAN, HDMI, and DisplayPort.',
-      },
-      {
-        image: '/assets/products/commercial/mc15uh/images/6.jpg',
-        title: 'VC cooling structure',
-        description: 'The cooling assembly combines a fan with a VC heat spreader in the compact enclosure.',
-      },
-    ],
-    advantageSummary: 'MC15UH brings an Intel Core Ultra platform, up to 128GB DDR5 memory, dual NVMe storage, dual 2.5GbE networking, and external expansion through USB4 and OCuLink into a 132 mm square chassis.',
-    operatingRange: '0°C to 50°C',
-  },
-  mctar7: {
-    name: 'MCTAR7',
-    tagline: 'Compact AMD Ryzen performance with dual HDMI, full-featured Type-C, and dual storage',
-    description: 'MCTAR7 is a compact commercial mini PC with AMD Ryzen 5 and Ryzen 7 processor options. It combines AMD Radeon graphics with dual DDR4 memory slots, two M.2 storage formats, dual HDMI, full-featured Type-C, Gigabit Ethernet, Wi-Fi 6, and Bluetooth 5.2 in a 105 x 115 x 35 mm chassis.',
-    images: ['/assets/products/commercial/mctar7/images/1.jpg'],
-    galleryCards: [
-      {
-        image: '/assets/products/commercial/mctar7/images/2.jpg',
-        title: 'Compact front-panel design',
-        description: 'The front panel provides two USB 3.1 ports, a power button, and a clean compact enclosure for desk or display-side deployment.',
-      },
-      {
-        image: '/assets/products/commercial/mctar7/images/3.jpg',
-        title: 'Rear connectivity',
-        description: 'The rear panel brings together Gigabit Ethernet, dual HDMI, full-featured Type-C, audio, USB, and DC power connections.',
-      },
-      {
-        image: '/assets/products/commercial/mctar7/images/5.jpg',
-        title: 'AMD Ryzen processor platform',
-        description: 'The available AMD Ryzen processor range includes configurations for responsive multitasking and everyday commercial workloads.',
-      },
-    ],
-    highlights: ['AMD Ryzen 5 / 7 options', '2 x HDMI 1.4 + full-featured Type-C', '2 x DDR4-3200 SO-DIMM, up to 32GB', '105 x 115 x 35 mm'],
-    specs: [
-      { label: 'Model', value: 'MCTAR7' },
-      { label: 'CPU', value: 'AMD Ryzen 7 4700U, Ryzen 5 5600U, Ryzen 7 5800U, Ryzen 7 5825U, Ryzen 5 7535U, or Ryzen 7 7730U processor' },
-      { label: 'Graphics', value: 'AMD Radeon Graphics' },
-      { label: 'Memory', value: '2 x SO-DIMM DDR4-3200 slots, supporting up to 32GB' },
-      { label: 'Storage', value: '1 x M.2 2280 PCIe 3.0 x4 SSD slot and 1 x M.2 2242 NGFF SATA SSD slot, supporting up to 2TB' },
-      { label: 'Display', value: '2 x HDMI 1.4 and 1 x full-featured Type-C' },
-      { label: 'USB', value: '2 x USB 3.1 and 2 x USB 3.0' },
-      { label: 'Network', value: '1 x RJ45 Gigabit Ethernet' },
-      { label: 'Wireless', value: 'Wi-Fi 6 and Bluetooth 5.2' },
-      { label: 'Front I/O', value: '1 x power button and 2 x USB 3.1' },
-      { label: 'Rear I/O', value: '1 x RJ45 Gigabit Ethernet, 1 x full-featured Type-C, 2 x HDMI 1.4, 1 x DC 19V input, 1 x audio jack, and 2 x USB 3.0' },
-      { label: 'Power', value: 'DC 19V / 3.42A adapter' },
-      { label: 'System', value: 'Windows 10 Home or Windows 11 Home' },
-      { label: 'TDP', value: 'Depends on processor' },
-      { label: 'Working Environment', value: '0°C to 50°C; 5%-90% relative humidity, non-condensing' },
-      { label: 'Dimensions', value: '105 x 115 x 35 mm' },
-    ],
-    features: [
-      { icon: 'Cpu', title: 'Flexible AMD Ryzen Options', description: 'Ryzen 5 and Ryzen 7 processor choices support a range of commercial performance requirements.' },
-      { icon: 'Monitor', title: 'Flexible Display Connectivity', description: 'Dual HDMI 1.4 and a full-featured Type-C port provide multiple display connection options.' },
-      { icon: 'HardDrive', title: 'Dual Storage Formats', description: 'M.2 2280 PCIe and M.2 2242 SATA slots support flexible SSD configurations in the compact chassis.' },
-    ],
-    sellingPoints: [
-      {
-        image: '/assets/products/commercial/mctar7/images/4.jpg',
-        title: 'Clearly labeled front and rear interfaces',
-        description: 'The interface map identifies USB 3.1, power, DC input, audio, HDMI, Gigabit Ethernet, USB 3.0, and full-featured Type-C connections.',
-      },
-      {
-        image: '/assets/products/commercial/mctar7/images/6.jpg',
-        title: 'Designed for everyday commercial scenarios',
-        description: 'The provided application examples cover audio-visual entertainment, meetings, remote conferencing, and comfortable office work.',
-      },
-    ],
-    advantageSummary: 'MCTAR7 combines a broad AMD Ryzen processor range, dual DDR4 memory, two SSD formats, multiple display outputs, Wi-Fi 6, and practical commercial connectivity in a compact 105 x 115 x 35 mm enclosure.',
-    operatingRange: '0°C to 50°C',
-  },
   mcipc9: {
     name: 'MCIPC9',
     tagline: 'Six-COM industrial mini PC with Intel Core Ultra and dual LAN',
@@ -694,8 +571,6 @@ const productCategories: Record<string, string> = {
   mcai1: 'ai-mini-pc',
   mcai2: 'ai-mini-pc',
   mcr20: 'firewall-mini-pc',
-  mc15uh: 'commercial-mini-pc',
-  mctar7: 'commercial-mini-pc',
 };
 const iconMap = {
   Cpu,
@@ -734,7 +609,6 @@ export default function ProductDetailPage() {
     : undefined;
   const commercialSeriesCode = category === 'commercial-mini-pc'
     ? commercialCatalog.find((item) => item.id === productId)?.series.toLowerCase()
-      || (['mc15uh', 'mctar7'].includes(productId) ? 'dpc' : undefined)
     : undefined;
   const categorySeriesCode = industrialSeriesCode || firewallSeriesCode || commercialSeriesCode;
   const backToCategoryHref = categorySeriesCode

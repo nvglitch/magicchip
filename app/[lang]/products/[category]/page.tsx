@@ -1,5 +1,4 @@
 'use client';
-import { brochureUpdates } from '@/lib/brochure-updates';
 
 import { ModelFamilyLinks, AiFamilyCards, TpcSeriesLinks } from '@/components/ProductFamilyNavigation';
 
@@ -86,29 +85,8 @@ const sampleProducts: Record<string, Array<{ id: string; name: string; tagline: 
     ...aiCatalog.map(({ id, name, tagline, image, highlights }) => ({ id, name, tagline, image, specs: highlights })),
     { id: 'mcai1', name: 'MCAIPC1', tagline: 'AMD Ryzen AI Max+ 395 flagship mini PC with quad display', image: '/assets/products/ai/mcaipc1/gallery/hero.jpg', specs: ['AMD Ryzen AI Max+ 395', 'Up to 128GB LPDDR5x', '10G+2.5G Dual LAN', 'Quad M.2 NVMe'] },
   ],
-  'commercial-mini-pc': [
-    {
-      id: 'mc15uh',
-      name: 'MC15UH',
-      tagline: 'Intel Core Ultra mini PC with USB4, OCuLink, and dual 2.5GbE',
-      image: '/assets/products/commercial/mc15uh/images/1.jpg',
-      specs: ['Intel Core Ultra 7 / 9', 'Intel Arc 140T Graphics', 'DDR5 up to 128GB', 'USB4 + OCuLink'],
-    },
-    {
-      id: 'mctar7',
-      name: 'MCTAR7',
-      tagline: 'Compact AMD Ryzen mini PC with dual HDMI, full-featured Type-C, and dual storage',
-      image: '/assets/products/commercial/mctar7/images/1.jpg',
-      specs: ['AMD Ryzen 5 / 7 Options', '2 x HDMI + Full-featured Type-C', 'DDR4 up to 32GB', 'Dual M.2 Storage'],
-    },
-  ],
 };
 
-for (const update of brochureUpdates) {
-  const items = sampleProducts['commercial-mini-pc'];
-  const index = items.findIndex(item => item.id === update.id);
-  if (index >= 0) items[index] = { ...update, specs: update.highlights };
-}
 const industrialSeries = [
   {
     code: 'A',
@@ -196,12 +174,8 @@ const commercialSeries = [
     code: 'DPC',
     title: 'Desktop PC Series',
     description: 'Compact desktop and mini PC platforms for business, education, professional work, and display deployments',
-    image: '/assets/products/commercial/dpc/mcar9/images/main-square.png',
-    models: [
-      { id: 'mc15uh', name: 'MC15UH', image: '/assets/products/commercial/ver2/mc15uh/main.webp' },
-      { id: 'mctar7', name: 'MCTAR7', image: '/assets/products/commercial/ver2/mctar7/main.webp' },
-      ...commercialCatalog.filter((product) => product.series === 'DPC').map(({ id, name, image }) => ({ id, name, image })),
-    ],
+    image: commercialCatalog.find(product => product.id === 'mc12')!.image,
+    models: commercialCatalog.filter((product) => product.series === 'DPC').map(({ id, name, image }) => ({ id, name, image })),
   },
   {
     code: 'NAS',
@@ -230,10 +204,7 @@ export default function CategoryPage() {
     : category === 'firewall-mini-pc'
       ? firewallCatalog.map(item => ({ id: item.id, name: item.name, tagline: item.translations?.[language]?.tagline || item.tagline, image: item.image, specs: item.translations?.[language]?.highlights || item.highlights }))
       : category === 'commercial-mini-pc'
-        ? [
-          ...sampleProducts['commercial-mini-pc'],
-          ...commercialCatalog.map(item => ({ id: item.id, name: item.name, tagline: item.translations?.[language]?.tagline || item.tagline, image: item.image, specs: item.translations?.[language]?.highlights || item.highlights })),
-        ]
+        ? commercialCatalog.map(item => ({ id: item.id, name: item.name, tagline: item.translations?.[language]?.tagline || item.tagline, image: item.image, specs: item.translations?.[language]?.highlights || item.highlights }))
         : sampleProducts[category] || [];
   const activeSeries = category === 'industrial-mini-pc'
     ? industrialSeries

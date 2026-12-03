@@ -1,21 +1,21 @@
 {
   "schemaVersion": 2,
   "sourceRoot": "D:\\本地资源库\\电脑相关\\电脑册子归档\\ver2",
-  "observedAtUtc": "2026-12-01T06:51:16.394241+00:00",
+  "observedAtUtc": "2026-12-03T01:15:16.713716+00:00",
   "observationOnly": false,
-  "totalPdfCount": 125,
-  "inScopePdfCount": 116,
+  "totalPdfCount": 118,
+  "inScopePdfCount": 110,
   "statusCounts": {
     "deferred-by-user": 2,
     "excluded-custom": 7,
-    "pending-confirmation": 13,
-    "retired-by-user": 1,
+    "pending-confirmation": 11,
+    "retired-by-user": 7,
     "superseded-by-merged-brochure": 22,
     "superseded-by-renamed-brochure": 10,
-    "updated": 56,
+    "updated": 52,
     "verified-current": 49
   },
-  "previousObservation": "brochure-history/before-2026-12-01-mcsrg1-panel-update.json",
+  "previousObservation": "brochure-history/before-2026-12-03-product-update.json",
   "files": [
     {
       "relativePath": "AIPC/MCAIPC1 brochure.pdf",
@@ -552,8 +552,8 @@
       "hrefs": [
         "/products/industrial-mini-pc/mcipcb1"
       ],
-      "lastPendingReviewAtUtc": "2026-12-01T06:25:28.827204+00:00",
-      "lastPendingReviewResult": "重新读取未变动源册并对照当前限定参数；既有疑点未解除，保留原应用指纹。"
+      "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
+      "lastPendingReviewResult": "复核源册文字、SHA-256 和本地产品记录。既有疑点待确认。"
     },
     {
       "relativePath": "工控机IPC/B系列/MCIPCB10 brochure.pdf",
@@ -597,8 +597,8 @@
       "previousSha256": "9845fc0d5add7dc19109c423c471051a9deb471ac1d7de3cbff5fe76abeb7f9c",
       "observedAtUtc": "2026-11-19T02:12:01.644178+00:00",
       "partialUpdate": true,
-      "lastPendingReviewAtUtc": "2026-11-20T01:52:38.777006+00:00",
-      "lastPendingReviewResult": "来源 SHA-256 与上次一致，对应官网产品记录与更新前快照一致；既有疑点继续待确认，保留原应用指纹。",
+      "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
+      "lastPendingReviewResult": "复核源册文字、SHA-256 和本地产品记录。既有疑点待确认。",
       "lastPartialUpdate": {
         "sha256": "6945c7dc17a592ec197fab85fb61c0e3f5ee2941395330921e105831efd6ea3d",
         "atUtc": "2026-12-01T06:25:28.827204+00:00",
@@ -644,8 +644,8 @@
       "changeSincePreviousObservation": "unchanged",
       "reviewedAtUtc": "2026-11-10T06:30:23.838366+00:00",
       "previousSha256": "747e9e9214d76ab83c66e2fb5e187602209091d79eda292e1b8134cd0f5b8c4b",
-      "lastPendingReviewAtUtc": "2026-12-01T06:25:28.827204+00:00",
-      "lastPendingReviewResult": "重新读取未变动源册并对照当前限定参数；既有疑点未解除，保留原应用指纹。"
+      "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
+      "lastPendingReviewResult": "复核源册文字、SHA-256 和本地产品记录。既有疑点待确认。"
     },
     {
       "relativePath": "工控机IPC/B系列/MCIPCB13A brochure.pdf",
@@ -747,8 +747,8 @@
       "hrefs": [
         "/products/industrial-mini-pc/mcipcb15"
       ],
-      "lastPendingReviewAtUtc": "2026-12-01T06:25:28.827204+00:00",
-      "lastPendingReviewResult": "重新读取未变动源册并对照当前限定参数；既有疑点未解除，保留原应用指纹。"
+      "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
+      "lastPendingReviewResult": "复核源册文字、SHA-256 和本地产品记录。既有疑点待确认。"
     },
     {
       "relativePath": "工控机IPC/B系列/MCIPCB15A Brochure.pdf",
@@ -995,8 +995,8 @@
       "hrefs": [
         "/products/industrial-mini-pc/mcipcb2"
       ],
-      "lastPendingReviewAtUtc": "2026-12-01T06:25:28.827204+00:00",
-      "lastPendingReviewResult": "重新读取未变动源册并对照当前限定参数；既有疑点未解除，保留原应用指纹。"
+      "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
+      "lastPendingReviewResult": "复核源册文字、SHA-256 和本地产品记录。既有疑点待确认。"
     },
     {
       "relativePath": "工控机IPC/B系列/MCIPCB2-D3 Brochure.pdf",
@@ -1096,8 +1096,8 @@
       ],
       "reviewedAtUtc": "2026-11-10T06:30:23.838366+00:00",
       "notes": "已同步明确的网口和存储参数；册子将 N5105 芯片组误写为 Alder Lake-N，待来源核实。",
-      "lastPendingReviewAtUtc": "2026-12-01T06:25:28.827204+00:00",
-      "lastPendingReviewResult": "重新读取未变动源册并对照当前限定参数；既有疑点未解除，保留原应用指纹。"
+      "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
+      "lastPendingReviewResult": "复核源册文字、SHA-256 和本地产品记录。既有疑点待确认。"
     },
     {
       "relativePath": "工控机IPC/B系列/MCIPCB5 Brochure.pdf",
@@ -1117,8 +1117,8 @@
       ],
       "reviewedAtUtc": "2026-11-10T06:30:23.838366+00:00",
       "notes": "CPU/平台命名与芯片组表述冲突，未照搬存疑项目。",
-      "lastPendingReviewAtUtc": "2026-12-01T06:25:28.827204+00:00",
-      "lastPendingReviewResult": "重新读取未变动源册并对照当前限定参数；既有疑点未解除，保留原应用指纹。"
+      "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
+      "lastPendingReviewResult": "复核源册文字、SHA-256 和本地产品记录。既有疑点待确认。"
     },
     {
       "relativePath": "工控机IPC/B系列/MCIPCB6 Brochure.pdf",
@@ -1646,23 +1646,28 @@
     },
     {
       "relativePath": "工控机IPC/E系列/MCIPCE1 Brochure.pdf",
-      "sizeBytes": 657284,
-      "modifiedAtUtc": "2026-08-24T03:55:47.656293+00:00",
-      "observedSha256": "9de88443cbf0b1795d08159ac9a753ab206596a89d78840db5cc69394835efd0",
+      "sizeBytes": 1552240,
+      "modifiedAtUtc": "2026-12-02T08:18:52.559826+00:00",
+      "observedSha256": "4ad4b961a08ac8cca2a54113d3236bddac4d0e075b6d73f590c0b099d473e310",
       "appliedSha256": "9de88443cbf0b1795d08159ac9a753ab206596a89d78840db5cc69394835efd0",
       "excluded": false,
       "present": true,
-      "status": "updated",
-      "changeSincePreviousObservation": "unchanged",
+      "status": "pending-confirmation",
+      "changeSincePreviousObservation": "modified",
       "modelIds": [
         "mcipce1"
       ],
       "hrefs": [
         "/products/industrial-mini-pc/mcipce1"
       ],
-      "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "reviewedAtUtc": "2026-12-03T01:48:17.812608+00:00",
       "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
-      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。"
+      "notes": "新版参数表列 4 个 RJ45，两张后板参考照片各显示 2 个。新版内存表缺少 11 代规格。页面已标明订购时确认，应用指纹保留在此前完整核实版本。",
+      "previousSha256": "9de88443cbf0b1795d08159ac9a753ab206596a89d78840db5cc69394835efd0",
+      "partialUpdate": true,
+      "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
+      "lastPendingReviewResult": "两种后板和无争议参数已核对并同步。四网口与参考照片不一致，11 代内存未列规格。",
+      "lastPartialUpdate": "新增 10 USB / 6 COM 和 6 USB / 12 COM 两个配置，使用新版正面、后面板、尺寸图及五语规格。"
     },
     {
       "relativePath": "工控机IPC/TPC系列/MCTPC-1004X brochure.pdf",
@@ -2110,18 +2115,16 @@
       "modifiedAtUtc": "2026-09-01T07:05:26.980274+00:00",
       "observedSha256": "7b28f881703d2e8fd4f1be76fbbf66771f7f9dfe4b8d953656d5c98ca3a43b99",
       "appliedSha256": null,
-      "excluded": false,
-      "present": true,
-      "status": "pending-confirmation",
-      "changeSincePreviousObservation": "unchanged",
+      "excluded": true,
+      "present": false,
+      "status": "retired-by-user",
+      "changeSincePreviousObservation": "missing",
       "modelIds": [
         "mc15uh"
       ],
-      "hrefs": [
-        "/products/commercial-mini-pc/mc15uh"
-      ],
-      "reviewedAtUtc": "2026-11-10T06:30:23.838366+00:00",
-      "notes": "用户要求暂缓：后面板 2×USB3.0 与整机 USB 数量矛盾，保留既有总数，暂不写冲突后面板数量。",
+      "hrefs": [],
+      "reviewedAtUtc": "2026-12-03T01:48:17.812608+00:00",
+      "notes": "2026-12-03 用户确认册子由其删除并授权下架产品。已移除官网产品和入口，五语旧地址均返回 404。册子指纹作历史记录。",
       "partialUpdate": true,
       "lastPendingReviewAtUtc": "2026-12-01T06:25:28.827204+00:00",
       "lastPendingReviewResult": "重新读取未变动源册并对照当前限定参数；既有疑点未解除，保留原应用指纹。"
@@ -2132,19 +2135,17 @@
       "modifiedAtUtc": "2026-09-01T07:05:27.349433+00:00",
       "observedSha256": "aff01a550701710ef41bbe50e90939b8fd3817ad8d83e93be546a2c5623f29f3",
       "appliedSha256": "aff01a550701710ef41bbe50e90939b8fd3817ad8d83e93be546a2c5623f29f3",
-      "excluded": false,
-      "present": true,
-      "status": "updated",
-      "changeSincePreviousObservation": "unchanged",
+      "excluded": true,
+      "present": false,
+      "status": "retired-by-user",
+      "changeSincePreviousObservation": "missing",
       "modelIds": [
         "mcar9"
       ],
-      "hrefs": [
-        "/products/commercial-mini-pc/mcar9"
-      ],
-      "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "hrefs": [],
+      "reviewedAtUtc": "2026-12-03T01:48:17.812608+00:00",
       "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
-      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。"
+      "notes": "2026-12-03 用户确认册子由其删除并授权下架产品。已移除官网产品和入口，五语旧地址均返回 404。册子指纹作历史记录。"
     },
     {
       "relativePath": "桌面端DPC/MCCN51 brochure.pdf",
@@ -2377,19 +2378,17 @@
       "modifiedAtUtc": "2026-10-26T09:31:52.869080+00:00",
       "observedSha256": "df57591cffe5b15e87828989376ba771cf1e4f74890d1745324e94aa0d2e4d65",
       "appliedSha256": "df57591cffe5b15e87828989376ba771cf1e4f74890d1745324e94aa0d2e4d65",
-      "excluded": false,
-      "present": true,
-      "status": "updated",
-      "changeSincePreviousObservation": "unchanged",
+      "excluded": true,
+      "present": false,
+      "status": "retired-by-user",
+      "changeSincePreviousObservation": "missing",
       "modelIds": [
         "mcn6"
       ],
-      "hrefs": [
-        "/products/commercial-mini-pc/mcn6"
-      ],
-      "reviewedAtUtc": "2026-10-27T03:03:45.725993+00:00",
+      "hrefs": [],
+      "reviewedAtUtc": "2026-12-03T01:48:17.812608+00:00",
       "appliedAtUtc": "2026-10-27T03:03:45.725993+00:00",
-      "notes": "按用户确认补齐现版册子在官网缺失的说明：22 行完整参数与五语介绍、功能文案，明确内存形态、存储容量/选配、显示版本与速率、无线与 FPC 天线、5.5×2.1mm 12V DC、TPM 2.0、音频、控制按钮及环境条件。四个型号独立维护；MCN2 不继承 Wi-Fi 6 / Bluetooth 5.2，MCN5 保留板载 LPDDR5 与 10Gbps Type-C，MCN1/2 不额外宣称 ALC897。生产构建、搜索回归、20 个语言页面 HTTP/SEO/结构化参数与桌面/手机页面检查通过。原始 PDF、图片和路由未修改。",
+      "notes": "2026-12-03 用户确认册子由其删除并授权下架产品。已移除官网产品和入口，五语旧地址均返回 404。册子指纹作历史记录。",
       "previousSha256": "2cb23ac81b1efba809f78a023f028313d7ba67f2e2808bf87c3fa6f5ed329e0b"
     },
     {
@@ -2398,18 +2397,16 @@
       "modifiedAtUtc": "2026-09-01T07:05:28.151512+00:00",
       "observedSha256": "0f518bb00546f1ca6ba1c71d30cfc1ee36471b83a01292bb2d4f3f1ea3d4e6a6",
       "appliedSha256": null,
-      "excluded": false,
-      "present": true,
-      "status": "pending-confirmation",
-      "changeSincePreviousObservation": "unchanged",
+      "excluded": true,
+      "present": false,
+      "status": "retired-by-user",
+      "changeSincePreviousObservation": "missing",
       "modelIds": [
         "mcn7a"
       ],
-      "hrefs": [
-        "/products/commercial-mini-pc/mcn7a"
-      ],
-      "reviewedAtUtc": "2026-11-10T06:30:23.838366+00:00",
-      "notes": "用户要求暂缓：Memory 行 DDR5 与 Internal I/O 行 DDR4 矛盾；保留既有 DDR5，未采纳冲突 DDR4。",
+      "hrefs": [],
+      "reviewedAtUtc": "2026-12-03T01:48:17.812608+00:00",
+      "notes": "2026-12-03 用户确认册子由其删除并授权下架产品。已移除官网产品和入口，五语旧地址均返回 404。册子指纹作历史记录。",
       "partialUpdate": true,
       "lastPendingReviewAtUtc": "2026-12-01T06:25:28.827204+00:00",
       "lastPendingReviewResult": "重新读取未变动源册并对照当前限定参数；既有疑点未解除，保留原应用指纹。"
@@ -2420,19 +2417,17 @@
       "modifiedAtUtc": "2026-09-01T07:05:28.593236+00:00",
       "observedSha256": "c74e198afe5e1b9495ff6f056ad6c257c5a04ff332565db0d7131fae14690fed",
       "appliedSha256": "c74e198afe5e1b9495ff6f056ad6c257c5a04ff332565db0d7131fae14690fed",
-      "excluded": false,
-      "present": true,
-      "status": "updated",
-      "changeSincePreviousObservation": "unchanged",
+      "excluded": true,
+      "present": false,
+      "status": "retired-by-user",
+      "changeSincePreviousObservation": "missing",
       "modelIds": [
         "mcn7p"
       ],
-      "hrefs": [
-        "/products/commercial-mini-pc/mcn7p"
-      ],
-      "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "hrefs": [],
+      "reviewedAtUtc": "2026-12-03T01:48:17.812608+00:00",
       "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
-      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。"
+      "notes": "2026-12-03 用户确认册子由其删除并授权下架产品。已移除官网产品和入口，五语旧地址均返回 404。册子指纹作历史记录。"
     },
     {
       "relativePath": "桌面端DPC/MCNUC-1 Brochure.pdf",
@@ -2572,18 +2567,16 @@
       "modifiedAtUtc": "2026-09-01T07:05:27.705548+00:00",
       "observedSha256": "536d1f68159afd73ff7dd317e4884ee94fe5a30ea2f85732f480ddef463a1d29",
       "appliedSha256": null,
-      "excluded": false,
-      "present": true,
-      "status": "pending-confirmation",
-      "changeSincePreviousObservation": "unchanged",
+      "excluded": true,
+      "present": false,
+      "status": "retired-by-user",
+      "changeSincePreviousObservation": "missing",
       "modelIds": [
         "mctar7"
       ],
-      "hrefs": [
-        "/products/commercial-mini-pc/mctar7"
-      ],
-      "reviewedAtUtc": "2026-11-10T06:30:23.838366+00:00",
-      "notes": "用户要求暂缓：Ryzen AI 300 平台名与 Ryzen 4000/5000/7000 CPU 列表冲突，暂不采纳该平台名。",
+      "hrefs": [],
+      "reviewedAtUtc": "2026-12-03T01:48:17.812608+00:00",
+      "notes": "2026-12-03 用户确认册子由其删除并授权下架产品。已移除官网产品和入口，五语旧地址均返回 404。册子指纹作历史记录。",
       "partialUpdate": true,
       "lastPendingReviewAtUtc": "2026-12-01T06:25:28.827204+00:00",
       "lastPendingReviewResult": "重新读取未变动源册并对照当前限定参数；既有疑点未解除，保留原应用指纹。"
@@ -2870,8 +2863,8 @@
       "status": "pending-confirmation",
       "partialUpdate": true,
       "partialAppliedAtUtc": "2026-10-13T09:54:12.159012+00:00",
-      "lastPendingReviewAtUtc": "2026-12-01T06:25:28.827204+00:00",
-      "lastPendingReviewResult": "重新读取未变动源册并对照当前限定参数；既有疑点未解除，保留原应用指纹。"
+      "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
+      "lastPendingReviewResult": "复核源册文字、SHA-256 和本地产品记录。既有疑点待确认。"
     },
     {
       "relativePath": "软路由SR/MCSR6N3 Brochure.pdf",
@@ -2936,7 +2929,7 @@
       "modifiedAtUtc": "2026-12-01T06:45:45.863195+00:00",
       "observedSha256": "005ef8214012094e8b4aa3159fdf5ffccbafd7257386f758c42c02571d1eac1a",
       "present": true,
-      "changeSincePreviousObservation": "modified",
+      "changeSincePreviousObservation": "unchanged",
       "modelIds": [
         "mcsrg1"
       ],
@@ -3007,16 +3000,16 @@
       "observedSha256": "d3c235aa198d21dad0043d7e9ce0dff66b912ab1f89ba98bc331bc33de7afcab",
       "appliedSha256": "d3c235aa198d21dad0043d7e9ce0dff66b912ab1f89ba98bc331bc33de7afcab",
       "excluded": true,
-      "present": true,
+      "present": false,
       "status": "retired-by-user",
-      "changeSincePreviousObservation": "unchanged",
+      "changeSincePreviousObservation": "missing",
       "modelIds": [
         "mcsrg7"
       ],
       "hrefs": [],
       "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
       "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
-      "notes": "2026-12-02 用户要求删除 MCSRG7。产品已从官网下架，五语旧网址均返回 404。此册仅保留历史记录并排除在后续官网同步范围外。MCIPCD3 以其独立册子维护。"
+      "notes": "2026-12-02 用户要求删除 MCSRG7。产品已从官网下架，五语旧网址均返回 404。此册仅保留历史记录并排除在后续官网同步范围外。MCIPCD3 以其独立册子维护。 2026-12-03 复扫确认历史册子已从来源目录删除。"
     },
     {
       "relativePath": "软路由SR/MCSRH15 brochure.pdf",

@@ -87,10 +87,6 @@ const megaMenuProducts: Record<string, MegaMenuProduct[]> = {
     ...aiCatalog.map(({ id, name, tagline, image }) => ({ id, name, tagline, image })),
     { id: 'mcai1', name: 'MCAIPC1', tagline: 'Ryzen AI Max+ flagship computing platform', image: '/assets/products/ai/mcaipc1/gallery/hero.jpg' },
   ],
-  'commercial-mini-pc': [
-    { id: 'mc15uh', name: 'MC15UH', tagline: 'Core Ultra mini PC with USB4 and OCuLink', image: '/assets/products/commercial/mc15uh/images/1.jpg' },
-    { id: 'mctar7', name: 'MCTAR7', tagline: 'Compact AMD Ryzen commercial mini PC', image: '/assets/products/commercial/mctar7/images/1.jpg' },
-  ],
   'firewall-mini-pc': [
     { id: 'mcr20', name: 'MCR20', tagline: 'Dual 10GbE and dual 2.5GbE network appliance', image: '/assets/products/firewall/mcr20/images/1.jpg' },
     { id: 'mcsrp6', name: 'MCSRP6', tagline: 'Compact dual 2.5GbE edge network appliance', image: '/assets/products/firewall/mcsrp6/images/1.jpg' },
@@ -200,7 +196,7 @@ const commercialMegaSeries: ProductMegaSeries[] = [
     code: 'DPC',
     title: 'Desktop PC Series',
     description: 'Compact desktop systems from efficient Intel N-series models to Intel Core and AMD Ryzen platforms',
-    image: '/assets/products/commercial/dpc/mcar9/images/main-square.png',
+    image: '/assets/products/commercial/dpc/mc12/images/main-square.png',
     href: '/products/commercial-mini-pc#series-dpc',
   },
   {

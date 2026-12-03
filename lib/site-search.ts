@@ -5,8 +5,6 @@ import { certificates, certificateCopy } from '@/lib/certificates';
 import { brochureUpdates } from '@/lib/brochure-updates';
 import { matchSearch } from '@/lib/search-matching';
 import mcai1 from '@/content/products/items/mcai1.json';
-import mc15uh from '@/content/products/items/mc15uh.json';
-import mctar7 from '@/content/products/items/mctar7.json';
 import { aiCatalog } from '@/lib/ai-catalog';
 import { industrialCatalog } from '@/lib/industrial-catalog';
 import { firewallCatalog } from '@/lib/firewall-catalog';
@@ -156,22 +154,6 @@ const baseSearchIndex: SearchEntry[] = [
     image: '/assets/products/ai/mcaipc1/gallery/hero.jpg',
   },
   {
-    title: 'MC15UH',
-    description: 'Intel Core Ultra commercial Mini PC with USB4, OCuLink, dual 2.5GbE, and dual NVMe.',
-    href: '/products/commercial-mini-pc/mc15uh',
-    type: 'product',
-    keywords: ['commercial mini pc', 'business', 'education', 'digital signage', 'core ultra'],
-    image: '/assets/products/commercial/mc15uh/images/1.jpg',
-  },
-  {
-    title: 'MCTAR7',
-    description: 'Compact AMD Ryzen commercial Mini PC with dual HDMI, full-featured Type-C, and Wi-Fi 6.',
-    href: '/products/commercial-mini-pc/mctar7',
-    type: 'product',
-    keywords: ['commercial mini pc', 'business', 'education', 'office', 'ryzen'],
-    image: '/assets/products/commercial/mctar7/images/1.jpg',
-  },
-  {
     title: 'MCR20',
     description: 'Fanless network appliance with dual 10GbE, dual 2.5GbE, DDR5, and flexible storage.',
     href: '/products/firewall-mini-pc/mcr20',
@@ -248,7 +230,7 @@ const baseSearchIndex: SearchEntry[] = [
 const catalogSpecs = new Map<string, { label: string; value: string }[]>(
   [...industrialCatalog, ...firewallCatalog, ...commercialCatalog, ...aiCatalog].map(item => [item.name, item.specs])
 );
-for (const item of [mcai1, mc15uh, mctar7]) catalogSpecs.set(item.name, item.specifications);
+catalogSpecs.set(mcai1.name, mcai1.specifications);
 for (const item of brochureUpdates) catalogSpecs.set(item.name, item.specs);
 export const siteSearchIndex: SearchEntry[] = baseSearchIndex.map(entry => ({ ...entry, ...(brochureUpdates.find(item => item.name === entry.title) ? { image: brochureUpdates.find(item => item.name === entry.title)!.image, description: brochureUpdates.find(item => item.name === entry.title)!.tagline } : {}), specs: entry.specs || catalogSpecs.get(entry.title) }));
 

@@ -83,7 +83,7 @@ assert.equal(matchSearch(fixture([{ label: 'Dimensions', value: '159 × 80 × 13
 assert(matchSearch(power('65 W USB-C PD input'), '65W'));
 assert(matchSearch(power('65W USB-C PD input'), '65 W'));
 const products = siteSearchIndex.filter(e => e.type === 'product');
-assert.equal(products.length, 168);
+assert.equal(products.length, 164);
 assert(products.every(e => e.specs?.length));
 assert.equal(new Set(products.map(e => e.href)).size, products.length);
 for (const query of ['MCDPC2', 'Core Ultra 96GB Thunderbolt 4', 'Dampfkammer', 'chambre à vapeur', 'camera di vapore', 'cámara de vapor']) {
@@ -216,9 +216,9 @@ assert.equal(mcnSpec('mcn2', 'Wireless'), 'Wi-Fi 5; Bluetooth 4.2; 2 FPC antenna
 assert.equal(mcnSpec('mcn5', 'Memory'), 'Onboard LPDDR5-4800, 8 / 12 / 16 GB options');
 assert.match(mcnSpec('mcn5', 'Video'), /DisplayPort 1\.4 \(4K\/144 Hz\)/);
 assert.match(mcnSpec('mcn5', 'USB'), /2 x USB Type-C \(10 Gbps\)/);
-assert.equal(mcnSpec('mcn6', 'Memory'), '1 x DDR4-3200 SO-DIMM, 8-16 GB');
-assert.match(mcnSpec('mcn6', 'Storage'), /M\.2 2242 SATA \/ NVMe/);
-assert.match(mcnSpec('mcn6', 'Wireless'), /optional Wi-Fi 6.*optional Bluetooth 5\.2/);
+for (const id of ['mc15uh', 'mcar9', 'mcn6', 'mcn7a', 'mcn7p', 'mctar7']) {
+  assert(!products.some(entry => entry.href.split('#')[0] === `/products/commercial-mini-pc/${id}`), `Retired product still indexed: ${id}`);
+}
 assert(!/USB4/.test(JSON.stringify(mcnModels)));
 for (const query of ['onboard LPDDR5', 'Arbeitsspeicher LPDDR5', 'mémoire intégrée LPDDR5', 'memoria integrata LPDDR5', 'memoria en placa LPDDR5']) {
   assert(searchSite(query).some(entry => entry.href === '/products/commercial-mini-pc/mcn5'), `MCN5 query failed: ${query}`);
@@ -250,6 +250,9 @@ console.log(`Search regression checks passed: all ${products.length} product/SKU
 
 assert.equal(searchSite('MCIPCE1')[0]?.href, '/products/industrial-mini-pc/mcipce1');
 assert(searchSite('9-36V').some(item => item.title === 'MCIPCE1'));
+for (const [query, key] of [['MCIPCE1 10 USB', '10-usb'], ['MCIPCE1 12 COM', '12-com']]) {
+  assert.equal(searchSite(query)[0]?.href, `/products/industrial-mini-pc/mcipce1#sku-${key}`);
+}
 for (const [name, target] of Object.entries({
   MCIPCB1A: 'mcipcb1#sku-type-a', MCIPCB1B: 'mcipcb1#sku-type-b', MCIPCB1F: 'mcipcb1#sku-fan',
   'MCIPCB2-D3': 'mcipcb2#sku-type-a', 'MCIPCB2-D4': 'mcipcb2#sku-type-b',

@@ -336,10 +336,6 @@ export const modelThumbnails: Record<string, { image: string; source: string }> 
     "image": "/assets/products/thumbnails/mc12.webp",
     "source": "/assets/products/commercial/dpc/mc12/images/main-square.png"
   },
-  "mcar9": {
-    "image": "/assets/products/thumbnails/mcar9.webp",
-    "source": "/assets/products/commercial/ver2/mcar9/main.webp"
-  },
   "mccn51": {
     "image": "/assets/products/thumbnails/mccn51.webp",
     "source": "/assets/products/commercial/dpc/mccn51/images/main-square.png"
@@ -367,18 +363,6 @@ export const modelThumbnails: Record<string, { image: string; source: string }> 
   "mcn5": {
     "image": "/assets/products/thumbnails/mcn5.webp",
     "source": "/assets/products/commercial/dpc/mcn5/images/main-square.png"
-  },
-  "mcn6": {
-    "image": "/assets/products/thumbnails/mcn6.webp",
-    "source": "/assets/products/commercial/dpc/mcn6/images/main-square.png"
-  },
-  "mcn7a": {
-    "image": "/assets/products/thumbnails/mcn7a.webp",
-    "source": "/assets/products/commercial/ver2/mcn7a/main.webp"
-  },
-  "mcn7p": {
-    "image": "/assets/products/thumbnails/mcn7p.webp",
-    "source": "/assets/products/commercial/ver2/mcn7p/main.webp"
   },
   "mcnuc-1": {
     "image": "/assets/products/thumbnails/mcnuc-1.webp",
@@ -435,14 +419,6 @@ export const modelThumbnails: Record<string, { image: string; source: string }> 
   "mcai1": {
     "image": "/assets/products/thumbnails/mcai1.webp",
     "source": "/assets/products/ai/mcaipc1/gallery/hero.jpg"
-  },
-  "mc15uh": {
-    "image": "/assets/products/thumbnails/mc15uh.webp",
-    "source": "/assets/products/commercial/ver2/mc15uh/main.webp"
-  },
-  "mctar7": {
-    "image": "/assets/products/thumbnails/mctar7.webp",
-    "source": "/assets/products/commercial/ver2/mctar7/main.webp"
   },
   "mcr20": {
     "image": "/assets/products/thumbnails/mcr20.webp",

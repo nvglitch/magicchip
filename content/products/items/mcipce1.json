@@ -1,29 +1,1197 @@
 {
   "id": "mcipce1",
   "name": "MCIPCE1",
-  "tagline": "Intel Core i7-1360P industrial PC with four LAN ports and 9–36V input",
-  "description": "MCIPCE1 combines an Intel Core i7-1360P, up to 32GB DDR4, two Gigabit and two 2.5GbE ports, six serial ports, and 14 GPIO signals. Four serial ports support RS-485/RS-422. A 9–36V Phoenix terminal input, multiple storage interfaces, and desktop or wall mounting support custom industrial deployments.",
-  "highlights": [
-    "Intel Core i7-1360P",
-    "2 x GbE + 2 x 2.5GbE",
-    "6 x COM + 14 GPIO",
-    "9–36V DC input"
-  ],
-  "galleryCards": [
-    {
-      "image": "/assets/products/industrial/ver2/mcipce1/view-1.webp",
-      "title": "MCIPCE1 front panel"
-    },
-    {
-      "image": "/assets/products/industrial/ver2/mcipce1/view-2.webp",
-      "title": "MCIPCE1 rear panel"
-    }
-  ],
-  "operatingRange": "-20°C to 60°C",
   "category": "industrial-mini-pc",
+  "series": "E",
+  "published": true,
+  "image": "/assets/products/industrial/ver2/mcipce1/main.webp",
   "images": [
     "/assets/products/industrial/ver2/mcipce1/main.webp"
   ],
+  "galleryImages": [
+    "/assets/products/industrial/ver2/mcipce1/rear-10-usb.webp",
+    "/assets/products/industrial/ver2/mcipce1/rear-12-com.webp",
+    "/assets/products/industrial/ver2/mcipce1/dimensions.webp"
+  ],
+  "operatingRange": "-20°C to 60°C",
+  "sourceBrochure": "工控机IPC/E系列/MCIPCE1 Brochure.pdf",
+  "sourceSha256": "4ad4b961a08ac8cca2a54113d3236bddac4d0e075b6d73f590c0b099d473e310",
+  "tagline": "Configurable Intel Core industrial PC with two rear I/O options",
+  "description": "Choose 10 USB and 6 COM ports or 6 USB and 12 COM ports. Both configurations share the same front panel, 14 GPIO and 9–36 V DC input. Memory, storage and operating system support vary by processor platform.",
+  "highlights": [
+    "I/O · 10 USB / 6 COM or 6 USB / 12 COM",
+    "GPIO · 7 inputs and 7 outputs",
+    "Power · 9–36 V DC"
+  ],
+  "specs": [
+    {
+      "label": "Model",
+      "value": "MCIPCE1"
+    },
+    {
+      "label": "CPU",
+      "value": "Selected Intel Core platforms from the 4th, 5th, 6th, 7th, 8th, 10th, 11th, 12th and 13th generations. Reference CPU: Intel Core i7-1360P."
+    },
+    {
+      "label": "Memory",
+      "value": "4th/5th Gen — 1 x DDR3L SO-DIMM, up to 8 GB. 6th/7th/8th/10th Gen — 2 x DDR4 SO-DIMM, up to 32 GB. 12th/13th Gen — 2 x DDR5 SO-DIMM, up to 64 GB. Confirm 11th Gen memory when ordering."
+    },
+    {
+      "label": "Display",
+      "value": "1 x HDMI and 1 x VGA"
+    },
+    {
+      "label": "Network",
+      "value": "The brochure lists two Gigabit RJ45 (Intel I211/I210/I219) and two 2.5GbE RJ45 (Intel I225-V/I226-V) for 4th–10th Gen, and four Intel I225-V/I226-V RJ45 for 11th–13th Gen. Both rear reference photos show two RJ45 ports. Confirm the fitted ports when ordering."
+    },
+    {
+      "label": "Storage",
+      "value": "1 x mSATA slot and 1 x HDD/SSD bay. 1 x M.2 2280 NVMe slot on supported 6th/7th/8th/10th Gen platforms."
+    },
+    {
+      "label": "Expansion",
+      "value": "1 x half-size Mini PCIe for Wi-Fi/Bluetooth and 1 x full-size Mini PCIe with SIM for 3G/4G or Wi-Fi/Bluetooth. 1 x expansion connector for LPC, USB, PCIe and CAN cards."
+    },
+    {
+      "label": "Power",
+      "value": "9–36 V DC through a 3-pin Phoenix terminal"
+    },
+    {
+      "label": "System",
+      "value": "Windows 7/8/10, Windows Embedded Standard 7/10 and Linux, depending on platform"
+    },
+    {
+      "label": "Operating Environment",
+      "value": "Operating −20 to +60°C. Storage −30 to +70°C. Storage humidity 10–90% RH at 30°C, non-condensing."
+    },
+    {
+      "label": "Chassis",
+      "value": "Aluminum. 1.3 kg. Desktop or wall mounting."
+    },
+    {
+      "label": "Dimensions",
+      "value": "248 x 150 x 83 mm"
+    },
+    {
+      "label": "GPIO / PS/2",
+      "value": "14 GPIO (7 inputs, 7 outputs) and 1 x PS/2 combo port for keyboard or mouse"
+    },
+    {
+      "label": "Audio / Antennas",
+      "value": "1 x headphone jack, 1 x microphone jack and 2 x antenna ports for Wi-Fi/3G/4G"
+    },
+    {
+      "label": "Controls",
+      "value": "Power, Reset, Clear CMOS and ATX/AT power mode selector"
+    },
+    {
+      "label": "Firmware",
+      "value": "Watchdog, one-key recovery and PXE/diskless boot"
+    }
+  ],
+  "galleryCards": [
+    {
+      "image": "/assets/products/industrial/ver2/mcipce1/rear-10-usb.webp",
+      "title": "10 USB / 6 COM rear panel (reference)"
+    },
+    {
+      "image": "/assets/products/industrial/ver2/mcipce1/rear-12-com.webp",
+      "title": "6 USB / 12 COM rear panel (reference)"
+    },
+    {
+      "image": "/assets/products/industrial/ver2/mcipce1/dimensions.webp",
+      "title": "Chassis and mounting dimensions"
+    }
+  ],
+  "features": [
+    {
+      "icon": "Usb",
+      "title": "Two rear panel options",
+      "description": "Use the 10 USB configuration for more USB peripherals or the 12 COM configuration for more RS-232 connections."
+    },
+    {
+      "icon": "HardDrive",
+      "title": "Platform-dependent storage",
+      "description": "Each configuration has an mSATA slot and an HDD/SSD bay. Selected 6th, 7th, 8th and 10th Gen platforms also have an M.2 NVMe slot."
+    },
+    {
+      "icon": "Zap",
+      "title": "Wide-range DC input",
+      "description": "Supply 9–36 V DC through a 3-pin Phoenix terminal. The aluminum chassis can be placed on a desktop or mounted to a wall."
+    }
+  ],
+  "skus": [
+    {
+      "key": "10-usb",
+      "label": "10 USB / 6 COM",
+      "legacyNames": [],
+      "image": "/assets/products/industrial/ver2/mcipce1/rear-10-usb.webp",
+      "specs": [
+        {
+          "label": "USB",
+          "value": "10 ports (4 x USB 3.0 and 6 x USB 2.0)"
+        },
+        {
+          "label": "Serial",
+          "value": "6 x DB9 RS-232 COM ports. Four also support RS-485/RS-422."
+        }
+      ],
+      "translations": {
+        "de": {
+          "specs": [
+            {
+              "label": "Modell",
+              "value": "MCIPCE1"
+            },
+            {
+              "label": "Prozessor",
+              "value": "Ausgewählte Intel-Core-Plattformen der 4., 5., 6., 7., 8., 10., 11., 12. und 13. Generation. Referenzprozessor: Intel Core i7-1360P."
+            },
+            {
+              "label": "Arbeitsspeicher",
+              "value": "4./5. Gen. — 1 x DDR3L-SO-DIMM, bis zu 8 GB. 6./7./8./10. Gen. — 2 x DDR4-SO-DIMM, bis zu 32 GB. 12./13. Gen. — 2 x DDR5-SO-DIMM, bis zu 64 GB. Arbeitsspeicher für die 11. Generation bei der Bestellung bestätigen."
+            },
+            {
+              "label": "Bildausgänge",
+              "value": "1 x HDMI und 1 x VGA"
+            },
+            {
+              "label": "Netzwerk",
+              "value": "Das Datenblatt nennt für die 4.–10. Gen. zwei Gigabit-RJ45 (Intel I211/I210/I219) und zwei 2,5-GbE-RJ45 (Intel I225-V/I226-V), für die 11.–13. Gen. vier RJ45 (Intel I225-V/I226-V). Die Referenzfotos der Rückseite zeigen je zwei RJ45-Anschlüsse. Bestückung bei der Bestellung bestätigen."
+            },
+            {
+              "label": "USB",
+              "value": "10 Anschlüsse (4 x USB 3.0 und 6 x USB 2.0)"
+            },
+            {
+              "label": "Serielle Schnittstellen",
+              "value": "6 x DB9 mit RS-232. Vier unterstützen auch RS-485/RS-422."
+            },
+            {
+              "label": "Datenspeicher",
+              "value": "1 x mSATA-Steckplatz und 1 x HDD/SSD-Schacht. 1 x M.2-2280-NVMe-Steckplatz auf unterstützten Plattformen der 6., 7., 8. und 10. Gen."
+            },
+            {
+              "label": "Erweiterung",
+              "value": "1 x Mini PCIe in halber Baugröße für WLAN/Bluetooth und 1 x Mini PCIe in voller Baugröße mit SIM für 3G/4G oder WLAN/Bluetooth. 1 x Erweiterungsanschluss für LPC-, USB-, PCIe- und CAN-Karten."
+            },
+            {
+              "label": "Stromversorgung",
+              "value": "9–36 V DC über eine 3-polige Phoenix-Klemme"
+            },
+            {
+              "label": "Betriebssystem",
+              "value": "Windows 7/8/10, Windows Embedded Standard 7/10 und Linux, je nach Plattform"
+            },
+            {
+              "label": "Umgebungsbedingungen",
+              "value": "Betrieb −20 bis +60 °C. Lagerung −30 bis +70 °C. Lagerfeuchte 10–90 % r. F. bei 30 °C, nicht kondensierend."
+            },
+            {
+              "label": "Gehäuse",
+              "value": "Aluminium. 1,3 kg. Tisch- oder Wandmontage."
+            },
+            {
+              "label": "Abmessungen",
+              "value": "248 x 150 x 83 mm"
+            },
+            {
+              "label": "GPIO / PS/2",
+              "value": "14 GPIO (7 Eingänge, 7 Ausgänge) und 1 x PS/2-Kombianschluss für Tastatur oder Maus"
+            },
+            {
+              "label": "Audio / Antennen",
+              "value": "1 x Kopfhörerbuchse, 1 x Mikrofonbuchse und 2 x Antennenanschluss für WLAN/3G/4G"
+            },
+            {
+              "label": "Bedienelemente",
+              "value": "Ein/Aus, Reset, CMOS-Reset und ATX/AT-Wahlschalter"
+            },
+            {
+              "label": "Firmware",
+              "value": "Watchdog, Wiederherstellung per Tastendruck und PXE-Start ohne Laufwerk"
+            }
+          ]
+        },
+        "fr": {
+          "specs": [
+            {
+              "label": "Modèle",
+              "value": "MCIPCE1"
+            },
+            {
+              "label": "Processeur",
+              "value": "Plateformes Intel Core sélectionnées de 4e, 5e, 6e, 7e, 8e, 10e, 11e, 12e et 13e générations. Processeur de référence : Intel Core i7-1360P."
+            },
+            {
+              "label": "Mémoire",
+              "value": "4e/5e gén. — 1 x SO-DIMM DDR3L, jusqu’à 8 Go. 6e/7e/8e/10e gén. — 2 x SO-DIMM DDR4, jusqu’à 32 Go. 12e/13e gén. — 2 x SO-DIMM DDR5, jusqu’à 64 Go. Confirmez la mémoire de 11e génération à la commande."
+            },
+            {
+              "label": "Sorties vidéo",
+              "value": "1 x HDMI et 1 x VGA"
+            },
+            {
+              "label": "Réseau",
+              "value": "La fiche indique deux RJ45 Gigabit (Intel I211/I210/I219) et deux RJ45 2,5 GbE (Intel I225-V/I226-V) de la 4e à la 10e gén., puis quatre RJ45 (Intel I225-V/I226-V) de la 11e à la 13e gén. Chaque photo arrière de référence montre deux RJ45. Confirmez la connectique à la commande."
+            },
+            {
+              "label": "USB",
+              "value": "10 ports (4 x USB 3.0 et 6 x USB 2.0)"
+            },
+            {
+              "label": "Ports série",
+              "value": "6 x DB9 RS-232. Quatre prennent aussi en charge RS-485/RS-422."
+            },
+            {
+              "label": "Stockage",
+              "value": "1 x emplacement mSATA et 1 x baie HDD/SSD. 1 x emplacement M.2 2280 NVMe sur les plateformes compatibles de 6e, 7e, 8e et 10e gén."
+            },
+            {
+              "label": "Extension",
+              "value": "1 x Mini PCIe demi-format pour Wi-Fi/Bluetooth et 1 x Mini PCIe pleine taille avec SIM pour 3G/4G ou Wi-Fi/Bluetooth. 1 x connecteur d’extension pour cartes LPC, USB, PCIe et CAN."
+            },
+            {
+              "label": "Alimentation",
+              "value": "9–36 V CC via un bornier Phoenix à 3 broches"
+            },
+            {
+              "label": "Système",
+              "value": "Windows 7/8/10, Windows Embedded Standard 7/10 et Linux selon la plateforme"
+            },
+            {
+              "label": "Environnement",
+              "value": "Fonctionnement de −20 à +60 °C. Stockage de −30 à +70 °C. Humidité de stockage de 10 à 90 % HR à 30 °C, sans condensation."
+            },
+            {
+              "label": "Boîtier",
+              "value": "Aluminium. 1,3 kg. Installation sur bureau ou au mur."
+            },
+            {
+              "label": "Dimensions",
+              "value": "248 x 150 x 83 mm"
+            },
+            {
+              "label": "GPIO / PS/2",
+              "value": "14 GPIO (7 entrées et 7 sorties) et 1 x port PS/2 combiné pour clavier ou souris"
+            },
+            {
+              "label": "Audio / Antennes",
+              "value": "1 x prise casque, 1 x prise microphone et 2 x ports d’antenne pour Wi-Fi/3G/4G"
+            },
+            {
+              "label": "Commandes",
+              "value": "Marche/arrêt, réinitialisation, effacement CMOS et sélecteur ATX/AT"
+            },
+            {
+              "label": "Micrologiciel",
+              "value": "Watchdog, restauration à une touche et démarrage PXE ou sans disque"
+            }
+          ]
+        },
+        "it": {
+          "specs": [
+            {
+              "label": "Modello",
+              "value": "MCIPCE1"
+            },
+            {
+              "label": "Processore",
+              "value": "Piattaforme Intel Core selezionate di 4ª, 5ª, 6ª, 7ª, 8ª, 10ª, 11ª, 12ª e 13ª generazione. CPU di riferimento: Intel Core i7-1360P."
+            },
+            {
+              "label": "Memoria",
+              "value": "4ª/5ª gen. — 1 x SO-DIMM DDR3L, fino a 8 GB. 6ª/7ª/8ª/10ª gen. — 2 x SO-DIMM DDR4, fino a 32 GB. 12ª/13ª gen. — 2 x SO-DIMM DDR5, fino a 64 GB. Verificare la memoria della 11ª generazione all’ordine."
+            },
+            {
+              "label": "Uscite video",
+              "value": "1 x HDMI e 1 x VGA"
+            },
+            {
+              "label": "Rete",
+              "value": "La scheda indica due RJ45 Gigabit (Intel I211/I210/I219) e due RJ45 2,5 GbE (Intel I225-V/I226-V) dalla 4ª alla 10ª gen., e quattro RJ45 (Intel I225-V/I226-V) dalla 11ª alla 13ª gen. Entrambe le foto posteriori di riferimento mostrano due RJ45. Confermare le porte all’ordine."
+            },
+            {
+              "label": "USB",
+              "value": "10 porte (4 x USB 3.0 e 6 x USB 2.0)"
+            },
+            {
+              "label": "Porte seriali",
+              "value": "6 x DB9 RS-232. Quattro supportano anche RS-485/RS-422."
+            },
+            {
+              "label": "Archiviazione",
+              "value": "1 x slot mSATA e 1 x vano HDD/SSD. 1 x slot M.2 2280 NVMe sulle piattaforme compatibili di 6ª, 7ª, 8ª e 10ª gen."
+            },
+            {
+              "label": "Espansione",
+              "value": "1 x Mini PCIe a mezza lunghezza per Wi-Fi/Bluetooth e 1 x Mini PCIe a lunghezza intera con SIM per 3G/4G o Wi-Fi/Bluetooth. 1 x connettore di espansione per schede LPC, USB, PCIe e CAN."
+            },
+            {
+              "label": "Alimentazione",
+              "value": "9–36 V CC tramite morsetto Phoenix a 3 pin"
+            },
+            {
+              "label": "Sistema operativo",
+              "value": "Windows 7/8/10, Windows Embedded Standard 7/10 e Linux, secondo la piattaforma"
+            },
+            {
+              "label": "Condizioni ambientali",
+              "value": "Funzionamento da −20 a +60 °C. Stoccaggio da −30 a +70 °C. Umidità di stoccaggio 10–90% UR a 30 °C, senza condensa."
+            },
+            {
+              "label": "Telaio",
+              "value": "Alluminio. 1,3 kg. Installazione da tavolo o a parete."
+            },
+            {
+              "label": "Dimensioni",
+              "value": "248 x 150 x 83 mm"
+            },
+            {
+              "label": "GPIO / PS/2",
+              "value": "14 GPIO (7 ingressi e 7 uscite) e 1 x porta PS/2 combinata per tastiera o mouse"
+            },
+            {
+              "label": "Audio / Antenne",
+              "value": "1 x jack cuffie, 1 x jack microfono e 2 x porte antenna per Wi-Fi/3G/4G"
+            },
+            {
+              "label": "Comandi",
+              "value": "Accensione, reset, azzeramento CMOS e selettore ATX/AT"
+            },
+            {
+              "label": "Firmware",
+              "value": "Watchdog, ripristino con un tasto e avvio PXE o senza disco"
+            }
+          ]
+        },
+        "es": {
+          "specs": [
+            {
+              "label": "Modelo",
+              "value": "MCIPCE1"
+            },
+            {
+              "label": "Procesador",
+              "value": "Plataformas Intel Core seleccionadas de 4.ª, 5.ª, 6.ª, 7.ª, 8.ª, 10.ª, 11.ª, 12.ª y 13.ª generación. CPU de referencia: Intel Core i7-1360P."
+            },
+            {
+              "label": "Memoria",
+              "value": "4.ª/5.ª gen. — 1 x SO-DIMM DDR3L, hasta 8 GB. 6.ª/7.ª/8.ª/10.ª gen. — 2 x SO-DIMM DDR4, hasta 32 GB. 12.ª/13.ª gen. — 2 x SO-DIMM DDR5, hasta 64 GB. Confirma la memoria de 11.ª generación al hacer el pedido."
+            },
+            {
+              "label": "Salidas de vídeo",
+              "value": "1 x HDMI y 1 x VGA"
+            },
+            {
+              "label": "Red",
+              "value": "La ficha indica dos RJ45 Gigabit (Intel I211/I210/I219) y dos RJ45 de 2,5 GbE (Intel I225-V/I226-V) para la 4.ª–10.ª gen., y cuatro RJ45 (Intel I225-V/I226-V) para la 11.ª–13.ª gen. Las dos fotos traseras de referencia muestran dos RJ45. Confirma los puertos instalados al hacer el pedido."
+            },
+            {
+              "label": "USB",
+              "value": "10 puertos (4 x USB 3.0 y 6 x USB 2.0)"
+            },
+            {
+              "label": "Puertos serie",
+              "value": "6 x DB9 RS-232. Cuatro también admiten RS-485/RS-422."
+            },
+            {
+              "label": "Almacenamiento",
+              "value": "1 x ranura mSATA y 1 x bahía HDD/SSD. 1 x ranura M.2 2280 NVMe en plataformas compatibles de 6.ª, 7.ª, 8.ª y 10.ª gen."
+            },
+            {
+              "label": "Expansión",
+              "value": "1 x Mini PCIe de media longitud para Wi-Fi/Bluetooth y 1 x Mini PCIe de longitud completa con SIM para 3G/4G o Wi-Fi/Bluetooth. 1 x conector de expansión para tarjetas LPC, USB, PCIe y CAN."
+            },
+            {
+              "label": "Alimentación",
+              "value": "9–36 V CC mediante un borne Phoenix de 3 pines"
+            },
+            {
+              "label": "Sistema operativo",
+              "value": "Windows 7/8/10, Windows Embedded Standard 7/10 y Linux, según la plataforma"
+            },
+            {
+              "label": "Condiciones ambientales",
+              "value": "Funcionamiento de −20 a +60 °C. Almacenamiento de −30 a +70 °C. Humedad de almacenamiento del 10 al 90 % HR a 30 °C, sin condensación."
+            },
+            {
+              "label": "Carcasa",
+              "value": "Aluminio. 1,3 kg. Instalación en sobremesa o pared."
+            },
+            {
+              "label": "Dimensiones",
+              "value": "248 x 150 x 83 mm"
+            },
+            {
+              "label": "GPIO / PS/2",
+              "value": "14 GPIO (7 entradas y 7 salidas) y 1 x puerto PS/2 combinado para teclado o ratón"
+            },
+            {
+              "label": "Audio / Antenas",
+              "value": "1 x conector de auriculares, 1 x conector de micrófono y 2 x puertos de antena para Wi-Fi/3G/4G"
+            },
+            {
+              "label": "Controles",
+              "value": "Encendido, reinicio, borrado de CMOS y selector ATX/AT"
+            },
+            {
+              "label": "Firmware",
+              "value": "Watchdog, recuperación con un botón y arranque PXE o sin disco"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "12-com",
+      "label": "6 USB / 12 COM",
+      "legacyNames": [],
+      "image": "/assets/products/industrial/ver2/mcipce1/rear-12-com.webp",
+      "specs": [
+        {
+          "label": "USB",
+          "value": "6 ports (4 x USB 3.0 and 2 x USB 2.0)"
+        },
+        {
+          "label": "Serial",
+          "value": "12 COM ports (6 x DB9 RS-232 and 6 x RS-232 terminals for COM7–COM12). Four of the DB9 ports also support RS-485/RS-422."
+        }
+      ],
+      "translations": {
+        "de": {
+          "specs": [
+            {
+              "label": "Modell",
+              "value": "MCIPCE1"
+            },
+            {
+              "label": "Prozessor",
+              "value": "Ausgewählte Intel-Core-Plattformen der 4., 5., 6., 7., 8., 10., 11., 12. und 13. Generation. Referenzprozessor: Intel Core i7-1360P."
+            },
+            {
+              "label": "Arbeitsspeicher",
+              "value": "4./5. Gen. — 1 x DDR3L-SO-DIMM, bis zu 8 GB. 6./7./8./10. Gen. — 2 x DDR4-SO-DIMM, bis zu 32 GB. 12./13. Gen. — 2 x DDR5-SO-DIMM, bis zu 64 GB. Arbeitsspeicher für die 11. Generation bei der Bestellung bestätigen."
+            },
+            {
+              "label": "Bildausgänge",
+              "value": "1 x HDMI und 1 x VGA"
+            },
+            {
+              "label": "Netzwerk",
+              "value": "Das Datenblatt nennt für die 4.–10. Gen. zwei Gigabit-RJ45 (Intel I211/I210/I219) und zwei 2,5-GbE-RJ45 (Intel I225-V/I226-V), für die 11.–13. Gen. vier RJ45 (Intel I225-V/I226-V). Die Referenzfotos der Rückseite zeigen je zwei RJ45-Anschlüsse. Bestückung bei der Bestellung bestätigen."
+            },
+            {
+              "label": "USB",
+              "value": "6 Anschlüsse (4 x USB 3.0 und 2 x USB 2.0)"
+            },
+            {
+              "label": "Serielle Schnittstellen",
+              "value": "12 COM-Anschlüsse (6 x DB9 mit RS-232 und 6 x RS-232-Klemmen für COM7–COM12). Vier der DB9-Anschlüsse unterstützen auch RS-485/RS-422."
+            },
+            {
+              "label": "Datenspeicher",
+              "value": "1 x mSATA-Steckplatz und 1 x HDD/SSD-Schacht. 1 x M.2-2280-NVMe-Steckplatz auf unterstützten Plattformen der 6., 7., 8. und 10. Gen."
+            },
+            {
+              "label": "Erweiterung",
+              "value": "1 x Mini PCIe in halber Baugröße für WLAN/Bluetooth und 1 x Mini PCIe in voller Baugröße mit SIM für 3G/4G oder WLAN/Bluetooth. 1 x Erweiterungsanschluss für LPC-, USB-, PCIe- und CAN-Karten."
+            },
+            {
+              "label": "Stromversorgung",
+              "value": "9–36 V DC über eine 3-polige Phoenix-Klemme"
+            },
+            {
+              "label": "Betriebssystem",
+              "value": "Windows 7/8/10, Windows Embedded Standard 7/10 und Linux, je nach Plattform"
+            },
+            {
+              "label": "Umgebungsbedingungen",
+              "value": "Betrieb −20 bis +60 °C. Lagerung −30 bis +70 °C. Lagerfeuchte 10–90 % r. F. bei 30 °C, nicht kondensierend."
+            },
+            {
+              "label": "Gehäuse",
+              "value": "Aluminium. 1,3 kg. Tisch- oder Wandmontage."
+            },
+            {
+              "label": "Abmessungen",
+              "value": "248 x 150 x 83 mm"
+            },
+            {
+              "label": "GPIO / PS/2",
+              "value": "14 GPIO (7 Eingänge, 7 Ausgänge) und 1 x PS/2-Kombianschluss für Tastatur oder Maus"
+            },
+            {
+              "label": "Audio / Antennen",
+              "value": "1 x Kopfhörerbuchse, 1 x Mikrofonbuchse und 2 x Antennenanschluss für WLAN/3G/4G"
+            },
+            {
+              "label": "Bedienelemente",
+              "value": "Ein/Aus, Reset, CMOS-Reset und ATX/AT-Wahlschalter"
+            },
+            {
+              "label": "Firmware",
+              "value": "Watchdog, Wiederherstellung per Tastendruck und PXE-Start ohne Laufwerk"
+            }
+          ]
+        },
+        "fr": {
+          "specs": [
+            {
+              "label": "Modèle",
+              "value": "MCIPCE1"
+            },
+            {
+              "label": "Processeur",
+              "value": "Plateformes Intel Core sélectionnées de 4e, 5e, 6e, 7e, 8e, 10e, 11e, 12e et 13e générations. Processeur de référence : Intel Core i7-1360P."
+            },
+            {
+              "label": "Mémoire",
+              "value": "4e/5e gén. — 1 x SO-DIMM DDR3L, jusqu’à 8 Go. 6e/7e/8e/10e gén. — 2 x SO-DIMM DDR4, jusqu’à 32 Go. 12e/13e gén. — 2 x SO-DIMM DDR5, jusqu’à 64 Go. Confirmez la mémoire de 11e génération à la commande."
+            },
+            {
+              "label": "Sorties vidéo",
+              "value": "1 x HDMI et 1 x VGA"
+            },
+            {
+              "label": "Réseau",
+              "value": "La fiche indique deux RJ45 Gigabit (Intel I211/I210/I219) et deux RJ45 2,5 GbE (Intel I225-V/I226-V) de la 4e à la 10e gén., puis quatre RJ45 (Intel I225-V/I226-V) de la 11e à la 13e gén. Chaque photo arrière de référence montre deux RJ45. Confirmez la connectique à la commande."
+            },
+            {
+              "label": "USB",
+              "value": "6 ports (4 x USB 3.0 et 2 x USB 2.0)"
+            },
+            {
+              "label": "Ports série",
+              "value": "12 ports COM (6 x DB9 RS-232 et 6 x bornes RS-232 pour COM7–COM12). Quatre des DB9 prennent aussi en charge RS-485/RS-422."
+            },
+            {
+              "label": "Stockage",
+              "value": "1 x emplacement mSATA et 1 x baie HDD/SSD. 1 x emplacement M.2 2280 NVMe sur les plateformes compatibles de 6e, 7e, 8e et 10e gén."
+            },
+            {
+              "label": "Extension",
+              "value": "1 x Mini PCIe demi-format pour Wi-Fi/Bluetooth et 1 x Mini PCIe pleine taille avec SIM pour 3G/4G ou Wi-Fi/Bluetooth. 1 x connecteur d’extension pour cartes LPC, USB, PCIe et CAN."
+            },
+            {
+              "label": "Alimentation",
+              "value": "9–36 V CC via un bornier Phoenix à 3 broches"
+            },
+            {
+              "label": "Système",
+              "value": "Windows 7/8/10, Windows Embedded Standard 7/10 et Linux selon la plateforme"
+            },
+            {
+              "label": "Environnement",
+              "value": "Fonctionnement de −20 à +60 °C. Stockage de −30 à +70 °C. Humidité de stockage de 10 à 90 % HR à 30 °C, sans condensation."
+            },
+            {
+              "label": "Boîtier",
+              "value": "Aluminium. 1,3 kg. Installation sur bureau ou au mur."
+            },
+            {
+              "label": "Dimensions",
+              "value": "248 x 150 x 83 mm"
+            },
+            {
+              "label": "GPIO / PS/2",
+              "value": "14 GPIO (7 entrées et 7 sorties) et 1 x port PS/2 combiné pour clavier ou souris"
+            },
+            {
+              "label": "Audio / Antennes",
+              "value": "1 x prise casque, 1 x prise microphone et 2 x ports d’antenne pour Wi-Fi/3G/4G"
+            },
+            {
+              "label": "Commandes",
+              "value": "Marche/arrêt, réinitialisation, effacement CMOS et sélecteur ATX/AT"
+            },
+            {
+              "label": "Micrologiciel",
+              "value": "Watchdog, restauration à une touche et démarrage PXE ou sans disque"
+            }
+          ]
+        },
+        "it": {
+          "specs": [
+            {
+              "label": "Modello",
+              "value": "MCIPCE1"
+            },
+            {
+              "label": "Processore",
+              "value": "Piattaforme Intel Core selezionate di 4ª, 5ª, 6ª, 7ª, 8ª, 10ª, 11ª, 12ª e 13ª generazione. CPU di riferimento: Intel Core i7-1360P."
+            },
+            {
+              "label": "Memoria",
+              "value": "4ª/5ª gen. — 1 x SO-DIMM DDR3L, fino a 8 GB. 6ª/7ª/8ª/10ª gen. — 2 x SO-DIMM DDR4, fino a 32 GB. 12ª/13ª gen. — 2 x SO-DIMM DDR5, fino a 64 GB. Verificare la memoria della 11ª generazione all’ordine."
+            },
+            {
+              "label": "Uscite video",
+              "value": "1 x HDMI e 1 x VGA"
+            },
+            {
+              "label": "Rete",
+              "value": "La scheda indica due RJ45 Gigabit (Intel I211/I210/I219) e due RJ45 2,5 GbE (Intel I225-V/I226-V) dalla 4ª alla 10ª gen., e quattro RJ45 (Intel I225-V/I226-V) dalla 11ª alla 13ª gen. Entrambe le foto posteriori di riferimento mostrano due RJ45. Confermare le porte all’ordine."
+            },
+            {
+              "label": "USB",
+              "value": "6 porte (4 x USB 3.0 e 2 x USB 2.0)"
+            },
+            {
+              "label": "Porte seriali",
+              "value": "12 porte COM (6 x DB9 RS-232 e 6 x morsetti RS-232 per COM7–COM12). Quattro porte DB9 supportano anche RS-485/RS-422."
+            },
+            {
+              "label": "Archiviazione",
+              "value": "1 x slot mSATA e 1 x vano HDD/SSD. 1 x slot M.2 2280 NVMe sulle piattaforme compatibili di 6ª, 7ª, 8ª e 10ª gen."
+            },
+            {
+              "label": "Espansione",
+              "value": "1 x Mini PCIe a mezza lunghezza per Wi-Fi/Bluetooth e 1 x Mini PCIe a lunghezza intera con SIM per 3G/4G o Wi-Fi/Bluetooth. 1 x connettore di espansione per schede LPC, USB, PCIe e CAN."
+            },
+            {
+              "label": "Alimentazione",
+              "value": "9–36 V CC tramite morsetto Phoenix a 3 pin"
+            },
+            {
+              "label": "Sistema operativo",
+              "value": "Windows 7/8/10, Windows Embedded Standard 7/10 e Linux, secondo la piattaforma"
+            },
+            {
+              "label": "Condizioni ambientali",
+              "value": "Funzionamento da −20 a +60 °C. Stoccaggio da −30 a +70 °C. Umidità di stoccaggio 10–90% UR a 30 °C, senza condensa."
+            },
+            {
+              "label": "Telaio",
+              "value": "Alluminio. 1,3 kg. Installazione da tavolo o a parete."
+            },
+            {
+              "label": "Dimensioni",
+              "value": "248 x 150 x 83 mm"
+            },
+            {
+              "label": "GPIO / PS/2",
+              "value": "14 GPIO (7 ingressi e 7 uscite) e 1 x porta PS/2 combinata per tastiera o mouse"
+            },
+            {
+              "label": "Audio / Antenne",
+              "value": "1 x jack cuffie, 1 x jack microfono e 2 x porte antenna per Wi-Fi/3G/4G"
+            },
+            {
+              "label": "Comandi",
+              "value": "Accensione, reset, azzeramento CMOS e selettore ATX/AT"
+            },
+            {
+              "label": "Firmware",
+              "value": "Watchdog, ripristino con un tasto e avvio PXE o senza disco"
+            }
+          ]
+        },
+        "es": {
+          "specs": [
+            {
+              "label": "Modelo",
+              "value": "MCIPCE1"
+            },
+            {
+              "label": "Procesador",
+              "value": "Plataformas Intel Core seleccionadas de 4.ª, 5.ª, 6.ª, 7.ª, 8.ª, 10.ª, 11.ª, 12.ª y 13.ª generación. CPU de referencia: Intel Core i7-1360P."
+            },
+            {
+              "label": "Memoria",
+              "value": "4.ª/5.ª gen. — 1 x SO-DIMM DDR3L, hasta 8 GB. 6.ª/7.ª/8.ª/10.ª gen. — 2 x SO-DIMM DDR4, hasta 32 GB. 12.ª/13.ª gen. — 2 x SO-DIMM DDR5, hasta 64 GB. Confirma la memoria de 11.ª generación al hacer el pedido."
+            },
+            {
+              "label": "Salidas de vídeo",
+              "value": "1 x HDMI y 1 x VGA"
+            },
+            {
+              "label": "Red",
+              "value": "La ficha indica dos RJ45 Gigabit (Intel I211/I210/I219) y dos RJ45 de 2,5 GbE (Intel I225-V/I226-V) para la 4.ª–10.ª gen., y cuatro RJ45 (Intel I225-V/I226-V) para la 11.ª–13.ª gen. Las dos fotos traseras de referencia muestran dos RJ45. Confirma los puertos instalados al hacer el pedido."
+            },
+            {
+              "label": "USB",
+              "value": "6 puertos (4 x USB 3.0 y 2 x USB 2.0)"
+            },
+            {
+              "label": "Puertos serie",
+              "value": "12 puertos COM (6 x DB9 RS-232 y 6 x bornes RS-232 para COM7–COM12). Cuatro de los DB9 también admiten RS-485/RS-422."
+            },
+            {
+              "label": "Almacenamiento",
+              "value": "1 x ranura mSATA y 1 x bahía HDD/SSD. 1 x ranura M.2 2280 NVMe en plataformas compatibles de 6.ª, 7.ª, 8.ª y 10.ª gen."
+            },
+            {
+              "label": "Expansión",
+              "value": "1 x Mini PCIe de media longitud para Wi-Fi/Bluetooth y 1 x Mini PCIe de longitud completa con SIM para 3G/4G o Wi-Fi/Bluetooth. 1 x conector de expansión para tarjetas LPC, USB, PCIe y CAN."
+            },
+            {
+              "label": "Alimentación",
+              "value": "9–36 V CC mediante un borne Phoenix de 3 pines"
+            },
+            {
+              "label": "Sistema operativo",
+              "value": "Windows 7/8/10, Windows Embedded Standard 7/10 y Linux, según la plataforma"
+            },
+            {
+              "label": "Condiciones ambientales",
+              "value": "Funcionamiento de −20 a +60 °C. Almacenamiento de −30 a +70 °C. Humedad de almacenamiento del 10 al 90 % HR a 30 °C, sin condensación."
+            },
+            {
+              "label": "Carcasa",
+              "value": "Aluminio. 1,3 kg. Instalación en sobremesa o pared."
+            },
+            {
+              "label": "Dimensiones",
+              "value": "248 x 150 x 83 mm"
+            },
+            {
+              "label": "GPIO / PS/2",
+              "value": "14 GPIO (7 entradas y 7 salidas) y 1 x puerto PS/2 combinado para teclado o ratón"
+            },
+            {
+              "label": "Audio / Antenas",
+              "value": "1 x conector de auriculares, 1 x conector de micrófono y 2 x puertos de antena para Wi-Fi/3G/4G"
+            },
+            {
+              "label": "Controles",
+              "value": "Encendido, reinicio, borrado de CMOS y selector ATX/AT"
+            },
+            {
+              "label": "Firmware",
+              "value": "Watchdog, recuperación con un botón y arranque PXE o sin disco"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "translations": {
+    "de": {
+      "tagline": "Konfigurierbarer Industrie-PC mit Intel Core und zwei Anschlussvarianten",
+      "description": "Wählen Sie 10 USB- und 6 COM-Anschlüsse oder 6 USB- und 12 COM-Anschlüsse. Beide Varianten haben dieselbe Frontplatte, 14 GPIO und einen 9–36-V-DC-Eingang. Arbeitsspeicher, Laufwerke und Betriebssysteme hängen von der Prozessorplattform ab.",
+      "highlights": [
+        "Anschlüsse · 10 USB / 6 COM oder 6 USB / 12 COM",
+        "GPIO · 7 Eingänge und 7 Ausgänge",
+        "Versorgung · 9–36 V DC"
+      ],
+      "specs": [
+        {
+          "label": "Modell",
+          "value": "MCIPCE1"
+        },
+        {
+          "label": "Prozessor",
+          "value": "Ausgewählte Intel-Core-Plattformen der 4., 5., 6., 7., 8., 10., 11., 12. und 13. Generation. Referenzprozessor: Intel Core i7-1360P."
+        },
+        {
+          "label": "Arbeitsspeicher",
+          "value": "4./5. Gen. — 1 x DDR3L-SO-DIMM, bis zu 8 GB. 6./7./8./10. Gen. — 2 x DDR4-SO-DIMM, bis zu 32 GB. 12./13. Gen. — 2 x DDR5-SO-DIMM, bis zu 64 GB. Arbeitsspeicher für die 11. Generation bei der Bestellung bestätigen."
+        },
+        {
+          "label": "Bildausgänge",
+          "value": "1 x HDMI und 1 x VGA"
+        },
+        {
+          "label": "Netzwerk",
+          "value": "Das Datenblatt nennt für die 4.–10. Gen. zwei Gigabit-RJ45 (Intel I211/I210/I219) und zwei 2,5-GbE-RJ45 (Intel I225-V/I226-V), für die 11.–13. Gen. vier RJ45 (Intel I225-V/I226-V). Die Referenzfotos der Rückseite zeigen je zwei RJ45-Anschlüsse. Bestückung bei der Bestellung bestätigen."
+        },
+        {
+          "label": "Datenspeicher",
+          "value": "1 x mSATA-Steckplatz und 1 x HDD/SSD-Schacht. 1 x M.2-2280-NVMe-Steckplatz auf unterstützten Plattformen der 6., 7., 8. und 10. Gen."
+        },
+        {
+          "label": "Erweiterung",
+          "value": "1 x Mini PCIe in halber Baugröße für WLAN/Bluetooth und 1 x Mini PCIe in voller Baugröße mit SIM für 3G/4G oder WLAN/Bluetooth. 1 x Erweiterungsanschluss für LPC-, USB-, PCIe- und CAN-Karten."
+        },
+        {
+          "label": "Stromversorgung",
+          "value": "9–36 V DC über eine 3-polige Phoenix-Klemme"
+        },
+        {
+          "label": "Betriebssystem",
+          "value": "Windows 7/8/10, Windows Embedded Standard 7/10 und Linux, je nach Plattform"
+        },
+        {
+          "label": "Umgebungsbedingungen",
+          "value": "Betrieb −20 bis +60 °C. Lagerung −30 bis +70 °C. Lagerfeuchte 10–90 % r. F. bei 30 °C, nicht kondensierend."
+        },
+        {
+          "label": "Gehäuse",
+          "value": "Aluminium. 1,3 kg. Tisch- oder Wandmontage."
+        },
+        {
+          "label": "Abmessungen",
+          "value": "248 x 150 x 83 mm"
+        },
+        {
+          "label": "GPIO / PS/2",
+          "value": "14 GPIO (7 Eingänge, 7 Ausgänge) und 1 x PS/2-Kombianschluss für Tastatur oder Maus"
+        },
+        {
+          "label": "Audio / Antennen",
+          "value": "1 x Kopfhörerbuchse, 1 x Mikrofonbuchse und 2 x Antennenanschluss für WLAN/3G/4G"
+        },
+        {
+          "label": "Bedienelemente",
+          "value": "Ein/Aus, Reset, CMOS-Reset und ATX/AT-Wahlschalter"
+        },
+        {
+          "label": "Firmware",
+          "value": "Watchdog, Wiederherstellung per Tastendruck und PXE-Start ohne Laufwerk"
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/industrial/ver2/mcipce1/rear-10-usb.webp",
+          "title": "Rückseite mit 10 USB und 6 COM (Referenz)"
+        },
+        {
+          "image": "/assets/products/industrial/ver2/mcipce1/rear-12-com.webp",
+          "title": "Rückseite mit 6 USB und 12 COM (Referenz)"
+        },
+        {
+          "image": "/assets/products/industrial/ver2/mcipce1/dimensions.webp",
+          "title": "Gehäuse- und Montagemaße"
+        }
+      ],
+      "features": [
+        {
+          "icon": "Usb",
+          "title": "Zwei Anschlussvarianten",
+          "description": "Die Variante mit 10 USB eignet sich für mehr USB-Geräte, die Variante mit 12 COM für mehr RS-232-Verbindungen."
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Datenspeicher je nach Plattform",
+          "description": "Beide Varianten haben mSATA und einen HDD/SSD-Schacht. Ausgewählte Plattformen der 6., 7., 8. und 10. Gen. bieten zusätzlich M.2 NVMe."
+        },
+        {
+          "icon": "Zap",
+          "title": "Weitbereichseingang",
+          "description": "Die 3-polige Phoenix-Klemme nimmt 9–36 V DC auf. Das Aluminiumgehäuse ist für Tisch- oder Wandmontage ausgelegt."
+        }
+      ]
+    },
+    "fr": {
+      "tagline": "PC industriel Intel Core configurable avec deux options de connectique arrière",
+      "description": "Choisissez entre 10 ports USB et 6 ports COM ou 6 ports USB et 12 ports COM. Les deux configurations partagent la même façade, 14 GPIO et une alimentation de 9 à 36 V CC. La mémoire, le stockage et les systèmes compatibles varient selon la plateforme.",
+      "highlights": [
+        "Connectique · 10 USB / 6 COM ou 6 USB / 12 COM",
+        "GPIO · 7 entrées et 7 sorties",
+        "Alimentation · 9–36 V CC"
+      ],
+      "specs": [
+        {
+          "label": "Modèle",
+          "value": "MCIPCE1"
+        },
+        {
+          "label": "Processeur",
+          "value": "Plateformes Intel Core sélectionnées de 4e, 5e, 6e, 7e, 8e, 10e, 11e, 12e et 13e générations. Processeur de référence : Intel Core i7-1360P."
+        },
+        {
+          "label": "Mémoire",
+          "value": "4e/5e gén. — 1 x SO-DIMM DDR3L, jusqu’à 8 Go. 6e/7e/8e/10e gén. — 2 x SO-DIMM DDR4, jusqu’à 32 Go. 12e/13e gén. — 2 x SO-DIMM DDR5, jusqu’à 64 Go. Confirmez la mémoire de 11e génération à la commande."
+        },
+        {
+          "label": "Sorties vidéo",
+          "value": "1 x HDMI et 1 x VGA"
+        },
+        {
+          "label": "Réseau",
+          "value": "La fiche indique deux RJ45 Gigabit (Intel I211/I210/I219) et deux RJ45 2,5 GbE (Intel I225-V/I226-V) de la 4e à la 10e gén., puis quatre RJ45 (Intel I225-V/I226-V) de la 11e à la 13e gén. Chaque photo arrière de référence montre deux RJ45. Confirmez la connectique à la commande."
+        },
+        {
+          "label": "Stockage",
+          "value": "1 x emplacement mSATA et 1 x baie HDD/SSD. 1 x emplacement M.2 2280 NVMe sur les plateformes compatibles de 6e, 7e, 8e et 10e gén."
+        },
+        {
+          "label": "Extension",
+          "value": "1 x Mini PCIe demi-format pour Wi-Fi/Bluetooth et 1 x Mini PCIe pleine taille avec SIM pour 3G/4G ou Wi-Fi/Bluetooth. 1 x connecteur d’extension pour cartes LPC, USB, PCIe et CAN."
+        },
+        {
+          "label": "Alimentation",
+          "value": "9–36 V CC via un bornier Phoenix à 3 broches"
+        },
+        {
+          "label": "Système",
+          "value": "Windows 7/8/10, Windows Embedded Standard 7/10 et Linux selon la plateforme"
+        },
+        {
+          "label": "Environnement",
+          "value": "Fonctionnement de −20 à +60 °C. Stockage de −30 à +70 °C. Humidité de stockage de 10 à 90 % HR à 30 °C, sans condensation."
+        },
+        {
+          "label": "Boîtier",
+          "value": "Aluminium. 1,3 kg. Installation sur bureau ou au mur."
+        },
+        {
+          "label": "Dimensions",
+          "value": "248 x 150 x 83 mm"
+        },
+        {
+          "label": "GPIO / PS/2",
+          "value": "14 GPIO (7 entrées et 7 sorties) et 1 x port PS/2 combiné pour clavier ou souris"
+        },
+        {
+          "label": "Audio / Antennes",
+          "value": "1 x prise casque, 1 x prise microphone et 2 x ports d’antenne pour Wi-Fi/3G/4G"
+        },
+        {
+          "label": "Commandes",
+          "value": "Marche/arrêt, réinitialisation, effacement CMOS et sélecteur ATX/AT"
+        },
+        {
+          "label": "Micrologiciel",
+          "value": "Watchdog, restauration à une touche et démarrage PXE ou sans disque"
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/industrial/ver2/mcipce1/rear-10-usb.webp",
+          "title": "Face arrière 10 USB / 6 COM (vue de référence)"
+        },
+        {
+          "image": "/assets/products/industrial/ver2/mcipce1/rear-12-com.webp",
+          "title": "Face arrière 6 USB / 12 COM (vue de référence)"
+        },
+        {
+          "image": "/assets/products/industrial/ver2/mcipce1/dimensions.webp",
+          "title": "Dimensions du boîtier et de fixation"
+        }
+      ],
+      "features": [
+        {
+          "icon": "Usb",
+          "title": "Deux options de connectique arrière",
+          "description": "La version 10 USB accueille davantage de périphériques USB. La version 12 COM offre davantage de connexions RS-232."
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Stockage selon la plateforme",
+          "description": "Les deux versions comportent un emplacement mSATA et une baie HDD/SSD. Certaines plateformes de 6e, 7e, 8e et 10e gén. offrent aussi un emplacement M.2 NVMe."
+        },
+        {
+          "icon": "Zap",
+          "title": "Large plage d’alimentation",
+          "description": "Le bornier Phoenix à 3 broches accepte de 9 à 36 V CC. Le boîtier en aluminium s’installe sur un bureau ou au mur."
+        }
+      ]
+    },
+    "it": {
+      "tagline": "PC industriale Intel Core configurabile con due opzioni di porte posteriori",
+      "description": "Scegli 10 porte USB e 6 COM oppure 6 porte USB e 12 COM. Le due configurazioni condividono il pannello frontale, 14 GPIO e l’ingresso da 9–36 V CC. Memoria, unità e sistemi operativi dipendono dalla piattaforma.",
+      "highlights": [
+        "Porte · 10 USB / 6 COM oppure 6 USB / 12 COM",
+        "GPIO · 7 ingressi e 7 uscite",
+        "Alimentazione · 9–36 V CC"
+      ],
+      "specs": [
+        {
+          "label": "Modello",
+          "value": "MCIPCE1"
+        },
+        {
+          "label": "Processore",
+          "value": "Piattaforme Intel Core selezionate di 4ª, 5ª, 6ª, 7ª, 8ª, 10ª, 11ª, 12ª e 13ª generazione. CPU di riferimento: Intel Core i7-1360P."
+        },
+        {
+          "label": "Memoria",
+          "value": "4ª/5ª gen. — 1 x SO-DIMM DDR3L, fino a 8 GB. 6ª/7ª/8ª/10ª gen. — 2 x SO-DIMM DDR4, fino a 32 GB. 12ª/13ª gen. — 2 x SO-DIMM DDR5, fino a 64 GB. Verificare la memoria della 11ª generazione all’ordine."
+        },
+        {
+          "label": "Uscite video",
+          "value": "1 x HDMI e 1 x VGA"
+        },
+        {
+          "label": "Rete",
+          "value": "La scheda indica due RJ45 Gigabit (Intel I211/I210/I219) e due RJ45 2,5 GbE (Intel I225-V/I226-V) dalla 4ª alla 10ª gen., e quattro RJ45 (Intel I225-V/I226-V) dalla 11ª alla 13ª gen. Entrambe le foto posteriori di riferimento mostrano due RJ45. Confermare le porte all’ordine."
+        },
+        {
+          "label": "Archiviazione",
+          "value": "1 x slot mSATA e 1 x vano HDD/SSD. 1 x slot M.2 2280 NVMe sulle piattaforme compatibili di 6ª, 7ª, 8ª e 10ª gen."
+        },
+        {
+          "label": "Espansione",
+          "value": "1 x Mini PCIe a mezza lunghezza per Wi-Fi/Bluetooth e 1 x Mini PCIe a lunghezza intera con SIM per 3G/4G o Wi-Fi/Bluetooth. 1 x connettore di espansione per schede LPC, USB, PCIe e CAN."
+        },
+        {
+          "label": "Alimentazione",
+          "value": "9–36 V CC tramite morsetto Phoenix a 3 pin"
+        },
+        {
+          "label": "Sistema operativo",
+          "value": "Windows 7/8/10, Windows Embedded Standard 7/10 e Linux, secondo la piattaforma"
+        },
+        {
+          "label": "Condizioni ambientali",
+          "value": "Funzionamento da −20 a +60 °C. Stoccaggio da −30 a +70 °C. Umidità di stoccaggio 10–90% UR a 30 °C, senza condensa."
+        },
+        {
+          "label": "Telaio",
+          "value": "Alluminio. 1,3 kg. Installazione da tavolo o a parete."
+        },
+        {
+          "label": "Dimensioni",
+          "value": "248 x 150 x 83 mm"
+        },
+        {
+          "label": "GPIO / PS/2",
+          "value": "14 GPIO (7 ingressi e 7 uscite) e 1 x porta PS/2 combinata per tastiera o mouse"
+        },
+        {
+          "label": "Audio / Antenne",
+          "value": "1 x jack cuffie, 1 x jack microfono e 2 x porte antenna per Wi-Fi/3G/4G"
+        },
+        {
+          "label": "Comandi",
+          "value": "Accensione, reset, azzeramento CMOS e selettore ATX/AT"
+        },
+        {
+          "label": "Firmware",
+          "value": "Watchdog, ripristino con un tasto e avvio PXE o senza disco"
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/industrial/ver2/mcipce1/rear-10-usb.webp",
+          "title": "Pannello posteriore 10 USB / 6 COM (riferimento)"
+        },
+        {
+          "image": "/assets/products/industrial/ver2/mcipce1/rear-12-com.webp",
+          "title": "Pannello posteriore 6 USB / 12 COM (riferimento)"
+        },
+        {
+          "image": "/assets/products/industrial/ver2/mcipce1/dimensions.webp",
+          "title": "Quote di ingombro e montaggio"
+        }
+      ],
+      "features": [
+        {
+          "icon": "Usb",
+          "title": "Due pannelli posteriori",
+          "description": "La versione 10 USB consente di collegare più periferiche USB. La versione 12 COM offre più collegamenti RS-232."
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Archiviazione secondo la piattaforma",
+          "description": "Entrambe le versioni offrono mSATA e un vano HDD/SSD. Alcune piattaforme di 6ª, 7ª, 8ª e 10ª gen. includono anche uno slot M.2 NVMe."
+        },
+        {
+          "icon": "Zap",
+          "title": "Ingresso a tensione estesa",
+          "description": "Il morsetto Phoenix a 3 pin accetta 9–36 V CC. Il telaio in alluminio si installa su un piano o a parete."
+        }
+      ]
+    },
+    "es": {
+      "tagline": "PC industrial Intel Core configurable con dos opciones de puertos traseros",
+      "description": "Elige 10 puertos USB y 6 COM o 6 puertos USB y 12 COM. Ambas configuraciones comparten el panel frontal, 14 GPIO y una entrada de 9–36 V CC. La memoria, el almacenamiento y los sistemas compatibles dependen de la plataforma.",
+      "highlights": [
+        "Puertos · 10 USB / 6 COM o 6 USB / 12 COM",
+        "GPIO · 7 entradas y 7 salidas",
+        "Alimentación · 9–36 V CC"
+      ],
+      "specs": [
+        {
+          "label": "Modelo",
+          "value": "MCIPCE1"
+        },
+        {
+          "label": "Procesador",
+          "value": "Plataformas Intel Core seleccionadas de 4.ª, 5.ª, 6.ª, 7.ª, 8.ª, 10.ª, 11.ª, 12.ª y 13.ª generación. CPU de referencia: Intel Core i7-1360P."
+        },
+        {
+          "label": "Memoria",
+          "value": "4.ª/5.ª gen. — 1 x SO-DIMM DDR3L, hasta 8 GB. 6.ª/7.ª/8.ª/10.ª gen. — 2 x SO-DIMM DDR4, hasta 32 GB. 12.ª/13.ª gen. — 2 x SO-DIMM DDR5, hasta 64 GB. Confirma la memoria de 11.ª generación al hacer el pedido."
+        },
+        {
+          "label": "Salidas de vídeo",
+          "value": "1 x HDMI y 1 x VGA"
+        },
+        {
+          "label": "Red",
+          "value": "La ficha indica dos RJ45 Gigabit (Intel I211/I210/I219) y dos RJ45 de 2,5 GbE (Intel I225-V/I226-V) para la 4.ª–10.ª gen., y cuatro RJ45 (Intel I225-V/I226-V) para la 11.ª–13.ª gen. Las dos fotos traseras de referencia muestran dos RJ45. Confirma los puertos instalados al hacer el pedido."
+        },
+        {
+          "label": "Almacenamiento",
+          "value": "1 x ranura mSATA y 1 x bahía HDD/SSD. 1 x ranura M.2 2280 NVMe en plataformas compatibles de 6.ª, 7.ª, 8.ª y 10.ª gen."
+        },
+        {
+          "label": "Expansión",
+          "value": "1 x Mini PCIe de media longitud para Wi-Fi/Bluetooth y 1 x Mini PCIe de longitud completa con SIM para 3G/4G o Wi-Fi/Bluetooth. 1 x conector de expansión para tarjetas LPC, USB, PCIe y CAN."
+        },
+        {
+          "label": "Alimentación",
+          "value": "9–36 V CC mediante un borne Phoenix de 3 pines"
+        },
+        {
+          "label": "Sistema operativo",
+          "value": "Windows 7/8/10, Windows Embedded Standard 7/10 y Linux, según la plataforma"
+        },
+        {
+          "label": "Condiciones ambientales",
+          "value": "Funcionamiento de −20 a +60 °C. Almacenamiento de −30 a +70 °C. Humedad de almacenamiento del 10 al 90 % HR a 30 °C, sin condensación."
+        },
+        {
+          "label": "Carcasa",
+          "value": "Aluminio. 1,3 kg. Instalación en sobremesa o pared."
+        },
+        {
+          "label": "Dimensiones",
+          "value": "248 x 150 x 83 mm"
+        },
+        {
+          "label": "GPIO / PS/2",
+          "value": "14 GPIO (7 entradas y 7 salidas) y 1 x puerto PS/2 combinado para teclado o ratón"
+        },
+        {
+          "label": "Audio / Antenas",
+          "value": "1 x conector de auriculares, 1 x conector de micrófono y 2 x puertos de antena para Wi-Fi/3G/4G"
+        },
+        {
+          "label": "Controles",
+          "value": "Encendido, reinicio, borrado de CMOS y selector ATX/AT"
+        },
+        {
+          "label": "Firmware",
+          "value": "Watchdog, recuperación con un botón y arranque PXE o sin disco"
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/industrial/ver2/mcipce1/rear-10-usb.webp",
+          "title": "Panel trasero 10 USB / 6 COM (referencia)"
+        },
+        {
+          "image": "/assets/products/industrial/ver2/mcipce1/rear-12-com.webp",
+          "title": "Panel trasero 6 USB / 12 COM (referencia)"
+        },
+        {
+          "image": "/assets/products/industrial/ver2/mcipce1/dimensions.webp",
+          "title": "Dimensiones de carcasa y montaje"
+        }
+      ],
+      "features": [
+        {
+          "icon": "Usb",
+          "title": "Dos opciones de panel trasero",
+          "description": "La versión de 10 USB admite más periféricos USB. La versión de 12 COM ofrece más conexiones RS-232."
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Almacenamiento según la plataforma",
+          "description": "Ambas configuraciones tienen mSATA y una bahía HDD/SSD. Algunas plataformas de 6.ª, 7.ª, 8.ª y 10.ª gen. también tienen una ranura M.2 NVMe."
+        },
+        {
+          "icon": "Zap",
+          "title": "Entrada de tensión amplia",
+          "description": "El borne Phoenix de 3 pines admite de 9 a 36 V CC. La carcasa de aluminio se instala en sobremesa o pared."
+        }
+      ]
+    }
+  },
   "specifications": [
     {
       "label": "Model",
@@ -31,87 +1199,63 @@
     },
     {
       "label": "CPU",
-      "value": "Intel® Core™ i7-1360P Processor"
+      "value": "Selected Intel Core platforms from the 4th, 5th, 6th, 7th, 8th, 10th, 11th, 12th and 13th generations. Reference CPU: Intel Core i7-1360P."
     },
     {
       "label": "Memory",
-      "value": "2 x DDR4 SO-DIMM, up to 32 GB"
+      "value": "4th/5th Gen — 1 x DDR3L SO-DIMM, up to 8 GB. 6th/7th/8th/10th Gen — 2 x DDR4 SO-DIMM, up to 32 GB. 12th/13th Gen — 2 x DDR5 SO-DIMM, up to 64 GB. Confirm 11th Gen memory when ordering."
     },
     {
       "label": "Display",
-      "value": "1 x HDMI; 1 x VGA"
+      "value": "1 x HDMI and 1 x VGA"
     },
     {
       "label": "Network",
-      "value": "2 x Intel GbE; 2 x Intel 2.5 GbE"
-    },
-    {
-      "label": "USB",
-      "value": "4 x USB 3.0; 6 x USB 2.0"
-    },
-    {
-      "label": "Serial",
-      "value": "6 x RS-232 COM; 4 ports support RS-485/RS-422"
-    },
-    {
-      "label": "GPIO",
-      "value": "14 x GPIO: 7 inputs and 7 outputs"
-    },
-    {
-      "label": "Other I/O",
-      "value": "1 x PS/2; 1 x headphone; 1 x microphone; 2 x antenna ports"
-    },
-    {
-      "label": "Buttons",
-      "value": "1 x Power; 1 x Reset; 1 x Clear CMOS; 1 x ATX/AT selector"
+      "value": "The brochure lists two Gigabit RJ45 (Intel I211/I210/I219) and two 2.5GbE RJ45 (Intel I225-V/I226-V) for 4th–10th Gen, and four Intel I225-V/I226-V RJ45 for 11th–13th Gen. Both rear reference photos show two RJ45 ports. Confirm the fitted ports when ordering."
     },
     {
       "label": "Storage",
-      "value": "1 x mSATA; 1 x M.2 NVMe 2280; 1 x HDD/SSD bay"
+      "value": "1 x mSATA slot and 1 x HDD/SSD bay. 1 x M.2 2280 NVMe slot on supported 6th/7th/8th/10th Gen platforms."
     },
     {
       "label": "Expansion",
-      "value": "1 x half-size Mini PCIe; 1 x full-size Mini PCIe with SIM; Wi-Fi/Bluetooth/3G/4G support"
+      "value": "1 x half-size Mini PCIe for Wi-Fi/Bluetooth and 1 x full-size Mini PCIe with SIM for 3G/4G or Wi-Fi/Bluetooth. 1 x expansion connector for LPC, USB, PCIe and CAN cards."
     },
     {
       "label": "Power",
-      "value": "DC 9-36 V via 3-pin Phoenix terminal"
+      "value": "9–36 V DC through a 3-pin Phoenix terminal"
     },
     {
-      "label": "Firmware",
-      "value": "Watchdog; one-key recovery; PXE/diskless boot"
+      "label": "System",
+      "value": "Windows 7/8/10, Windows Embedded Standard 7/10 and Linux, depending on platform"
     },
     {
-      "label": "OS",
-      "value": "Windows 10; Windows Embedded Standard 7/10; Linux"
+      "label": "Operating Environment",
+      "value": "Operating −20 to +60°C. Storage −30 to +70°C. Storage humidity 10–90% RH at 30°C, non-condensing."
     },
     {
-      "label": "Material",
-      "value": "Aluminum"
-    },
-    {
-      "label": "Installation",
-      "value": "Desktop or wall mount"
+      "label": "Chassis",
+      "value": "Aluminum. 1.3 kg. Desktop or wall mounting."
     },
     {
       "label": "Dimensions",
       "value": "248 x 150 x 83 mm"
     },
     {
-      "label": "Weight",
-      "value": "1.3 kg"
+      "label": "GPIO / PS/2",
+      "value": "14 GPIO (7 inputs, 7 outputs) and 1 x PS/2 combo port for keyboard or mouse"
     },
     {
-      "label": "Environment - Operating",
-      "value": "-20 to 60 C"
+      "label": "Audio / Antennas",
+      "value": "1 x headphone jack, 1 x microphone jack and 2 x antenna ports for Wi-Fi/3G/4G"
     },
     {
-      "label": "Environment - Storage",
-      "value": "-30 to 70 C; 10%-90% RH at 30 C, non-condensing"
+      "label": "Controls",
+      "value": "Power, Reset, Clear CMOS and ATX/AT power mode selector"
+    },
+    {
+      "label": "Firmware",
+      "value": "Watchdog, one-key recovery and PXE/diskless boot"
     }
-  ],
-  "galleryImages": [
-    "/assets/products/industrial/ver2/mcipce1/view-1.webp",
-    "/assets/products/industrial/ver2/mcipce1/view-2.webp"
   ]
 }

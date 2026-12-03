@@ -195,20 +195,6 @@ export const productSeo: Record<string, SeoEntry & { category: string }> = {
     image: mcaipc2.image,
     category: 'ai-mini-pc',
   },
-  mc15uh: {
-    name: 'MC15UH Commercial Mini PC',
-    description: 'Intel Core Ultra commercial mini PC with Intel Arc graphics, dual DDR5 memory, dual NVMe storage, dual 2.5GbE, USB4, and OCuLink.',
-    path: '/products/commercial-mini-pc/mc15uh',
-    image: '/assets/products/commercial/mc15uh/images/1.jpg',
-    category: 'commercial-mini-pc',
-  },
-  mctar7: {
-    name: 'MCTAR7 Commercial Mini PC',
-    description: 'Compact AMD Ryzen commercial mini PC with dual HDMI, full-featured Type-C, dual storage formats, Wi-Fi 6, and practical business connectivity.',
-    path: '/products/commercial-mini-pc/mctar7',
-    image: '/assets/products/commercial/mctar7/images/1.jpg',
-    category: 'commercial-mini-pc',
-  },
   mcr20: {
     name: 'MCR20 Firewall Mini PC',
     description: 'Fanless Alder Lake-N network appliance with dual 10GbE, dual 2.5GbE, DDR5 memory, flexible storage, and triple 4K display output.',
