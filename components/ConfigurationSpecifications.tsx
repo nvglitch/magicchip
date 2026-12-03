@@ -20,19 +20,21 @@ export default function ConfigurationSpecifications({ title, image, imageAlt, im
   const activeView = views.find(view => view.image === selectedView) || views[0];
 
   return (
-    <div className="grid md:grid-cols-[300px_1fr]">
-      <div className="min-w-0 border-b border-blue-100 p-5 md:border-b-0 md:border-r">
-        <div className="md:sticky md:top-28">
-          <ConfigurationImageZoom key={activeView.image} image={activeView.image} title={activeView.title} onPreview={onPreview} />
-          {views.length > 1 && <div className="mt-3 grid grid-cols-2 gap-2">
-            {views.map(view => <button key={view.image} type="button" aria-label={view.title} aria-pressed={view.image === activeView.image} onClick={() => setSelectedView(view.image)} className={`overflow-hidden rounded-lg border p-1 focus-visible:outline-2 focus-visible:outline-blue-600 ${view.image === activeView.image ? 'border-blue-500 bg-blue-50' : 'border-blue-100 hover:border-blue-400'}`}>
-              <Image src={view.image} alt="" width={200} height={125} className="aspect-[8/5] w-full object-contain" />
-            </button>)}
-          </div>}
-          {imageCaption && <p className="mt-2 text-center text-xs text-slate-500">{imageCaption}</p>}
+    <div className="@container/configuration min-w-0">
+      <div className="grid @min-[48rem]/configuration:grid-cols-[minmax(0,1fr)_minmax(0,3fr)]">
+        <div className="min-w-0 border-b border-blue-100 p-5 @min-[48rem]/configuration:border-b-0 @min-[48rem]/configuration:border-r">
+          <div className="mx-auto max-w-sm @min-[48rem]/configuration:sticky @min-[48rem]/configuration:top-28">
+            <ConfigurationImageZoom key={activeView.image} image={activeView.image} title={activeView.title} onPreview={onPreview} />
+            {views.length > 1 && <div className="mt-3 grid grid-cols-2 gap-2">
+              {views.map(view => <button key={view.image} type="button" aria-label={view.title} aria-pressed={view.image === activeView.image} onClick={() => setSelectedView(view.image)} className={`overflow-hidden rounded-lg border p-1 focus-visible:outline-2 focus-visible:outline-blue-600 ${view.image === activeView.image ? 'border-blue-500 bg-blue-50' : 'border-blue-100 hover:border-blue-400'}`}>
+                <Image src={view.image} alt="" width={200} height={125} className="aspect-[8/5] w-full object-contain" />
+              </button>)}
+            </div>}
+            {imageCaption && <p className="mt-2 text-center text-xs text-slate-500">{imageCaption}</p>}
+          </div>
         </div>
+        <SpecificationTable title={title} specs={specs} framed={false} />
       </div>
-      <SpecificationTable title={title} specs={specs} framed={false} />
     </div>
   );
 }

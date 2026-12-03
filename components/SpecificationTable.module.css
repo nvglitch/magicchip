@@ -1,0 +1,80 @@
+.container {
+  container: product-specifications / inline-size;
+}
+
+.list {
+  --cell-inline-padding: 1.5rem;
+  --cell-block-padding: 0.875rem;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.standalone {
+  --cell-inline-padding: 1.25rem;
+  --cell-block-padding: 1rem;
+}
+
+.compact {
+  --cell-inline-padding: 1rem;
+  --cell-block-padding: 0.75rem;
+}
+
+.row {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.label,
+.value {
+  min-inline-size: 0;
+  padding-inline: var(--cell-inline-padding);
+  overflow-wrap: anywhere;
+}
+
+.label {
+  display: flex;
+  align-items: center;
+  padding-block-start: var(--cell-block-padding);
+}
+
+.value {
+  display: grid;
+  align-content: center;
+  padding-block: 0.25rem var(--cell-block-padding);
+}
+
+@supports (grid-template-columns: subgrid) {
+  @container product-specifications (min-width: 32rem) {
+    .list {
+      grid-template-columns: fit-content(44%) minmax(0, 1fr);
+    }
+
+    .row {
+      grid-template-columns: subgrid;
+    }
+
+    .label,
+    .value {
+      padding-block: var(--cell-block-padding);
+    }
+
+    .label {
+      padding-inline-end: 1.25rem;
+    }
+
+    .value {
+      padding-inline-start: 0;
+    }
+
+    .standalone .label {
+      border-inline-end-width: 1px;
+      padding-inline: 1.5rem;
+    }
+
+    .standalone .value {
+      padding-inline: 1.75rem;
+    }
+  }
+}
