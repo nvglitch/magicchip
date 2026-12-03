@@ -60,10 +60,10 @@ export const commercialCatalog: CommercialCatalogItem[] = [
       "/assets/products/commercial/dpc/mc12/images/view-2.png"
     ],
     "highlights": [
-      "Intel Core i3-1215U / i5-1245U / i7-1255U / i5-1340P / i7-1360P",
-      "2 x DDR5 SO-DIMM, up to 64GB at 4800MHz",
-      "2 x Realtek RTL8111H Gigabit Ethernet",
-      "2 x M.2 NVMe 2280; one slot also supports SATA"
+      "12th/13th Gen Intel Core",
+      "Up to 64 GB DDR5",
+      "Dual Gigabit LAN",
+      "Two M.2 storage slots"
     ],
     "specs": [
       {
@@ -253,10 +253,10 @@ export const commercialCatalog: CommercialCatalogItem[] = [
       "/assets/products/commercial/dpc/mcgm13/images/view-1.png"
     ],
     "highlights": [
-      "13th Gen Intel Core U-series, including Core i7-13350 / i7-1355U",
-      "2 x DDR5 SO-DIMM, up to 64GB at 4800 / 5200MHz",
-      "2 x 2.5GbE RJ45",
-      "M.2 2280 SATA / NVMe Gen3 x4; M.2 2280 NVMe PCIe Gen4 x4; optional 2.5-inch SATA drive"
+      "13th Gen Intel Core U-series",
+      "Up to 64 GB DDR5",
+      "2 × 2.5GbE RJ45",
+      "Dual M.2 + optional 2.5-inch drive"
     ],
     "specs": [
       {
@@ -342,10 +342,10 @@ export const commercialCatalog: CommercialCatalogItem[] = [
       "/assets/products/commercial/dpc/mcmq12-13/images/view-2.png"
     ],
     "highlights": [
-      "12th / 13th Gen Intel Core U, P, H, and HK options",
-      "2 x DDR4 SO-DIMM at 3200MHz, up to 64GB or 96GB by configuration",
-      "1 x 2.5GbE RJ45",
-      "M.2 NVMe 2280 and M.2 NVMe 2242, up to 2TB"
+      "12th/13th Gen Intel Core",
+      "DDR4 up to 96 GB by configuration",
+      "1 × 2.5GbE RJ45",
+      "Dual M.2 NVMe"
     ],
     "specs": [
       {
@@ -729,10 +729,10 @@ export const commercialCatalog: CommercialCatalogItem[] = [
       "/assets/products/commercial/dpc/mcvx4/images/view-2.png"
     ],
     "highlights": [
-      "Intel Pentium Gold G7400, 2 cores / 4 threads, up to 3.7GHz",
-      "2 x DDR4 SO-DIMM at 2666 / 3200MHz, up to 64GB",
-      "1 x Gigabit Ethernet",
-      "M.2 2280 NVMe / NGFF and 2 x SATA 3.0"
+      "Intel Pentium Gold G7400",
+      "Up to 64 GB DDR4",
+      "1 × Gigabit Ethernet",
+      "M.2 + 2 × SATA 3.0"
     ],
     "specs": [
       {
@@ -831,9 +831,9 @@ export const commercialCatalog: CommercialCatalogItem[] = [
     ],
     "highlights": [
       "Intel N100 / N200 / Core i3-N305",
-      "DDR5 SO-DIMM, up to 32GB at 4800 / 5200 / 5600MHz",
-      "2 x Intel 82599ES 10GbE SFP+ and 4 x Intel i226-V 2.5GbE",
-      "M.2 NVMe PCIe 3.0 x1, SATA 3.0, and TF card"
+      "Up to 32 GB DDR5",
+      "2 × 10GbE SFP+ + 4 × 2.5GbE",
+      "NVMe, SATA and TF storage"
     ],
     "specs": [
       {
@@ -932,9 +932,9 @@ export const commercialCatalog: CommercialCatalogItem[] = [
       "/assets/products/commercial/nas/mcnash10/images/view-2.png"
     ],
     "highlights": [
-      "Intel N100 quad-core processor",
-      "DDR5 SO-DIMM, up to 16GB",
-      "2 x Intel i226 2.5GbE; optional 2 or 4 SFP+ 10GbE ports",
+      "Intel N100",
+      "Up to 16 GB DDR5",
+      "2 × 2.5GbE + optional 10GbE SFP+",
       "M.2 NVMe / NGFF"
     ],
     "specs": [

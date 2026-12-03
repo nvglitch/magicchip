@@ -137,35 +137,6 @@ const commercialSeriesFeatures: Record<CommercialSeriesCode, ProductFeature[]> =
     { icon: 'Server', title: 'Compact Local Services', description: 'The platforms suit compatible storage, backup, gateway and local network-service software.' },
   ],
 };
-const compactCatalogHighlights = (specs: ProductSpec[]) => {
-  const preferredLabels = ['CPU', 'Display', 'Network', 'Serial', 'Dimensions', 'USB'];
-
-  return preferredLabels
-    .map((label) => specs.find((spec) => spec.label === label))
-    .filter((spec): spec is ProductSpec => Boolean(spec))
-    .slice(0, 4)
-    .map(({ label, value }) => {
-      let compact = value.replace(/\s+/g, ' ').trim();
-
-      if (label === 'CPU') {
-        if (/Celeron/i.test(compact) && /Core/i.test(compact)) compact = 'Intel Celeron / Core options';
-        else if (/Core.*i3\/i5\/i7/i.test(compact)) compact = 'Intel Core i3/i5/i7 options';
-        else compact = compact.split(';')[0];
-      } else if (label === 'Display' && /TFT-LCD/i.test(compact)) {
-        const size = compact.match(/(\d+(?:\.\d+)?)"/)?.[1];
-        const resolution = compact.match(/(\d+\s*[x×]\s*\d+)/i)?.[1]?.replace('×', ' x ');
-        compact = [size ? `${size}-inch` : '', resolution || ''].filter(Boolean).join(' ');
-      } else if (label === 'Serial') {
-        compact = compact.split(';').find((part) => /COM|serial/i.test(part))?.trim() || compact.split(';')[0];
-      } else {
-        compact = compact.split(';')[0];
-      }
-
-      compact = compact.replace(/\s*\([^)]{18,}\)\s*/g, ' ').trim();
-      if (compact.length > 44) compact = `${compact.slice(0, 41).replace(/\s+\S*$/, '')}…`;
-      return `${label} · ${compact}`;
-    });
-};
 const getIndustrialGallery = (item: (typeof industrialCatalog)[number]): Pick<ProductDetail, 'galleryImages' | 'galleryCards'> => {
   if (item.galleryCards) return { galleryImages: item.galleryImages, galleryCards: item.galleryCards };
   const imageBase = item.image.replace(/\/[^/]+$/, '');
@@ -214,7 +185,7 @@ const catalogIndustrialProducts: Record<string, ProductDetail> = Object.fromEntr
       tagline: item.tagline,
       description: item.description,
       images: [item.image],
-      highlights: item.features || item.skus?.some(sku => sku.galleryCards?.length) ? item.highlights : compactCatalogHighlights(item.specs),
+      highlights: item.highlights,
       specs: item.specs,
       features: item.features || industrialSeriesFeatures[item.series],
       advantageSummary: item.advantageSummary,
@@ -265,7 +236,7 @@ const catalogCommercialProducts: Record<string, ProductDetail> = Object.fromEntr
         image,
         title: index === 0 ? `${item.name} enclosure and interface view` : `${item.name} product view ${index + 1}`,
       })),
-      highlights: item.features || item.series === 'NAS-MB' ? item.highlights : compactCatalogHighlights(item.specs),
+      highlights: item.highlights,
       specs: item.specs,
       features: item.features || commercialSeriesFeatures[item.series],
       specificationHeading: item.specificationHeading,
@@ -386,7 +357,7 @@ const products: Record<string, ProductDetail> = {
         description: 'The high-fin aluminum chassis dissipates processor heat while a dedicated 10G network-card fan manages the higher thermal load of multi-gigabit networking.',
       },
     ],
-    highlights: ['Intel Alder Lake-N', '2 x 10GbE + 2 x 2.5GbE', 'DDR5 up to 48GB', 'Triple 4K@60Hz output'],
+    highlights: ['Intel Alder Lake-N', '2 x 10GbE + 2 x 2.5GbE', 'DDR5 up to 48GB', 'HDMI + USB-C display'],
     specs: [
       { label: 'Model', value: 'MCR20' },
       { label: 'CPU', value: 'Intel Alder Lake-N N95, N97, N100, N200, Core i3-N300, or Core i3-N305' },
@@ -434,7 +405,7 @@ const products: Record<string, ProductDetail> = {
     description: 'MCIPC9 is a multi-serial industrial computer designed for equipment control, data acquisition, and automation integration. It combines Intel Core Ultra processor options with six DB9 serial ports, dual Intel LAN, wide-voltage input, DDR5 memory, and flexible wireless expansion.',
     images: [`${mcipc9ImageBase}/main-square-srgb.jpg`],
     galleryImages: [`${mcipc9ImageBase}/view-1-square-srgb.jpg`, `${mcipc9ImageBase}/view-2-square-srgb.jpg`],
-    highlights: ['Intel Core Ultra 125U-185H', '6 x DB9 COM', 'Dual Intel LAN', 'DC 9-36V input'],
+    highlights: ['Intel Core Ultra 125U / 125H / 155H / 185H', '6 x DB9 COM', 'Dual Intel LAN', 'DC 9-36V input'],
     specs: [
       { label: 'Model', value: 'MCIPC9' },
       { label: 'CPU', value: 'Intel Core Ultra 125U, 125H, 155H, or 185H' },
@@ -550,7 +521,6 @@ for (const update of brochureUpdates) {
 for (const item of [...industrialCatalog, ...commercialCatalog, ...firewallCatalog]) {
   if (brochureSpecCorrections[item.id] && products[item.id]) {
     products[item.id].specs = item.specs;
-    products[item.id].highlights = compactCatalogHighlights(item.specs);
   }
 }
 const productCategories: Record<string, string> = {

@@ -55,10 +55,10 @@ const industrialCatalogSource: IndustrialCatalogItem[] = [
     "description": "MCIPCB10 is an industrial computer with dual-LAN and dual-COM architecture. Review the processor, memory, storage, and interface options listed on this page to select a suitable configuration.",
     "image": "/assets/products/industrial/b-series/mcipcb10/images/main-square-srgb.jpg",
     "highlights": [
-      "Intel Celeron,Pentium,Core®I3/I5/I7 Haswell/Broadwell-U",
-      "1 x HDMI; 1 x VGA",
-      "2 x Realtek RTL8111H Gigabit LAN card",
-      "2 x COM(RS232/RS485)"
+      "Intel Celeron, Pentium or Core",
+      "HDMI + VGA",
+      "2 × Gigabit LAN",
+      "2 × RS-232/RS-485 COM"
     ],
     "specs": [
       {
@@ -394,9 +394,9 @@ const industrialCatalogSource: IndustrialCatalogItem[] = [
     "image": "/assets/products/industrial/b-series/mcipcb3/images/main-square-srgb.jpg",
     "highlights": [
       "Intel N100",
-      "2 x HDMI; 1 x DP(Support for 3-screen synchronous display)",
-      "2 x 2.5G Ethernet",
-      "2 x COM(RS232/RS485)"
+      "2 × HDMI + 1 × DisplayPort",
+      "2 × 2.5GbE RJ45",
+      "2 × RS-232/RS-485 COM"
     ],
     "specs": [
       {
@@ -519,10 +519,10 @@ const industrialCatalogSource: IndustrialCatalogItem[] = [
     "description": "MCIPCB5 is an industrial computer with dual-LAN and dual-COM architecture. Review the processor, memory, storage, and interface options listed on this page to select a suitable configuration.",
     "image": "/assets/products/industrial/b-series/mcipcb5/images/main-square-srgb.jpg",
     "highlights": [
-      "Intel Celeron Processor N2840",
-      "1 x HDMI; 1 x VGA(Support for 2-screen synchronous display)",
-      "2 x RTL8160E/RTL8111H Gigabit network port",
-      "2 x RS232/RS485 COM"
+      "Intel Celeron N2840",
+      "HDMI + VGA",
+      "2 × RJ45 LAN",
+      "2 × RS-232/RS-485 COM"
     ],
     "specs": [
       {
@@ -576,10 +576,10 @@ const industrialCatalogSource: IndustrialCatalogItem[] = [
     "description": "MCIPCB7 is an industrial computer with dual-LAN and dual-COM architecture. Review the processor, memory, storage, and interface options listed on this page to select a suitable configuration.",
     "image": "/assets/products/industrial/b-series/mcipcb7/images/main-transparent.png",
     "highlights": [
-      "Intel Sky Lake-U Kaby Lake-U Core i3 i5 i7",
-      "1 x EDP;1 x HDMI; 1 x VGA",
-      "2 x Realtek ECI-E RTL8106E/RTL8111H Gigabit LAN card",
-      "2 x COM(RS232/RS485)"
+      "Intel Core Skylake-U / Kaby Lake-U",
+      "HDMI, VGA and eDP",
+      "2 × RJ45 LAN",
+      "2 × RS-232/RS-485 COM"
     ],
     "specs": [
       {
@@ -637,10 +637,10 @@ const industrialCatalogSource: IndustrialCatalogItem[] = [
     "description": "MCIPCB8 is an industrial computer with dual-LAN and dual-COM architecture. Review the processor, memory, storage, and interface options listed on this page to select a suitable configuration.",
     "image": "/assets/products/industrial/b-series/mcipcb8/images/main-transparent.png",
     "highlights": [
-      "Intel ® Celeron N150 0.8GHz quad-core processor",
-      "2 x HDMI(One single-layer HDMI support dual DP)",
-      "2 x Realtek RJ45 LAN ports",
-      "2 x DB9 RS232 serial ports"
+      "Intel Processor N150",
+      "HDMI, DP and USB-C options",
+      "2 × Gigabit RJ45",
+      "2 × DB9 RS-232"
     ],
     "specs": [
       {
@@ -972,10 +972,10 @@ const industrialCatalogSource: IndustrialCatalogItem[] = [
     "description": "MCIPC4 is a multi-COM industrial computer with dual-LAN architecture. Review the processor, memory, storage, and interface options listed on this page to select a suitable configuration.",
     "image": "/assets/products/industrial/c-series/mcipc4/images/main-square-srgb.jpg",
     "highlights": [
-      "Intel Core i3-6157U / Intel Atom J4125 / Intel Atom J1900",
-      "1x HDMI, 1x VGA",
-      "2x GbE RJ45 Intel i211/i210",
-      "6x DB9 COM (Supports RS-232 only)"
+      "Intel Core i3-6157U / J4125 / J1900",
+      "HDMI + VGA",
+      "2 × Gigabit RJ45",
+      "6 × DB9 RS-232"
     ],
     "specs": [
       {
@@ -1041,10 +1041,10 @@ const industrialCatalogSource: IndustrialCatalogItem[] = [
     "description": "MCIPC6 is a multi-COM industrial computer with dual-LAN architecture. Review the processor, memory, storage, and interface options listed on this page to select a suitable configuration.",
     "image": "/assets/products/industrial/c-series/mcipc6/images/main-square-srgb.jpg",
     "highlights": [
-      "Optional Intel 4th/5th/6th/7th/8th/10th Gen Core i3/i5/i7 CPU",
-      "1 x HDMI, 1 x VGA",
-      "2 x GbE RJ45 LAN",
-      "4 x DB9 COM (RS232/422/485)"
+      "Intel Core i3/i5/i7 options",
+      "HDMI + VGA",
+      "2 × Gigabit RJ45",
+      "4 × DB9 RS-232/422/485"
     ],
     "specs": [
       {
@@ -1314,10 +1314,10 @@ const industrialCatalogSource: IndustrialCatalogItem[] = [
     "description": "MCIPCD2 is a multi-LAN industrial computer with dual-COM architecture. Review the processor, memory, storage, and interface options listed on this page to select a suitable configuration.",
     "image": "/assets/products/industrial/d-series/mcipcd2/images/main-square-srgb.jpg",
     "highlights": [
-      "Intel EHL J6412/J6413/J6426 or Intel ADL-N N95/N100/N200/N300",
-      "1 x HDMI 2.0, 1 x DP 1.4",
-      "4 x 2.5GbE RJ45 LAN",
-      "1 x DB-9 COM (COM2: RS-232)"
+      "Intel Elkhart Lake / Alder Lake-N",
+      "HDMI + DisplayPort",
+      "4 × 2.5GbE RJ45",
+      "DB9 RS-232"
     ],
     "specs": [
       {
@@ -1448,10 +1448,10 @@ const industrialCatalogSource: IndustrialCatalogItem[] = [
     "description": "MCTPC-1201E is an industrial panel PC with an integrated display. Review the processor, memory, storage, and interface options listed on this page to select a suitable configuration.",
     "image": "/assets/products/industrial/tpc-series/mctpc-1201e/images/main-transparent.png",
     "highlights": [
-      "Intel Celeron J4125/J6412, Intel Processor N100/N150; Intel Core 8th/10th/11th/12th/13th Gen i3/i5/i7",
-      "LCD Type: 12.1\" TFT-LCD; Resolution: 1024x768",
-      "2 x 2.5GbE RJ45 Intel i225V/i226V (Expandable to 4 LAN ports)",
-      "2 x DB-9 COM1 & COM2 (RS-232/422/485)"
+      "12.1-inch LCD · 1024 × 768",
+      "Intel Celeron / N-series / Core",
+      "2 × 2.5GbE RJ45",
+      "2 × DB9 RS-232/422/485"
     ],
     "specs": [
       {
@@ -1517,10 +1517,10 @@ const industrialCatalogSource: IndustrialCatalogItem[] = [
     "description": "MCTPC-1303E is an industrial panel PC with an integrated display. Review the processor, memory, storage, and interface options listed on this page to select a suitable configuration.",
     "image": "/assets/products/industrial/tpc-series/mctpc-1303e/images/main-transparent.png",
     "highlights": [
-      "Intel Celeron J4125/J6412, Intel Processor N100/N150; Intel Core 8th/10th/11th/12th/13th Gen i3/i5/i7",
-      "LCD Type: 13.3\" TFT-LCD; Resolution: 1920x1080",
-      "2 x 2.5GbE RJ45 Intel i225V/i226V (Expandable to 4 LAN ports)",
-      "2 x DB-9 COM1 & COM2 (RS-232/422/485)"
+      "13.3-inch LCD · 1920 × 1080",
+      "Intel Celeron / N-series / Core",
+      "2 × 2.5GbE RJ45",
+      "2 × DB9 RS-232/422/485"
     ],
     "specs": [
       {
@@ -1586,10 +1586,10 @@ const industrialCatalogSource: IndustrialCatalogItem[] = [
     "description": "MCTPC-1501B is an industrial panel PC with an integrated display. Review the processor, memory, storage, and interface options listed on this page to select a suitable configuration.",
     "image": "/assets/products/industrial/tpc-series/mctpc-1501b/images/main-transparent.png",
     "highlights": [
-      "Intel Celeron J4125/J6412, Intel Core 8th/10th/11th Gen-U i5/i7",
-      "LCD Type: 15.0\" TFT-LCD; Resolution: 1024x768",
-      "2 x 2.5 GbE RJ45 Intel i225V (Optional 4 x 2.5GbE RJ45 Intel i225V)",
-      "2 x DB-9 COM1 & COM2 (RS-232/422/485)"
+      "15-inch LCD · 1024 × 768",
+      "Intel Celeron or Core",
+      "2 × 2.5GbE RJ45",
+      "2 × DB9 RS-232/422/485"
     ],
     "specs": [
       {
@@ -1651,10 +1651,10 @@ const industrialCatalogSource: IndustrialCatalogItem[] = [
     "description": "MCTPC-1501E is an industrial panel PC with an integrated display. Review the processor, memory, storage, and interface options listed on this page to select a suitable configuration.",
     "image": "/assets/products/industrial/tpc-series/mctpc-1501e/images/main-transparent.png",
     "highlights": [
-      "Intel Celeron J4125/J6412, Intel Processor N100/N150; Intel Core 8th/10th/11th/12th/13th Gen i3/i5/i7",
-      "LCD Type: 15.0\" TFT-LCD; Resolution: 1024x768",
-      "2 x 2.5GbE RJ45 Intel i225V/i226V (Expandable to 4 LAN ports)",
-      "2 x DB-9 COM1 & COM2 (RS-232/422/485)"
+      "15-inch LCD · 1024 × 768",
+      "Intel Celeron / N-series / Core",
+      "2 × 2.5GbE RJ45",
+      "2 × DB9 RS-232/422/485"
     ],
     "specs": [
       {
@@ -1720,10 +1720,10 @@ const industrialCatalogSource: IndustrialCatalogItem[] = [
     "description": "MCTPC-1506E is an industrial panel PC with an integrated display. Review the processor, memory, storage, and interface options listed on this page to select a suitable configuration.",
     "image": "/assets/products/industrial/tpc-series/mctpc-1506e/images/main-transparent.png",
     "highlights": [
-      "Intel Celeron J4125/J6412, Intel Processor N100/N150; Intel Core 8th/10th/11th/12th/13th Gen i3/i5/i7",
-      "LCD Type: 15.6\" TFT-LCD; Resolution: 1920x1080",
-      "2 x 2.5GbE RJ45 Intel i225V/i226V (Expandable to 4 LAN ports)",
-      "2 x DB-9 COM1 & COM2 (RS-232/422/485)"
+      "15.6-inch LCD · 1920 × 1080",
+      "Intel Celeron / N-series / Core",
+      "2 × 2.5GbE RJ45",
+      "2 × DB9 RS-232/422/485"
     ],
     "specs": [
       {
@@ -1789,10 +1789,10 @@ const industrialCatalogSource: IndustrialCatalogItem[] = [
     "description": "MCTPC-1805E is an industrial panel PC with an integrated display. Review the processor, memory, storage, and interface options listed on this page to select a suitable configuration.",
     "image": "/assets/products/industrial/tpc-series/mctpc-1805e/images/main-transparent.png",
     "highlights": [
-      "Intel Celeron J4125/J6412, Intel Processor N100/N150; Intel Core 8th/10th/11th/12th/13th Gen i3/i5/i7",
-      "LCD Type: 18.5\" TFT-LCD; Resolution: 1920x1080",
-      "2 x 2.5GbE RJ45 Intel i225V/i226V (Expandable to 4 LAN ports)",
-      "2 x DB-9 COM1 & COM2 (RS-232/422/485)"
+      "18.5-inch LCD · 1920 × 1080",
+      "Intel Celeron / N-series / Core",
+      "2 × 2.5GbE RJ45",
+      "2 × DB9 RS-232/422/485"
     ],
     "specs": [
       {
@@ -1858,10 +1858,10 @@ const industrialCatalogSource: IndustrialCatalogItem[] = [
     "description": "MCTPC-2105E is an industrial panel PC with an integrated display. Review the processor, memory, storage, and interface options listed on this page to select a suitable configuration.",
     "image": "/assets/products/industrial/tpc-series/mctpc-2105e/images/main-transparent.png",
     "highlights": [
-      "Intel Celeron J4125/J6412, Intel Processor N100/N150; Intel Core 8th/10th/11th/12th/13th Gen i3/i5/i7",
-      "LCD Type: 21.5\" TFT-LCD; Resolution: 1920x1080",
-      "2 x 2.5GbE RJ45 Intel i225V/i226V (Expandable to 4 LAN ports)",
-      "2 x DB-9 COM1 & COM2 (RS-232/422/485)"
+      "21.5-inch LCD · 1920 × 1080",
+      "Intel Celeron / N-series / Core",
+      "2 × 2.5GbE RJ45",
+      "2 × DB9 RS-232/422/485"
     ],
     "specs": [
       {
@@ -1927,10 +1927,10 @@ const industrialCatalogSource: IndustrialCatalogItem[] = [
     "description": "MCTPC-2308E is an industrial panel PC with an integrated display. Review the processor, memory, storage, and interface options listed on this page to select a suitable configuration.",
     "image": "/assets/products/industrial/tpc-series/mctpc-2308e/images/main-transparent.png",
     "highlights": [
-      "Intel Celeron J4125/J6412, Intel Processor N100/N150; Intel Core 8th/10th/11th/12th/13th Gen i3/i5/i7",
-      "LCD Type: 23.8\" TFT-LCD; Resolution: 1920x1080",
-      "2 x 2.5GbE RJ45 Intel i225V/i226V (Expandable to 4 LAN ports)",
-      "2 x DB-9 COM1 & COM2 (RS-232/422/485)"
+      "23.8-inch LCD · 1920 × 1080",
+      "Intel Celeron / N-series / Core",
+      "2 × 2.5GbE RJ45",
+      "2 × DB9 RS-232/422/485"
     ],
     "specs": [
       {
