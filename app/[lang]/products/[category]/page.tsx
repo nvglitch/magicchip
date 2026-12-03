@@ -1,10 +1,13 @@
 'use client';
 
+import { useEffect } from 'react';
+
 import { ModelFamilyLinks, AiFamilyCards, TpcSeriesLinks } from '@/components/ProductFamilyNavigation';
 
 import Image from 'next/image';
 
 import { useLanguage } from '@/lib/i18n/LanguageContext';
+import { localizedHref } from '@/lib/i18n/routing';
 import { motion } from 'framer-motion';
 import { ArrowRight, ChevronLeft, Cpu, Shield, Monitor, Brain, type LucideIcon } from 'lucide-react';
 import Link from '@/components/LocalizedLink';
@@ -14,6 +17,7 @@ import { industrialCatalog } from '@/lib/industrial-catalog';
 import { firewallCatalog } from '@/lib/firewall-catalog';
 import { commercialCatalog } from '@/lib/commercial-catalog';
 import { nasMotherboardCopy } from '@/lib/nas-motherboard-copy';
+import { tenGigabitPcCopy } from '@/lib/ten-gigabit-pc-copy';
 import { actionButtonStyles } from '@/lib/action-button-styles';
 import { categoryNames, categoryDescriptions } from '@/lib/category-labels';
 import { aiCategoryCopy, categoryUiCopy } from '@/lib/category-copy';
@@ -73,13 +77,6 @@ const sampleProducts: Record<string, Array<{ id: string; name: string; tagline: 
     },
   ],
   'firewall-mini-pc': [
-    {
-      id: 'mcr20',
-      name: 'MCR20',
-      tagline: 'Fanless Alder Lake-N network appliance with dual 10GbE and dual 2.5GbE',
-      image: '/assets/products/firewall/mcr20/images/1.jpg',
-      specs: ['Intel Alder Lake-N', '2 x 10GbE + 2 x 2.5GbE', 'DDR5 up to 48GB', '0°C to 70°C'],
-    },
   ],
   'ai-mini-pc': [
     ...aiCatalog.map(({ id, name, tagline, image, highlights }) => ({ id, name, tagline, image, specs: highlights })),
@@ -155,13 +152,6 @@ const firewallSeries = [
     models: firewallCatalog.filter((product) => product.series === '6L').map(({ id, name, image }) => ({ id, name, image })),
   },
   {
-    code: '10G',
-    title: '10GbE & Fiber Series',
-    description: 'High-speed edge platforms with 2.5GbE, 10GbE RJ45, or SFP+ connectivity',
-    image: '/assets/products/firewall/high-speed-series/mcr20/images/main-square.png',
-    models: firewallCatalog.filter((product) => product.series === '10G').map(({ id, name, image }) => ({ id, name, image })),
-  },
-  {
     code: '1U',
     title: '1U Server Series',
     description: 'Rackmount network and server platforms with multi-LAN, storage, and expansion options',
@@ -178,11 +168,11 @@ const commercialSeries = [
     models: commercialCatalog.filter((product) => product.series === 'DPC').map(({ id, name, image }) => ({ id, name, image })),
   },
   {
-    code: 'NAS',
-    title: 'NAS PC Series',
-    description: 'Compact storage and network-service platforms with multi-drive, multi-LAN, and high-speed uplink options',
+    code: '10G',
+    title: tenGigabitPcCopy.en.title,
+    description: tenGigabitPcCopy.en.description,
     image: commercialCatalog.find(product => product.id === 'mcnas12')!.image,
-    models: commercialCatalog.filter((product) => product.series === 'NAS').map(({ id, name, image }) => ({ id, name, image })),
+    models: commercialCatalog.filter((product) => product.series === '10G').map(({ id, name, image }) => ({ id, name, image })),
   },
   {
     code: 'NAS-MB',
@@ -197,6 +187,21 @@ export default function CategoryPage() {
   const { language, t } = useLanguage();
   const params = useParams();
   const category = params.category as string;
+
+  useEffect(() => {
+    const followMovedSection = () => {
+      const { hash, search } = window.location;
+      if (category === 'commercial-mini-pc' && hash === '#series-nas') {
+        window.location.replace('#series-10g');
+      }
+      if (category === 'firewall-mini-pc' && hash === '#series-10g') {
+        window.location.replace(localizedHref(`/products/commercial-mini-pc${search}#series-10g`, language));
+      }
+    };
+    followMovedSection();
+    window.addEventListener('hashchange', followMovedSection);
+    return () => window.removeEventListener('hashchange', followMovedSection);
+  }, [category, language]);
 
   const catInfo = categoryData[category] || categoryData['industrial-mini-pc'];
   const products = category === 'industrial-mini-pc'
@@ -214,6 +219,11 @@ export default function CategoryPage() {
         ? commercialSeries
         : null;
   const industrialCopy = industrialCategoryCopy[language];
+  const seriesCopy: Record<string, { title: string; description: string }> = {
+    ...industrialCopy.series,
+    '10G': tenGigabitPcCopy[language],
+    'NAS-MB': nasMotherboardCopy[language],
+  };
   const { browse } = categoryUiCopy[language];
 
   const categoryName = categoryNames[category]?.[language] || categoryNames[category]?.en || category;
@@ -270,40 +280,43 @@ export default function CategoryPage() {
 
           {activeSeries ? (
             <div className="space-y-6 md:space-y-8">
-              {activeSeries.map((series) => (
-                <section
-                  id={`series-${series.code.toLowerCase()}`}
-                  key={series.code}
-                  className="relative hover:z-20 focus-within:z-20 scroll-mt-28 rounded-3xl border border-slate-200 bg-white shadow-sm transition-shadow duration-300 hover:shadow-xl hover:shadow-slate-900/10"
-                >
-                  <div className="relative p-6 sm:p-8 lg:p-10">
-                    <div aria-hidden="true" className="pointer-events-none absolute right-8 top-[118px] hidden -translate-y-1/2 select-none text-[9rem] font-black leading-none tracking-[-0.08em] text-slate-950/[0.045] md:block lg:right-12 lg:text-[11rem]">
-                      {series.code === 'NAS-MB' ? 'MB' : series.code}
-                    </div>
-
-                    <div className="relative grid gap-7 md:grid-cols-[190px_minmax(0,1fr)] md:items-center lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-10">
-                      <div className="relative aspect-square w-full max-w-[190px] justify-self-center overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-sm md:max-w-[220px]">
-                        <img src={series.image} alt={`${category === 'industrial-mini-pc' ? industrialCopy.series[series.code as keyof typeof industrialCopy.series].title : series.title} · ${industrialCopy.representativeProduct}`} className="h-full w-full object-contain p-3 transition-transform duration-500 hover:scale-105" />
+              {activeSeries.map((series) => {
+                const { title, description } = seriesCopy[series.code] ?? series;
+                return (
+                  <section
+                    id={`series-${series.code.toLowerCase()}`}
+                    key={series.code}
+                    className="relative hover:z-20 focus-within:z-20 scroll-mt-28 rounded-3xl border border-slate-200 bg-white shadow-sm transition-shadow duration-300 hover:shadow-xl hover:shadow-slate-900/10"
+                  >
+                    <div className="relative p-6 sm:p-8 lg:p-10">
+                      <div aria-hidden="true" className="pointer-events-none absolute right-8 top-[118px] hidden -translate-y-1/2 select-none text-[9rem] font-black leading-none tracking-[-0.08em] text-slate-950/[0.045] md:block lg:right-12 lg:text-[11rem]">
+                        {series.code === 'NAS-MB' ? 'MB' : series.code}
                       </div>
 
-                      <div className="min-w-0 text-center md:pr-36 md:text-left lg:pr-52">
-                        <h3 className="text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl lg:text-5xl">{category === 'industrial-mini-pc' ? industrialCopy.series[series.code as keyof typeof industrialCopy.series].title : series.code === 'NAS-MB' ? nasMotherboardCopy[language].title : series.title}</h3>
-                        <p className="mt-4 max-w-2xl text-lg leading-8 text-slate-600 sm:text-xl">{category === 'industrial-mini-pc' ? industrialCopy.series[series.code as keyof typeof industrialCopy.series].description : series.code === 'NAS-MB' ? nasMotherboardCopy[language].description : series.description}</p>
-                        <p className="mt-5 text-sm font-bold uppercase tracking-normal text-slate-400">
-                          {series.models.length} {series.models.length === 1 ? industrialCopy.currentModel : industrialCopy.currentModels}
-                        </p>
+                      <div className="relative grid gap-7 md:grid-cols-[190px_minmax(0,1fr)] md:items-center lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-10">
+                        <div className="relative aspect-square w-full max-w-[190px] justify-self-center overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-sm md:max-w-[220px]">
+                          <img src={series.image} alt={`${title} · ${industrialCopy.representativeProduct}`} className="h-full w-full object-contain p-3 transition-transform duration-500 hover:scale-105" />
+                        </div>
+
+                        <div className="min-w-0 text-center md:pr-36 md:text-left lg:pr-52">
+                          <h3 className="text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl lg:text-5xl">{title}</h3>
+                          <p className="mt-4 max-w-2xl text-lg leading-8 text-slate-600 sm:text-xl">{description}</p>
+                          <p className="mt-5 text-sm font-bold uppercase tracking-normal text-slate-400">
+                            {series.models.length} {series.models.length === 1 ? industrialCopy.currentModel : industrialCopy.currentModels}
+                          </p>
+                        </div>
+                      </div>
+
+                      <div className="mt-8 border-t border-slate-200 pt-6">
+                        <p className="mb-4 text-xs font-bold uppercase tracking-normal text-slate-400">{industrialCopy.availableModels}</p>
+                        {series.code === 'TPC'
+                          ? <TpcSeriesLinks models={series.models} category={category} language={language} />
+                          : <ModelFamilyLinks models={series.models} category={category} />}
                       </div>
                     </div>
-
-                    <div className="mt-8 border-t border-slate-200 pt-6">
-                      <p className="mb-4 text-xs font-bold uppercase tracking-normal text-slate-400">{industrialCopy.availableModels}</p>
-                      {series.code === 'TPC'
-                        ? <TpcSeriesLinks models={series.models} category={category} language={language} />
-                        : <ModelFamilyLinks models={series.models} category={category} />}
-                    </div>
-                  </div>
-                </section>
-              ))}
+                  </section>
+                );
+              })}
             </div>
           ) : category === 'ai-mini-pc' ? (
             <AiFamilyCards language={language} products={products.map(product => ({ ...product, tagline: aiCategoryCopy[language].products[product.id as keyof typeof aiCategoryCopy.en.products] || product.tagline }))} />

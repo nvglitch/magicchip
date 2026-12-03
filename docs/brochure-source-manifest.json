@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "sourceRoot": "D:\\本地资源库\\电脑相关\\电脑册子归档\\ver2",
-  "observedAtUtc": "2026-12-03T01:15:16.713716+00:00",
+  "observedAtUtc": "2026-12-03T06:27:43.800098+00:00",
   "observationOnly": false,
   "totalPdfCount": 118,
   "inScopePdfCount": 110,
@@ -11,11 +11,12 @@
     "pending-confirmation": 11,
     "retired-by-user": 7,
     "superseded-by-merged-brochure": 22,
+    "superseded-by-relocated-brochure": 13,
     "superseded-by-renamed-brochure": 10,
     "updated": 52,
     "verified-current": 49
   },
-  "previousObservation": "brochure-history/before-2026-12-03-product-update.json",
+  "previousObservation": "brochure-history/before-2026-12-03-10gbe-regroup.json",
   "files": [
     {
       "relativePath": "AIPC/MCAIPC1 brochure.pdf",
@@ -145,19 +146,18 @@
       "modifiedAtUtc": "2026-08-24T10:03:16.024267+00:00",
       "observedSha256": "5a19031618c07d60606c5cc60938c6b4d790d4ce0e9cfd059fd1a5a29c1b9a43",
       "appliedSha256": "5a19031618c07d60606c5cc60938c6b4d790d4ce0e9cfd059fd1a5a29c1b9a43",
-      "excluded": false,
-      "present": true,
-      "status": "verified-current",
-      "changeSincePreviousObservation": "unchanged",
+      "excluded": true,
+      "present": false,
+      "status": "superseded-by-relocated-brochure",
+      "changeSincePreviousObservation": "moved",
       "modelIds": [
         "mcnas100"
       ],
-      "hrefs": [
-        "/products/commercial-mini-pc/mcnas100"
-      ],
+      "hrefs": [],
       "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
       "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
-      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。"
+      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。",
+      "supersededBy": "10Gbe PC系列/MCNAS100 Brochure.pdf"
     },
     {
       "relativePath": "NAS PC/MCNAS11 Brochure.pdf",
@@ -165,19 +165,18 @@
       "modifiedAtUtc": "2026-08-31T09:52:27.063151+00:00",
       "observedSha256": "c9de402e10b8d4d8ff0bdfe53ec522a9ef87e4c874e5e21241c72aafb9fe4745",
       "appliedSha256": "c9de402e10b8d4d8ff0bdfe53ec522a9ef87e4c874e5e21241c72aafb9fe4745",
-      "excluded": false,
-      "present": true,
-      "status": "verified-current",
-      "changeSincePreviousObservation": "unchanged",
+      "excluded": true,
+      "present": false,
+      "status": "superseded-by-relocated-brochure",
+      "changeSincePreviousObservation": "moved",
       "modelIds": [
         "mcnas11"
       ],
-      "hrefs": [
-        "/products/commercial-mini-pc/mcnas11"
-      ],
+      "hrefs": [],
       "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
       "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
-      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。"
+      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。",
+      "supersededBy": "10Gbe PC系列/MCNAS11 Brochure.pdf"
     },
     {
       "relativePath": "NAS PC/MCNAS12 brochure.pdf",
@@ -185,21 +184,20 @@
       "modifiedAtUtc": "2026-11-17T03:07:41.855841+00:00",
       "observedSha256": "e4bbcf0c2de96bc5e3e9f335e2ccbfe78c3a49a72de27ee5c0f47c779fcb2066",
       "appliedSha256": "e4bbcf0c2de96bc5e3e9f335e2ccbfe78c3a49a72de27ee5c0f47c779fcb2066",
-      "excluded": false,
-      "present": true,
-      "status": "updated",
-      "changeSincePreviousObservation": "unchanged",
+      "excluded": true,
+      "present": false,
+      "status": "superseded-by-relocated-brochure",
+      "changeSincePreviousObservation": "moved",
       "modelIds": [
         "mcnas12"
       ],
-      "hrefs": [
-        "/products/commercial-mini-pc/mcnas12"
-      ],
+      "hrefs": [],
       "reviewedAtUtc": "2026-11-19T02:12:01.644178+00:00",
       "appliedAtUtc": "2026-11-19T02:12:01.644178+00:00",
       "notes": "2026-11-19 按新版同步 CPU 清单、Alder Lake-U / Raptor Lake-U、核显类别、PCIe 4.0 ×4、154.6 × 131.7 × 60 mm、前后面板定义及双天线接口。完整五语参数与正反面图接入同一产品记录，默认展示网络接口后面板。 已通过 20 个五语详情页、12 个资源、168 条产品/SKU 搜索回归及生产构建，并目视检查代表性页面。",
       "previousSha256": "82f6b243c9ced584c9571082fb6ed063427ea9daeed9c3abcd531f4c1d2cf62a",
-      "observedAtUtc": "2026-11-19T02:12:01.644178+00:00"
+      "observedAtUtc": "2026-11-19T02:12:01.644178+00:00",
+      "supersededBy": "10Gbe PC系列/MCNAS12 brochure.pdf"
     },
     {
       "relativePath": "NAS PC/MCNAS14A brochure.pdf",
@@ -207,19 +205,18 @@
       "modifiedAtUtc": "2026-08-19T06:17:35.139224+00:00",
       "observedSha256": "fc7507eb67f0f47af6a6aee5e7b0e79c3633bc4224c914e987c3430977467693",
       "appliedSha256": "fc7507eb67f0f47af6a6aee5e7b0e79c3633bc4224c914e987c3430977467693",
-      "excluded": false,
-      "present": true,
-      "status": "verified-current",
-      "changeSincePreviousObservation": "unchanged",
+      "excluded": true,
+      "present": false,
+      "status": "superseded-by-relocated-brochure",
+      "changeSincePreviousObservation": "moved",
       "modelIds": [
         "mcnas14a"
       ],
-      "hrefs": [
-        "/products/commercial-mini-pc/mcnas14a"
-      ],
+      "hrefs": [],
       "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
       "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
-      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。"
+      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。",
+      "supersededBy": "10Gbe PC系列/MCNAS14A brochure.pdf"
     },
     {
       "relativePath": "NAS PC/MCNAS14B brochure.pdf",
@@ -227,19 +224,18 @@
       "modifiedAtUtc": "2026-08-19T06:17:35.172862+00:00",
       "observedSha256": "656b4eed8c1ec883f77bd0c0c1c874b6b8dbeeaedc5b819c2230344433631a33",
       "appliedSha256": "656b4eed8c1ec883f77bd0c0c1c874b6b8dbeeaedc5b819c2230344433631a33",
-      "excluded": false,
-      "present": true,
-      "status": "verified-current",
-      "changeSincePreviousObservation": "unchanged",
+      "excluded": true,
+      "present": false,
+      "status": "superseded-by-relocated-brochure",
+      "changeSincePreviousObservation": "moved",
       "modelIds": [
         "mcnas14b"
       ],
-      "hrefs": [
-        "/products/commercial-mini-pc/mcnas14b"
-      ],
+      "hrefs": [],
       "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
       "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
-      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。"
+      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。",
+      "supersededBy": "10Gbe PC系列/MCNAS14B brochure.pdf"
     },
     {
       "relativePath": "NAS PC/MCNASH10 brochure.pdf",
@@ -247,19 +243,18 @@
       "modifiedAtUtc": "2026-08-24T10:03:17.016349+00:00",
       "observedSha256": "85eb3146381f35f6365f496c2e6eb74c5940c92679afb6a1bf245ab076f4381e",
       "appliedSha256": "85eb3146381f35f6365f496c2e6eb74c5940c92679afb6a1bf245ab076f4381e",
-      "excluded": false,
-      "present": true,
-      "status": "verified-current",
-      "changeSincePreviousObservation": "unchanged",
+      "excluded": true,
+      "present": false,
+      "status": "superseded-by-relocated-brochure",
+      "changeSincePreviousObservation": "moved",
       "modelIds": [
         "mcnash10"
       ],
-      "hrefs": [
-        "/products/commercial-mini-pc/mcnash10"
-      ],
+      "hrefs": [],
       "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
       "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
-      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。"
+      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。",
+      "supersededBy": "10Gbe PC系列/MCNASH10 brochure.pdf"
     },
     {
       "relativePath": "NAS PC/MCNASH14 brochure.pdf",
@@ -267,39 +262,37 @@
       "modifiedAtUtc": "2026-09-11T09:37:14.231798+00:00",
       "observedSha256": "e770b3f2c708e7fcc2654a3aa70ec8e3aa9b686acefbd7fbebd0f634e65bf180",
       "appliedSha256": "e770b3f2c708e7fcc2654a3aa70ec8e3aa9b686acefbd7fbebd0f634e65bf180",
-      "excluded": false,
-      "present": true,
-      "status": "updated",
-      "changeSincePreviousObservation": "unchanged",
+      "excluded": true,
+      "present": false,
+      "status": "superseded-by-relocated-brochure",
+      "changeSincePreviousObservation": "moved",
       "modelIds": [
         "mcnash14"
       ],
-      "hrefs": [
-        "/products/commercial-mini-pc/mcnash14"
-      ],
+      "hrefs": [],
       "reviewedAtUtc": "2026-09-14T01:18:26.161721+00:00",
       "appliedAtUtc": "2026-09-14T01:18:26.161721+00:00",
-      "notes": "2026-09-14 已核对来源、参数、裁切图片及缩略图，完成生产构建和搜索验证。面板以接口类型命名，避免册子正反面标签与图片顺序不一致。"
+      "notes": "2026-09-14 已核对来源、参数、裁切图片及缩略图，完成生产构建和搜索验证。面板以接口类型命名，避免册子正反面标签与图片顺序不一致。",
+      "supersededBy": "10Gbe PC系列/MCNASH14 brochure.pdf"
     },
     {
       "appliedSha256": "5931f9dcf3e6a606f4c51e962ea0dc09a9e0e5671abc6db07654c8042e6428fc",
-      "status": "updated",
+      "status": "superseded-by-relocated-brochure",
       "appliedAtUtc": "2026-09-14T01:18:26.161721+00:00",
       "reviewedAtUtc": "2026-09-14T01:18:26.161721+00:00",
       "modelIds": [
         "mcnash15"
       ],
-      "hrefs": [
-        "/products/commercial-mini-pc/mcnash15"
-      ],
+      "hrefs": [],
       "notes": "2026-09-14 已核对来源、参数、裁切图片及缩略图，完成生产构建和搜索验证。面板以接口类型命名，避免册子正反面标签与图片顺序不一致。",
       "relativePath": "NAS PC/MCNASH15 brochure.pdf",
-      "present": true,
-      "excluded": false,
+      "present": false,
+      "excluded": true,
       "sizeBytes": 1174993,
       "modifiedAtUtc": "2026-09-11T10:13:46.135587+00:00",
       "observedSha256": "5931f9dcf3e6a606f4c51e962ea0dc09a9e0e5671abc6db07654c8042e6428fc",
-      "changeSincePreviousObservation": "unchanged"
+      "changeSincePreviousObservation": "moved",
+      "supersededBy": "软路由SR/MCNASH15 brochure.pdf"
     },
     {
       "relativePath": "NAS PC/MCNASH9 brochure.pdf",
@@ -307,19 +300,18 @@
       "modifiedAtUtc": "2026-08-24T10:03:18.439463+00:00",
       "observedSha256": "4282397e6476d61e34eb1f4ae93c0244cc9f28482267a21872ce577cea9a7d52",
       "appliedSha256": "4282397e6476d61e34eb1f4ae93c0244cc9f28482267a21872ce577cea9a7d52",
-      "excluded": false,
-      "present": true,
-      "status": "verified-current",
-      "changeSincePreviousObservation": "unchanged",
+      "excluded": true,
+      "present": false,
+      "status": "superseded-by-relocated-brochure",
+      "changeSincePreviousObservation": "moved",
       "modelIds": [
         "mcnash9"
       ],
-      "hrefs": [
-        "/products/commercial-mini-pc/mcnash9"
-      ],
+      "hrefs": [],
       "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
       "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
-      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。"
+      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。",
+      "supersededBy": "10Gbe PC系列/MCNASH9 brochure.pdf"
     },
     {
       "relativePath": "NAS主板/NASD2700 brochure.pdf",
@@ -1653,7 +1645,7 @@
       "excluded": false,
       "present": true,
       "status": "pending-confirmation",
-      "changeSincePreviousObservation": "modified",
+      "changeSincePreviousObservation": "unchanged",
       "modelIds": [
         "mcipce1"
       ],
@@ -2721,19 +2713,18 @@
       "modifiedAtUtc": "2026-08-24T10:03:15.391340+00:00",
       "observedSha256": "c4bbb835ae2af2d3dec2253fdee39ad7c70f3ddee2fbecdd9cb6c54806648acd",
       "appliedSha256": "c4bbb835ae2af2d3dec2253fdee39ad7c70f3ddee2fbecdd9cb6c54806648acd",
-      "excluded": false,
-      "present": true,
-      "status": "verified-current",
-      "changeSincePreviousObservation": "unchanged",
+      "excluded": true,
+      "present": false,
+      "status": "superseded-by-relocated-brochure",
+      "changeSincePreviousObservation": "moved",
       "modelIds": [
         "mcr10"
       ],
-      "hrefs": [
-        "/products/firewall-mini-pc/mcr10"
-      ],
+      "hrefs": [],
       "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
       "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
-      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。"
+      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。",
+      "supersededBy": "10Gbe PC系列/MCR10 Brochure.pdf"
     },
     {
       "relativePath": "软路由SR/MCR20 brochure.pdf",
@@ -2741,19 +2732,18 @@
       "modifiedAtUtc": "2026-08-24T10:03:21.638834+00:00",
       "observedSha256": "60c5475b60d70d34c399766887266d874465e040dc2cc8788b9fb090770525b8",
       "appliedSha256": "60c5475b60d70d34c399766887266d874465e040dc2cc8788b9fb090770525b8",
-      "excluded": false,
-      "present": true,
-      "status": "verified-current",
-      "changeSincePreviousObservation": "unchanged",
+      "excluded": true,
+      "present": false,
+      "status": "superseded-by-relocated-brochure",
+      "changeSincePreviousObservation": "moved",
       "modelIds": [
         "mcr20"
       ],
-      "hrefs": [
-        "/products/firewall-mini-pc/mcr20"
-      ],
+      "hrefs": [],
       "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
       "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
-      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。"
+      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。",
+      "supersededBy": "10Gbe PC系列/MCR20 brochure.pdf"
     },
     {
       "relativePath": "软路由SR/MCSR613U Brochure.pdf",
@@ -2906,20 +2896,19 @@
       "modifiedAtUtc": "2026-11-03T07:42:56.645650+00:00",
       "observedSha256": "40c4d2eb5b1e6bddb27586361c134b981608c964600f1187844e52ba65b2e877",
       "appliedSha256": "40c4d2eb5b1e6bddb27586361c134b981608c964600f1187844e52ba65b2e877",
-      "excluded": false,
-      "present": true,
-      "status": "updated",
-      "changeSincePreviousObservation": "unchanged",
+      "excluded": true,
+      "present": false,
+      "status": "superseded-by-relocated-brochure",
+      "changeSincePreviousObservation": "moved",
       "modelIds": [
         "mcsrc26"
       ],
-      "hrefs": [
-        "/products/firewall-mini-pc/mcsrc26"
-      ],
+      "hrefs": [],
       "reviewedAtUtc": "2026-11-03T08:13:18.668086+00:00",
       "appliedAtUtc": "2026-11-03T08:13:18.668086+00:00",
       "notes": "用户指定目录与固定库册子指纹一致；已核对中英文原始资料，新增软路由/防火墙 10G 系列独立详情页、五语参数与图片、搜索及 SEO。RJ45 console 与 LAN 分开；Type-C 为视频和 5V/3A 输出。Wi-Fi 槽仅公布 M.2，不猜测源文 2232 的模块长度；无线模块注明可选，不承诺未经验证的软件吞吐。 2026-11-03：按用户提亮后的新版册子刷新正反面图片、背面主图及 640x400 型号缩略图；保留原裁切与蒙版。已复核参数与现有网站一致，仅推进图片和来源指纹。构建、168 条搜索回归、五语详情、三个图片字节核对和浏览器主图放大检查通过；390px 手机图片加载正常且无横向溢出。原始 PDF 只读。",
-      "previousSha256": "8b3b1bb4a4734155bbb513d5ab3487c524f6144de36f6be0bfd8b32a722d1313"
+      "previousSha256": "8b3b1bb4a4734155bbb513d5ab3487c524f6144de36f6be0bfd8b32a722d1313",
+      "supersededBy": "10Gbe PC系列/MCSRC26 brochure.pdf"
     },
     {
       "relativePath": "软路由SR/MCSRG1 Brochure.pdf",
@@ -3017,19 +3006,18 @@
       "modifiedAtUtc": "2026-08-24T10:03:24.674139+00:00",
       "observedSha256": "02d4a9412c0ddfd666327fe283a0b7d53eeabd7342d1da7d19d6da5ddce0ea99",
       "appliedSha256": "02d4a9412c0ddfd666327fe283a0b7d53eeabd7342d1da7d19d6da5ddce0ea99",
-      "excluded": false,
-      "present": true,
-      "status": "verified-current",
-      "changeSincePreviousObservation": "unchanged",
+      "excluded": true,
+      "present": false,
+      "status": "superseded-by-relocated-brochure",
+      "changeSincePreviousObservation": "moved",
       "modelIds": [
         "mcsrh15"
       ],
-      "hrefs": [
-        "/products/firewall-mini-pc/mcsrh15"
-      ],
+      "hrefs": [],
       "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
       "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
-      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。"
+      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。",
+      "supersededBy": "10Gbe PC系列/MCSRH15 brochure.pdf"
     },
     {
       "relativePath": "软路由SR/MCSRH30X brochure.pdf",
@@ -3299,6 +3287,295 @@
       "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
       "notes": "MCSR613U 与 New_MCSR613U 两册 CPU、内存等配置存在差异，未擅自选择或合并冲突配置。 2026-10-13：来源文件名已消失，现有 MCSR613U 页面保留；用户暂缓 N4，未据文件删除自动下架或选择冲突配置。",
       "partialUpdate": true
+    },
+    {
+      "relativePath": "10Gbe PC系列/MCNAS100 Brochure.pdf",
+      "sizeBytes": 605187,
+      "modifiedAtUtc": "2026-08-24T10:03:16.024267+00:00",
+      "observedSha256": "5a19031618c07d60606c5cc60938c6b4d790d4ce0e9cfd059fd1a5a29c1b9a43",
+      "appliedSha256": "5a19031618c07d60606c5cc60938c6b4d790d4ce0e9cfd059fd1a5a29c1b9a43",
+      "excluded": false,
+      "present": true,
+      "status": "verified-current",
+      "changeSincePreviousObservation": "moved",
+      "modelIds": [
+        "mcnas100"
+      ],
+      "hrefs": [
+        "/products/commercial-mini-pc/mcnas100"
+      ],
+      "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。",
+      "movedFrom": "NAS PC/MCNAS100 Brochure.pdf",
+      "lastLocationReviewAtUtc": "2026-12-03T07:11:52.780631+00:00"
+    },
+    {
+      "relativePath": "10Gbe PC系列/MCNAS11 Brochure.pdf",
+      "sizeBytes": 1081089,
+      "modifiedAtUtc": "2026-08-31T09:52:27.063151+00:00",
+      "observedSha256": "c9de402e10b8d4d8ff0bdfe53ec522a9ef87e4c874e5e21241c72aafb9fe4745",
+      "appliedSha256": "c9de402e10b8d4d8ff0bdfe53ec522a9ef87e4c874e5e21241c72aafb9fe4745",
+      "excluded": false,
+      "present": true,
+      "status": "verified-current",
+      "changeSincePreviousObservation": "moved",
+      "modelIds": [
+        "mcnas11"
+      ],
+      "hrefs": [
+        "/products/commercial-mini-pc/mcnas11"
+      ],
+      "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。",
+      "movedFrom": "NAS PC/MCNAS11 Brochure.pdf",
+      "lastLocationReviewAtUtc": "2026-12-03T07:11:52.780631+00:00"
+    },
+    {
+      "relativePath": "10Gbe PC系列/MCNAS12 brochure.pdf",
+      "sizeBytes": 1957048,
+      "modifiedAtUtc": "2026-11-17T03:07:41.855841+00:00",
+      "observedSha256": "e4bbcf0c2de96bc5e3e9f335e2ccbfe78c3a49a72de27ee5c0f47c779fcb2066",
+      "appliedSha256": "e4bbcf0c2de96bc5e3e9f335e2ccbfe78c3a49a72de27ee5c0f47c779fcb2066",
+      "excluded": false,
+      "present": true,
+      "status": "updated",
+      "changeSincePreviousObservation": "moved",
+      "modelIds": [
+        "mcnas12"
+      ],
+      "hrefs": [
+        "/products/commercial-mini-pc/mcnas12"
+      ],
+      "reviewedAtUtc": "2026-11-19T02:12:01.644178+00:00",
+      "appliedAtUtc": "2026-11-19T02:12:01.644178+00:00",
+      "notes": "2026-11-19 按新版同步 CPU 清单、Alder Lake-U / Raptor Lake-U、核显类别、PCIe 4.0 ×4、154.6 × 131.7 × 60 mm、前后面板定义及双天线接口。完整五语参数与正反面图接入同一产品记录，默认展示网络接口后面板。 已通过 20 个五语详情页、12 个资源、168 条产品/SKU 搜索回归及生产构建，并目视检查代表性页面。",
+      "previousSha256": "82f6b243c9ced584c9571082fb6ed063427ea9daeed9c3abcd531f4c1d2cf62a",
+      "observedAtUtc": "2026-11-19T02:12:01.644178+00:00",
+      "movedFrom": "NAS PC/MCNAS12 brochure.pdf",
+      "lastLocationReviewAtUtc": "2026-12-03T07:11:52.780631+00:00"
+    },
+    {
+      "relativePath": "10Gbe PC系列/MCNAS14A brochure.pdf",
+      "sizeBytes": 1031499,
+      "modifiedAtUtc": "2026-08-19T06:17:35.139224+00:00",
+      "observedSha256": "fc7507eb67f0f47af6a6aee5e7b0e79c3633bc4224c914e987c3430977467693",
+      "appliedSha256": "fc7507eb67f0f47af6a6aee5e7b0e79c3633bc4224c914e987c3430977467693",
+      "excluded": false,
+      "present": true,
+      "status": "verified-current",
+      "changeSincePreviousObservation": "moved",
+      "modelIds": [
+        "mcnas14a"
+      ],
+      "hrefs": [
+        "/products/commercial-mini-pc/mcnas14a"
+      ],
+      "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。",
+      "movedFrom": "NAS PC/MCNAS14A brochure.pdf",
+      "lastLocationReviewAtUtc": "2026-12-03T07:11:52.780631+00:00"
+    },
+    {
+      "relativePath": "10Gbe PC系列/MCNAS14B brochure.pdf",
+      "sizeBytes": 1052185,
+      "modifiedAtUtc": "2026-08-19T06:17:35.172862+00:00",
+      "observedSha256": "656b4eed8c1ec883f77bd0c0c1c874b6b8dbeeaedc5b819c2230344433631a33",
+      "appliedSha256": "656b4eed8c1ec883f77bd0c0c1c874b6b8dbeeaedc5b819c2230344433631a33",
+      "excluded": false,
+      "present": true,
+      "status": "verified-current",
+      "changeSincePreviousObservation": "moved",
+      "modelIds": [
+        "mcnas14b"
+      ],
+      "hrefs": [
+        "/products/commercial-mini-pc/mcnas14b"
+      ],
+      "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。",
+      "movedFrom": "NAS PC/MCNAS14B brochure.pdf",
+      "lastLocationReviewAtUtc": "2026-12-03T07:11:52.780631+00:00"
+    },
+    {
+      "relativePath": "10Gbe PC系列/MCNASH10 brochure.pdf",
+      "sizeBytes": 727429,
+      "modifiedAtUtc": "2026-08-24T10:03:17.016349+00:00",
+      "observedSha256": "85eb3146381f35f6365f496c2e6eb74c5940c92679afb6a1bf245ab076f4381e",
+      "appliedSha256": "85eb3146381f35f6365f496c2e6eb74c5940c92679afb6a1bf245ab076f4381e",
+      "excluded": false,
+      "present": true,
+      "status": "verified-current",
+      "changeSincePreviousObservation": "moved",
+      "modelIds": [
+        "mcnash10"
+      ],
+      "hrefs": [
+        "/products/commercial-mini-pc/mcnash10"
+      ],
+      "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。",
+      "movedFrom": "NAS PC/MCNASH10 brochure.pdf",
+      "lastLocationReviewAtUtc": "2026-12-03T07:11:52.780631+00:00"
+    },
+    {
+      "relativePath": "10Gbe PC系列/MCNASH14 brochure.pdf",
+      "sizeBytes": 2285076,
+      "modifiedAtUtc": "2026-09-11T09:37:14.231798+00:00",
+      "observedSha256": "e770b3f2c708e7fcc2654a3aa70ec8e3aa9b686acefbd7fbebd0f634e65bf180",
+      "appliedSha256": "e770b3f2c708e7fcc2654a3aa70ec8e3aa9b686acefbd7fbebd0f634e65bf180",
+      "excluded": false,
+      "present": true,
+      "status": "updated",
+      "changeSincePreviousObservation": "moved",
+      "modelIds": [
+        "mcnash14"
+      ],
+      "hrefs": [
+        "/products/commercial-mini-pc/mcnash14"
+      ],
+      "reviewedAtUtc": "2026-09-14T01:18:26.161721+00:00",
+      "appliedAtUtc": "2026-09-14T01:18:26.161721+00:00",
+      "notes": "2026-09-14 已核对来源、参数、裁切图片及缩略图，完成生产构建和搜索验证。面板以接口类型命名，避免册子正反面标签与图片顺序不一致。",
+      "movedFrom": "NAS PC/MCNASH14 brochure.pdf",
+      "lastLocationReviewAtUtc": "2026-12-03T07:11:52.780631+00:00"
+    },
+    {
+      "relativePath": "10Gbe PC系列/MCNASH9 brochure.pdf",
+      "sizeBytes": 662352,
+      "modifiedAtUtc": "2026-08-24T10:03:18.439463+00:00",
+      "observedSha256": "4282397e6476d61e34eb1f4ae93c0244cc9f28482267a21872ce577cea9a7d52",
+      "appliedSha256": "4282397e6476d61e34eb1f4ae93c0244cc9f28482267a21872ce577cea9a7d52",
+      "excluded": false,
+      "present": true,
+      "status": "verified-current",
+      "changeSincePreviousObservation": "moved",
+      "modelIds": [
+        "mcnash9"
+      ],
+      "hrefs": [
+        "/products/firewall-mini-pc/mcnash9"
+      ],
+      "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。 2026-12-03 核对正面图和整份参数表。标准双 2.5GbE RJ45，可扩展至四个 LAN，册子未提供 SFP 选配。按用户指示归 SR 双网口组。",
+      "movedFrom": "NAS PC/MCNASH9 brochure.pdf",
+      "lastLocationReviewAtUtc": "2026-12-03T07:11:52.780631+00:00"
+    },
+    {
+      "relativePath": "10Gbe PC系列/MCR10 Brochure.pdf",
+      "sizeBytes": 935692,
+      "modifiedAtUtc": "2026-08-24T10:03:15.391340+00:00",
+      "observedSha256": "c4bbb835ae2af2d3dec2253fdee39ad7c70f3ddee2fbecdd9cb6c54806648acd",
+      "appliedSha256": "c4bbb835ae2af2d3dec2253fdee39ad7c70f3ddee2fbecdd9cb6c54806648acd",
+      "excluded": false,
+      "present": true,
+      "status": "verified-current",
+      "changeSincePreviousObservation": "moved",
+      "modelIds": [
+        "mcr10"
+      ],
+      "hrefs": [
+        "/products/commercial-mini-pc/mcr10"
+      ],
+      "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。 2026-12-03 随册子归入商业机的 10GbE PC 组。",
+      "movedFrom": "软路由SR/MCR10 Brochure.pdf",
+      "lastLocationReviewAtUtc": "2026-12-03T07:11:52.780631+00:00"
+    },
+    {
+      "relativePath": "10Gbe PC系列/MCR20 brochure.pdf",
+      "sizeBytes": 14547739,
+      "modifiedAtUtc": "2026-08-24T10:03:21.638834+00:00",
+      "observedSha256": "60c5475b60d70d34c399766887266d874465e040dc2cc8788b9fb090770525b8",
+      "appliedSha256": "60c5475b60d70d34c399766887266d874465e040dc2cc8788b9fb090770525b8",
+      "excluded": false,
+      "present": true,
+      "status": "verified-current",
+      "changeSincePreviousObservation": "moved",
+      "modelIds": [
+        "mcr20"
+      ],
+      "hrefs": [
+        "/products/commercial-mini-pc/mcr20"
+      ],
+      "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。 2026-12-03 随册子归入商业机的 10GbE PC 组。",
+      "movedFrom": "软路由SR/MCR20 brochure.pdf",
+      "lastLocationReviewAtUtc": "2026-12-03T07:11:52.780631+00:00"
+    },
+    {
+      "relativePath": "10Gbe PC系列/MCSRC26 brochure.pdf",
+      "sizeBytes": 5742912,
+      "modifiedAtUtc": "2026-11-03T07:42:56.645650+00:00",
+      "observedSha256": "40c4d2eb5b1e6bddb27586361c134b981608c964600f1187844e52ba65b2e877",
+      "appliedSha256": "40c4d2eb5b1e6bddb27586361c134b981608c964600f1187844e52ba65b2e877",
+      "excluded": false,
+      "present": true,
+      "status": "updated",
+      "changeSincePreviousObservation": "moved",
+      "modelIds": [
+        "mcsrc26"
+      ],
+      "hrefs": [
+        "/products/commercial-mini-pc/mcsrc26"
+      ],
+      "reviewedAtUtc": "2026-11-03T08:13:18.668086+00:00",
+      "appliedAtUtc": "2026-11-03T08:13:18.668086+00:00",
+      "notes": "用户指定目录与固定库册子指纹一致；已核对中英文原始资料，新增软路由/防火墙 10G 系列独立详情页、五语参数与图片、搜索及 SEO。RJ45 console 与 LAN 分开；Type-C 为视频和 5V/3A 输出。Wi-Fi 槽仅公布 M.2，不猜测源文 2232 的模块长度；无线模块注明可选，不承诺未经验证的软件吞吐。 2026-11-03：按用户提亮后的新版册子刷新正反面图片、背面主图及 640x400 型号缩略图；保留原裁切与蒙版。已复核参数与现有网站一致，仅推进图片和来源指纹。构建、168 条搜索回归、五语详情、三个图片字节核对和浏览器主图放大检查通过；390px 手机图片加载正常且无横向溢出。原始 PDF 只读。 2026-12-03 随册子归入商业机的 10GbE PC 组。",
+      "previousSha256": "8b3b1bb4a4734155bbb513d5ab3487c524f6144de36f6be0bfd8b32a722d1313",
+      "movedFrom": "软路由SR/MCSRC26 brochure.pdf",
+      "lastLocationReviewAtUtc": "2026-12-03T07:11:52.780631+00:00"
+    },
+    {
+      "relativePath": "10Gbe PC系列/MCSRH15 brochure.pdf",
+      "sizeBytes": 831070,
+      "modifiedAtUtc": "2026-08-24T10:03:24.674139+00:00",
+      "observedSha256": "02d4a9412c0ddfd666327fe283a0b7d53eeabd7342d1da7d19d6da5ddce0ea99",
+      "appliedSha256": "02d4a9412c0ddfd666327fe283a0b7d53eeabd7342d1da7d19d6da5ddce0ea99",
+      "excluded": false,
+      "present": true,
+      "status": "verified-current",
+      "changeSincePreviousObservation": "moved",
+      "modelIds": [
+        "mcsrh15"
+      ],
+      "hrefs": [
+        "/products/commercial-mini-pc/mcsrh15"
+      ],
+      "reviewedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
+      "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。 2026-12-03 随册子归入商业机的 10GbE PC 组。",
+      "movedFrom": "软路由SR/MCSRH15 brochure.pdf",
+      "lastLocationReviewAtUtc": "2026-12-03T07:11:52.780631+00:00"
+    },
+    {
+      "appliedSha256": "5931f9dcf3e6a606f4c51e962ea0dc09a9e0e5671abc6db07654c8042e6428fc",
+      "status": "updated",
+      "appliedAtUtc": "2026-09-14T01:18:26.161721+00:00",
+      "reviewedAtUtc": "2026-09-14T01:18:26.161721+00:00",
+      "modelIds": [
+        "mcnash15"
+      ],
+      "hrefs": [
+        "/products/commercial-mini-pc/mcnash15"
+      ],
+      "notes": "2026-09-14 已核对来源、参数、裁切图片及缩略图，完成生产构建和搜索验证。面板以接口类型命名，避免册子正反面标签与图片顺序不一致。 2026-12-03 确认标准六口 2.5GbE，-2S 和 -4S 选配分别加两个和四个 10G SFP+。按用户指示归商业机 10GbE PC 组。",
+      "relativePath": "软路由SR/MCNASH15 brochure.pdf",
+      "present": true,
+      "excluded": false,
+      "sizeBytes": 1174993,
+      "modifiedAtUtc": "2026-09-11T10:13:46.135587+00:00",
+      "observedSha256": "5931f9dcf3e6a606f4c51e962ea0dc09a9e0e5671abc6db07654c8042e6428fc",
+      "changeSincePreviousObservation": "moved",
+      "movedFrom": "NAS PC/MCNASH15 brochure.pdf",
+      "lastLocationReviewAtUtc": "2026-12-03T07:11:52.780631+00:00"
     }
   ]
 }

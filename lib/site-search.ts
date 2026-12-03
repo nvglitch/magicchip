@@ -13,6 +13,7 @@ import { commercialLegacyNames } from '@/lib/commercial-product-aliases';
 import { mergeSpecifications } from '@/lib/product-specifications';
 import { firewallLegacyNames } from '@/lib/firewall-product-aliases';
 import { nasMotherboardCopy } from '@/lib/nas-motherboard-copy';
+import { tenGigabitPcCopy } from '@/lib/ten-gigabit-pc-copy';
 import { articlePaths, getPublishedArticles } from '@/lib/editorial';
 import { editorialCopy } from '@/lib/editorial-copy';
 
@@ -52,9 +53,7 @@ const catalogIndustrialSearchEntries: SearchEntry[] = industrialCatalog
     image: sku.image,
     specs: mergeSpecifications(item.specs, sku.specs),
   })) || [])]);
-const curatedFirewallSearchIds = new Set(['mcr20']);
 const catalogFirewallSearchEntries: SearchEntry[] = firewallCatalog
-  .filter((item) => !curatedFirewallSearchIds.has(item.id))
   .flatMap((item): SearchEntry[] => [{
     title: item.name,
     description: item.tagline,
@@ -77,19 +76,25 @@ const catalogFirewallSearchEntries: SearchEntry[] = firewallCatalog
     type: 'product', keywords: [item.name, sku.label, ...sku.legacyNames],
     image: sku.image, specs: mergeSpecifications(item.specs, sku.specs),
   })) || [])]);
-const catalogCommercialSearchEntries: SearchEntry[] = commercialCatalog.map((item) => ({
+const tenGigabitPcKeywords = Object.values(tenGigabitPcCopy).flatMap(copy => copy.keywords);
+const catalogCommercialSearchEntries: SearchEntry[] = commercialCatalog.filter(item => item.id !== 'mcr20').map((item) => ({
   title: item.name,
   description: item.tagline,
   href: `/products/commercial-mini-pc/${item.id}`,
   type: 'product',
   keywords: [
     'commercial mini pc',
-    item.series === 'NAS-MB' ? 'nas motherboard storage system integration' : item.series === 'NAS' ? 'nas pc storage server' : 'desktop mini pc',
+    item.series === 'NAS-MB' ? 'nas motherboard storage system integration' : item.series === '10G' ? 'network appliance storage server' : 'desktop mini pc',
+    ...(item.series === '10G' ? tenGigabitPcKeywords : []),
+    ...(item.series === '10G' && item.id.startsWith('mcnas') ? ['nas pc'] : []),
     ...(item.series === 'NAS-MB' ? Object.values(nasMotherboardCopy).flatMap(copy => copy.keywords).filter(keyword => !/mini.?itx/i.test(keyword) || item.specs.some(spec => /mini.?itx/i.test(spec.value))) : []),
     `${item.series.toLowerCase()} series`,
     item.name.toLowerCase(),
     ...(commercialLegacyNames[item.id] || []),
-    ...Object.values(item.translations || {}).flatMap(copy => [copy.tagline, ...copy.highlights, ...copy.specs.map(spec => `${spec.label} ${spec.value}`)]),
+    ...Object.values(item.translations || {}).flatMap(copy => [
+      copy.tagline, ...copy.highlights, ...copy.specs.map(spec => `${spec.label} ${spec.value}`),
+      ...(item.series === '10G' ? [copy.description, ...(copy.features || []).map(feature => `${feature.title} ${feature.description}`)] : []),
+    ]),
   ],
   image: item.image,
 }));
@@ -156,9 +161,9 @@ const baseSearchIndex: SearchEntry[] = [
   {
     title: 'MCR20',
     description: 'Fanless network appliance with dual 10GbE, dual 2.5GbE, DDR5, and flexible storage.',
-    href: '/products/firewall-mini-pc/mcr20',
+    href: '/products/commercial-mini-pc/mcr20',
     type: 'product',
-    keywords: ['firewall mini pc', '10gbe', '2.5gbe', 'router', 'vpn', 'sd-wan', 'gateway'],
+    keywords: ['commercial mini pc', '10gbe', '2.5gbe', 'router', 'vpn', 'sd-wan', 'gateway', ...tenGigabitPcKeywords],
     image: '/assets/products/firewall/mcr20/images/1.jpg',
   },
   {

@@ -1,7 +1,7 @@
 {
   "id": "mcnash15",
   "name": "MCNASH15",
-  "series": "NAS",
+  "series": "10G",
   "tagline": "Intel Core Ultra NAS PC with six 2.5GbE ports and optional 10G SFP+",
   "description": "MCNASH15 offers Intel Core Ultra 155H / 165H / 185H processor options, up to 96GB DDR5, six Intel i226 2.5GbE ports, dual M.2 PCIe storage and SATA. The standard H15-155H-6L configuration can be ordered with two or four additional 10G SFP+ ports. The 165 x 154 x 78 mm enclosure uses 19V DC input.",
   "highlights": [
@@ -110,7 +110,7 @@
       "value": "Standard: H15-155H-6L (6 x 2.5 GbE) Optional: H15-155H-6L-2S (+2 x 10G SFP+) / H15-155H-6L-4S (+4 x 10G SFP+)"
     }
   ],
-  "sourceBrochure": "NAS PC/MCNASH15 brochure.pdf",
+  "sourceBrochure": "软路由SR/MCNASH15 brochure.pdf",
   "sourceSha256": "5931f9dcf3e6a606f4c51e962ea0dc09a9e0e5671abc6db07654c8042e6428fc",
   "category": "commercial-mini-pc",
   "images": [

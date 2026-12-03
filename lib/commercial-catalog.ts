@@ -1,7 +1,9 @@
 import mcnas12 from '@/content/products/items/mcnas12.json';
+import mcnash14 from '@/content/products/items/mcnash14.json';
+import mcnash15 from '@/content/products/items/mcnash15.json';
 import mcnucM1 from '@/content/products/items/mcnucm1.json';
 import mcnuc5 from '@/content/products/items/mcnuc-5.json';
-import { nasSeptemberUpdates } from '@/lib/nas-september-updates';
+import { commercialNetworkProducts } from '@/lib/commercial-network-products';
 import { applyBrochureSpecCorrections } from '@/lib/brochure-spec-corrections';
 import { brochureUpdates } from '@/lib/brochure-updates';
 import { commercialBrochureProducts } from '@/lib/brochure-products';
@@ -10,7 +12,7 @@ import { mcmqrSeries } from '@/lib/mcmqr-series';
 import { mcnDesktopProducts } from '@/lib/mcn-desktop-products';
 import type { CatalogProductFeature, CatalogProductCopy, CatalogProductTranslations } from '@/lib/catalog-product-copy';
 
-export type CommercialSeriesCode = 'DPC' | 'NAS' | 'NAS-MB';
+export type CommercialSeriesCode = 'DPC' | '10G' | 'NAS-MB';
 
 export type CommercialCatalogSpec = { label: string; value: string };
 export type CommercialCatalogFeature = CatalogProductFeature;
@@ -40,7 +42,9 @@ export type CommercialCatalogItem = {
 // Product facts and images are extracted from the supplied product brochures.
 export const commercialCatalog: CommercialCatalogItem[] = [
   ...commercialBrochureProducts,
-  ...nasSeptemberUpdates,
+  mcnash14 as CommercialCatalogItem,
+  mcnash15 as CommercialCatalogItem,
+  ...commercialNetworkProducts,
   ...nasMotherboards,
   mcnuc5 as CommercialCatalogItem,
   mcnucM1 as CommercialCatalogItem,
@@ -817,7 +821,7 @@ export const commercialCatalog: CommercialCatalogItem[] = [
   {
     "id": "mcnas100",
     "name": "MCNAS100",
-    "series": "NAS",
+    "series": "10G",
     "tagline": "Compact NAS platform with dual 10GbE SFP+ and four 2.5GbE ports",
     "description": "MCNAS100 combines Alder Lake-N processing, DDR5 memory, dual 10GbE SFP+, four 2.5GbE ports, NVMe and SATA storage, and PCIe expansion for compact storage and high-speed network deployments.",
     "image": "/assets/products/commercial/nas/mcnas100/images/main-square.png",
@@ -919,7 +923,7 @@ export const commercialCatalog: CommercialCatalogItem[] = [
   {
     "id": "mcnash10",
     "name": "MCNASH10",
-    "series": "NAS",
+    "series": "10G",
     "tagline": "Expandable Intel N100 NAS platform with optional high-speed SFP+",
     "description": "MCNASH10 combines Intel N100, DDR5, dual 2.5GbE, NVMe storage, and a PCIe-based expansion interface supporting compatible 20Gb or 40Gb SFP+ configurations.",
     "image": "/assets/products/commercial/nas/mcnash10/images/main-square.png",
@@ -1017,105 +1021,4 @@ export const commercialCatalog: CommercialCatalogItem[] = [
     ],
     "operatingRange": "0°C to 50°C; 5% to 90% relative humidity, non-condensing"
   },
-  {
-    "id": "mcnash9",
-    "name": "MCNASH9",
-    "series": "NAS",
-    "tagline": "Compact Intel N100 NAS and edge storage platform",
-    "description": "MCNASH9 is a compact Intel N100 platform with DDR5, dual 2.5GbE, HDMI and DisplayPort, NVMe plus SATA storage, and Wi-Fi expansion for small storage and edge-service projects.",
-    "image": "/assets/products/commercial/nas/mcnash9/images/main-square.png",
-    "galleryImages": [
-      "/assets/products/commercial/nas/mcnash9/images/view-1.png",
-      "/assets/products/commercial/nas/mcnash9/images/view-2.png"
-    ],
-    "highlights": [
-      "Intel N100 quad-core processor",
-      "DDR5 SO-DIMM at 4800MHz, up to 16GB",
-      "2 x Intel i226 2.5GbE; expandable to four LAN ports",
-      "M.2 Key-M 2280 PCIe / SATA and SATA 3.0"
-    ],
-    "specs": [
-      {
-        "label": "Model",
-        "value": "MCNASH9"
-      },
-      {
-        "label": "CPU",
-        "value": "Intel N100 quad-core processor"
-      },
-      {
-        "label": "Chipset",
-        "value": "Intel N100 platform"
-      },
-      {
-        "label": "Graphics",
-        "value": "Intel UHD Graphics"
-      },
-      {
-        "label": "Video",
-        "value": "HDMI up to 4K at 60Hz and DisplayPort; expandable Type-C display"
-      },
-      {
-        "label": "Memory",
-        "value": "DDR5 SO-DIMM at 4800MHz, up to 16GB"
-      },
-      {
-        "label": "USB",
-        "value": "1 x USB 2.0 and 1 x USB 3.2 Gen 2"
-      },
-      {
-        "label": "Power",
-        "value": "DC 12V"
-      },
-      {
-        "label": "Network",
-        "value": "2 x Intel i226 2.5GbE; expandable to four LAN ports"
-      },
-      {
-        "label": "Storage",
-        "value": "M.2 Key-M 2280 PCIe / SATA and SATA 3.0"
-      },
-      {
-        "label": "Expansion",
-        "value": "M.2 E-Key 2230 for Wi-Fi / Bluetooth; GPIO; COM; fan headers"
-      },
-      {
-        "label": "Front I/O",
-        "value": "2 x Intel i226 2.5GbE RJ45; 1 x USB 2.0; 1 x USB 3.2 Gen 2; 1 x HDMI supporting 4K at 60Hz; 1 x DisplayPort; 1 x power button; 1 x 12V DC input"
-      },
-      {
-        "label": "Rear I/O",
-        "value": "1 x 4-pin CPU fan connector"
-      },
-      {
-        "label": "Internal I/O",
-        "value": "2 x front USB headers; 1 x COM header; 1 x front-panel header; 2 x CPU / system fan connectors; 1 x GPIO header"
-      },
-      {
-        "label": "Dimensions",
-        "value": "100 x 100 x 45 mm"
-      },
-      {
-        "label": "Weight",
-        "value": "1 kg"
-      },
-      {
-        "label": "BIOS",
-        "value": "AMI UEFI BIOS with watchdog, Wake-on-LAN, and PXE"
-      },
-      {
-        "label": "TDP",
-        "value": "6W"
-      },
-      {
-        "label": "System",
-        "value": "Windows 10 / Windows 11 / Linux"
-      },
-      {
-        "label": "Working Environment",
-        "value": "0°C to 50°C; 5% to 90% relative humidity, non-condensing"
-      }
-    ],
-    "operatingRange": "0°C to 50°C; 5% to 90% relative humidity, non-condensing"
-  }
-].map(item => (nasSeptemberUpdates.find(update => update.id === item.id) || brochureUpdates.find(update => update.id === item.id) || item) as CommercialCatalogItem).map(applyBrochureSpecCorrections);
+].map(item => (brochureUpdates.find(update => update.id === item.id) || item) as CommercialCatalogItem).map(applyBrochureSpecCorrections);

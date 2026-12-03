@@ -33,6 +33,7 @@ import { scenarios, type ScenarioProduct } from '@/lib/scenarios';
 import { scenarioCopy } from '@/lib/scenario-copy';
 import { scenarioIcons } from '@/lib/scenario-icons';
 import { nasMotherboardCopy } from '@/lib/nas-motherboard-copy';
+import { tenGigabitPcCopy } from '@/lib/ten-gigabit-pc-copy';
 import { AiFamilyCards } from '@/components/ProductFamilyNavigation';
 import { brochureUpdates } from '@/lib/brochure-updates';
 import SiteSearch from '@/components/SiteSearch';
@@ -88,7 +89,6 @@ const megaMenuProducts: Record<string, MegaMenuProduct[]> = {
     { id: 'mcai1', name: 'MCAIPC1', tagline: 'Ryzen AI Max+ flagship computing platform', image: '/assets/products/ai/mcaipc1/gallery/hero.jpg' },
   ],
   'firewall-mini-pc': [
-    { id: 'mcr20', name: 'MCR20', tagline: 'Dual 10GbE and dual 2.5GbE network appliance', image: '/assets/products/firewall/mcr20/images/1.jpg' },
     { id: 'mcsrp6', name: 'MCSRP6', tagline: 'Compact dual 2.5GbE edge network appliance', image: '/assets/products/firewall/mcsrp6/images/1.jpg' },
   ],
 };
@@ -174,14 +174,6 @@ const firewallMegaSeries: ProductMegaSeries[] = [
     href: '/products/firewall-mini-pc#series-6l',
   },
   {
-    id: 'series-10g',
-    code: '10G',
-    title: '10GbE & Fiber Series',
-    description: 'High-speed RJ45 and SFP+ network edge platforms',
-    image: '/assets/products/firewall/high-speed-series/mcr20/images/main-square.png',
-    href: '/products/firewall-mini-pc#series-10g',
-  },
-  {
     id: 'series-1u',
     code: '1U',
     title: '1U Server Series',
@@ -200,12 +192,12 @@ const commercialMegaSeries: ProductMegaSeries[] = [
     href: '/products/commercial-mini-pc#series-dpc',
   },
   {
-    id: 'series-nas',
-    code: 'NAS',
-    title: 'NAS PC Series',
-    description: 'Storage-oriented platforms with multi-drive, 2.5GbE, 10GbE, and expansion options',
-    image: '/assets/products/commercial/nas/mcnas12/images/main-square.png',
-    href: '/products/commercial-mini-pc#series-nas',
+    id: 'series-10g',
+    code: '10G',
+    title: tenGigabitPcCopy.en.title,
+    description: tenGigabitPcCopy.en.description,
+    image: '/assets/products/commercial/reviewed/mcnas12/rear.webp',
+    href: '/products/commercial-mini-pc#series-10g',
   },
   {
     id: 'series-nas-mb', code: 'MB',
@@ -230,6 +222,12 @@ export default function Navbar() {
   const [activeScenario, setActiveScenario] = useState('industrialAutomation');
   const languageMenuRef = useRef<HTMLDivElement>(null);
   const { t, language, setLanguage, isLoading } = useLanguage();
+  const seriesCopy: Record<string, { title: string; description: string }> = {
+    B: industrialBSeriesCopy[language],
+    E: industrialESeriesCopy[language],
+    '10G': tenGigabitPcCopy[language],
+    MB: nasMotherboardCopy[language],
+  };
 
   useEffect(() => {
     if (!isLangMenuOpen) return;
@@ -443,31 +441,34 @@ export default function Navbar() {
                                   ? industrialMegaSeries
                                   : activeMegaCategory.id === 'firewall-mini-pc'
                                     ? firewallMegaSeries
-                                    : commercialMegaSeries).map((series) => (
-                                  <Link
-                                    key={series.id}
-                                    href={series.href}
-                                    className="group flex min-h-32 items-center gap-4 rounded-2xl border border-slate-200 bg-white p-3 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-blue-300 hover:shadow-lg"
-                                  >
-                                    <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-xl bg-slate-50 ring-1 ring-slate-200">
-                                      <Image
-                                        src={series.image}
-                                        alt={`${series.title} representative product`}
-                                        fill
-                                        sizes="96px"
-                                        className="object-contain p-1.5 transition-transform duration-300 group-hover:scale-105"
-                                      />
-                                    </div>
-                                    <div className="min-w-0">
-                                      <span className="inline-flex rounded-md bg-slate-950 px-2 py-0.5 text-[10px] font-bold text-white">{series.code}</span>
-                                      <div className="mt-1 flex items-center gap-1">
-                                        <h4 className="text-base font-bold text-slate-950">{series.id === 'series-nas-mb' ? nasMotherboardCopy[language].title : series.code === 'B' ? industrialBSeriesCopy[language].title : series.code === 'E' ? industrialESeriesCopy[language].title : series.title}</h4>
-                                        <ChevronRight className="h-4 w-4 shrink-0 text-slate-400 transition-transform group-hover:translate-x-0.5 group-hover:text-brand-hover" />
+                                    : commercialMegaSeries).map((series) => {
+                                  const { title, description } = seriesCopy[series.code] ?? series;
+                                  return (
+                                    <Link
+                                      key={series.id}
+                                      href={series.href}
+                                      className="group flex min-h-32 items-center gap-4 rounded-2xl border border-slate-200 bg-white p-3 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-blue-300 hover:shadow-lg"
+                                    >
+                                      <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-xl bg-slate-50 ring-1 ring-slate-200">
+                                        <Image
+                                          src={series.image}
+                                          alt={title}
+                                          fill
+                                          sizes="96px"
+                                          className="object-contain p-1.5 transition-transform duration-300 group-hover:scale-105"
+                                        />
                                       </div>
-                                      <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-slate-500">{series.id === 'series-nas-mb' ? nasMotherboardCopy[language].description : series.code === 'B' ? industrialBSeriesCopy[language].description : series.code === 'E' ? industrialESeriesCopy[language].description : series.description}</p>
-                                    </div>
-                                  </Link>
-                                ))}
+                                      <div className="min-w-0">
+                                        <span className="inline-flex rounded-md bg-slate-950 px-2 py-0.5 text-[10px] font-bold text-white">{series.code}</span>
+                                        <div className="mt-1 flex items-center gap-1">
+                                          <h4 className="text-base font-bold text-slate-950">{title}</h4>
+                                          <ChevronRight className="h-4 w-4 shrink-0 text-slate-400 transition-transform group-hover:translate-x-0.5 group-hover:text-brand-hover" />
+                                        </div>
+                                        <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-slate-500">{description}</p>
+                                      </div>
+                                    </Link>
+                                  );
+                                })}
                               </div>
                             ) : (
                               <AiFamilyCards products={activeMegaCategory.products} />

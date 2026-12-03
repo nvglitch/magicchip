@@ -2,7 +2,7 @@
   "id": "mcnas12",
   "name": "MCNAS12",
   "category": "commercial-mini-pc",
-  "series": "NAS",
+  "series": "10G",
   "published": true,
   "image": "/assets/products/commercial/reviewed/mcnas12/rear.webp",
   "images": [
@@ -13,7 +13,7 @@
     "/assets/products/commercial/reviewed/mcnas12/rear.webp"
   ],
   "operatingRange": "0°C to 60°C",
-  "sourceBrochure": "NAS PC/MCNAS12 brochure.pdf",
+  "sourceBrochure": "10Gbe PC系列/MCNAS12 brochure.pdf",
   "sourceSha256": "e4bbcf0c2de96bc5e3e9f335e2ccbfe78c3a49a72de27ee5c0f47c779fcb2066",
   "tagline": "DDR5 NAS computer with four 2.5GbE and two 10GbE SFP+ ports",
   "description": "MCNAS12 offers selected Intel Alder Lake-U and Raptor Lake-U processors, up to 64 GB DDR5 and M.2 NVMe PCIe 4.0 ×4 storage. Four Intel i226 2.5GbE ports, two Intel 82599ES 10GbE SFP+ ports and an RJ45 serial console support local storage and network integration. The aluminum enclosure measures 154.6 × 131.7 × 60 mm.",

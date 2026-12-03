@@ -1,7 +1,7 @@
 {
   "id": "mcnash14",
   "name": "MCNASH14",
-  "series": "NAS",
+  "series": "10G",
   "tagline": "Intel Core i5-12500H / i7-13620H NAS PC with four 2.5GbE ports",
   "description": "MCNASH14 combines Intel Core i5-12500H or i7-13620H processors, up to 64GB DDR5, four Intel i226 2.5GbE ports, M.2 NVMe and SATA storage, and PCIe expansion in a 150 x 143 x 84 mm enclosure. It uses 12V DC input and supports optional network expansion.",
   "highlights": [
@@ -110,7 +110,7 @@
       "value": "1 x SATA; 1 x SATA_PWR; 2 x SO-DIMM DDR5 Slot; 1 x PCIE X8; 1 x M.2 Wi-Fi/1 x M.2(3052)/1 x M.2(2280); 1 x CLR_CMOS; 1 x JGPIO; 1 x F_USB; 1 x JTPM; 1 x CPU_FAN"
     }
   ],
-  "sourceBrochure": "NAS PC/MCNASH14 brochure.pdf",
+  "sourceBrochure": "10Gbe PC系列/MCNASH14 brochure.pdf",
   "sourceSha256": "e770b3f2c708e7fcc2654a3aa70ec8e3aa9b686acefbd7fbebd0f634e65bf180",
   "category": "commercial-mini-pc",
   "images": [

@@ -99,7 +99,7 @@ export const categorySeo: Record<string, SeoEntry> = {
   },
   'commercial-mini-pc': {
     name: 'Commercial Mini PCs',
-    description: 'Explore desktop PCs, enclosed NAS PCs and NAS motherboards for office computing, storage, backup, network services and custom system integration.',
+    description: 'Explore desktop PCs, 10GbE PC models and NAS motherboards for business computing, high-speed networking and local storage.',
     path: '/products/commercial-mini-pc',
   },
   'firewall-mini-pc': {
@@ -139,7 +139,7 @@ const catalogCommercialProductSeo: Record<string, SeoEntry & { category: string 
   commercialCatalog.map((item) => [
     item.id,
     {
-      name: `${item.name} ${item.series === 'NAS-MB' ? 'NAS Motherboard' : item.series === 'NAS' ? 'NAS PC' : 'Commercial Desktop PC'}`,
+      name: `${item.name} ${item.series === 'NAS-MB' ? 'NAS Motherboard' : item.series === '10G' ? (item.id.startsWith('mcnas') ? 'NAS PC' : '10GbE PC') : 'Commercial Desktop PC'}`,
       description: item.tagline,
       descriptionTranslations: Object.fromEntries(Object.entries(item.translations || {}).map(([language, copy]) => [language, copy.tagline])),
       path: `/products/commercial-mini-pc/${item.id}`,
@@ -196,11 +196,11 @@ export const productSeo: Record<string, SeoEntry & { category: string }> = {
     category: 'ai-mini-pc',
   },
   mcr20: {
-    name: 'MCR20 Firewall Mini PC',
+    name: 'MCR20 10GbE PC',
     description: 'Fanless Alder Lake-N network appliance with dual 10GbE, dual 2.5GbE, DDR5 memory, flexible storage, and triple 4K display output.',
-    path: '/products/firewall-mini-pc/mcr20',
+    path: '/products/commercial-mini-pc/mcr20',
     image: '/assets/products/firewall/mcr20/images/1.jpg',
-    category: 'firewall-mini-pc',
+    category: 'commercial-mini-pc',
   },
   mcsrp6: {
     ...catalogFirewallProductSeo.mcsrp6,

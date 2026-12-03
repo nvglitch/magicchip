@@ -1,7 +1,7 @@
 {
   "id": "mcsrc26",
   "name": "MCSRC26",
-  "category": "firewall-mini-pc",
+  "category": "commercial-mini-pc",
   "series": "10G",
   "published": true,
   "tagline": "Intel Core network appliance with dual 10GbE SFP+ and six 2.5GbE ports",
@@ -140,7 +140,7 @@
       "value": "CPU and cellular options follow the confirmed configuration. Wi-Fi and cellular modules are optional. Images are for reference; final I/O follows the confirmed order."
     }
   ],
-  "sourceBrochure": "软路由SR/MCSRC26 brochure.pdf",
+  "sourceBrochure": "10Gbe PC系列/MCSRC26 brochure.pdf",
   "sourceSha256": "40c4d2eb5b1e6bddb27586361c134b981608c964600f1187844e52ba65b2e877",
   "translations": {
     "de": {

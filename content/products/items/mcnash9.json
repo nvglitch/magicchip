@@ -1,0 +1,190 @@
+{
+  "id": "mcnash9",
+  "name": "MCNASH9",
+  "series": "2L",
+  "tagline": "Compact Intel N100 NAS and edge storage platform",
+  "description": "MCNASH9 is a compact Intel N100 platform with DDR5, dual 2.5GbE, HDMI and DisplayPort, NVMe plus SATA storage, and Wi-Fi expansion for small storage and edge-service projects.",
+  "image": "/assets/products/commercial/nas/mcnash9/images/main-square.png",
+  "galleryImages": [
+    "/assets/products/commercial/nas/mcnash9/images/view-1.png",
+    "/assets/products/commercial/nas/mcnash9/images/view-2.png"
+  ],
+  "highlights": [
+    "Intel N100 quad-core processor",
+    "DDR5 SO-DIMM at 4800MHz, up to 16GB",
+    "2 x Intel i226 2.5GbE; expandable to four LAN ports",
+    "M.2 Key-M 2280 PCIe / SATA and SATA 3.0"
+  ],
+  "specs": [
+    {
+      "label": "Model",
+      "value": "MCNASH9"
+    },
+    {
+      "label": "CPU",
+      "value": "Intel N100 quad-core processor"
+    },
+    {
+      "label": "Chipset",
+      "value": "Intel N100 platform"
+    },
+    {
+      "label": "Graphics",
+      "value": "Intel UHD Graphics"
+    },
+    {
+      "label": "Video",
+      "value": "HDMI up to 4K at 60Hz and DisplayPort; expandable Type-C display"
+    },
+    {
+      "label": "Memory",
+      "value": "DDR5 SO-DIMM at 4800MHz, up to 16GB"
+    },
+    {
+      "label": "USB",
+      "value": "1 x USB 2.0 and 1 x USB 3.2 Gen 2"
+    },
+    {
+      "label": "Network",
+      "value": "2 x Intel i226 2.5GbE; expandable to four LAN ports"
+    },
+    {
+      "label": "Storage",
+      "value": "M.2 Key-M 2280 PCIe / SATA and SATA 3.0"
+    },
+    {
+      "label": "Expansion",
+      "value": "M.2 E-Key 2230 for Wi-Fi / Bluetooth; GPIO; COM; fan headers"
+    },
+    {
+      "label": "Front I/O",
+      "value": "2 x Intel i226 2.5GbE RJ45; 1 x USB 2.0; 1 x USB 3.2 Gen 2; 1 x HDMI supporting 4K at 60Hz; 1 x DisplayPort; 1 x power button; 1 x 12V DC input"
+    },
+    {
+      "label": "Rear I/O",
+      "value": "1 x 4-pin CPU fan connector"
+    },
+    {
+      "label": "Internal I/O",
+      "value": "2 x front USB headers; 1 x COM header; 1 x front-panel header; 2 x CPU / system fan connectors; 1 x GPIO header"
+    },
+    {
+      "label": "Dimensions",
+      "value": "100 x 100 x 45 mm"
+    },
+    {
+      "label": "Weight",
+      "value": "1 kg"
+    },
+    {
+      "label": "BIOS",
+      "value": "AMI UEFI BIOS with watchdog, Wake-on-LAN, and PXE"
+    },
+    {
+      "label": "TDP",
+      "value": "6W"
+    },
+    {
+      "label": "System",
+      "value": "Windows 10 / Windows 11 / Linux"
+    },
+    {
+      "label": "Working Environment",
+      "value": "0°C to 50°C; 5% to 90% relative humidity, non-condensing"
+    },
+    {
+      "label": "Power",
+      "value": "DC 12 V / 4 A input, 5.5 x 2.5 mm"
+    }
+  ],
+  "operatingRange": "0°C to 50°C; 5% to 90% relative humidity, non-condensing",
+  "category": "firewall-mini-pc",
+  "published": true,
+  "sourceBrochure": "10Gbe PC系列/MCNASH9 brochure.pdf",
+  "sourceSha256": "4282397e6476d61e34eb1f4ae93c0244cc9f28482267a21872ce577cea9a7d52",
+  "images": [
+    "/assets/products/commercial/nas/mcnash9/images/main-square.png"
+  ],
+  "specifications": [
+    {
+      "label": "Model",
+      "value": "MCNASH9"
+    },
+    {
+      "label": "CPU",
+      "value": "Intel N100 quad-core processor"
+    },
+    {
+      "label": "Chipset",
+      "value": "Intel N100 platform"
+    },
+    {
+      "label": "Graphics",
+      "value": "Intel UHD Graphics"
+    },
+    {
+      "label": "Video",
+      "value": "HDMI up to 4K at 60Hz and DisplayPort; expandable Type-C display"
+    },
+    {
+      "label": "Memory",
+      "value": "DDR5 SO-DIMM at 4800MHz, up to 16GB"
+    },
+    {
+      "label": "USB",
+      "value": "1 x USB 2.0 and 1 x USB 3.2 Gen 2"
+    },
+    {
+      "label": "Network",
+      "value": "2 x Intel i226 2.5GbE; expandable to four LAN ports"
+    },
+    {
+      "label": "Storage",
+      "value": "M.2 Key-M 2280 PCIe / SATA and SATA 3.0"
+    },
+    {
+      "label": "Expansion",
+      "value": "M.2 E-Key 2230 for Wi-Fi / Bluetooth; GPIO; COM; fan headers"
+    },
+    {
+      "label": "Front I/O",
+      "value": "2 x Intel i226 2.5GbE RJ45; 1 x USB 2.0; 1 x USB 3.2 Gen 2; 1 x HDMI supporting 4K at 60Hz; 1 x DisplayPort; 1 x power button; 1 x 12V DC input"
+    },
+    {
+      "label": "Rear I/O",
+      "value": "1 x 4-pin CPU fan connector"
+    },
+    {
+      "label": "Internal I/O",
+      "value": "2 x front USB headers; 1 x COM header; 1 x front-panel header; 2 x CPU / system fan connectors; 1 x GPIO header"
+    },
+    {
+      "label": "Dimensions",
+      "value": "100 x 100 x 45 mm"
+    },
+    {
+      "label": "Weight",
+      "value": "1 kg"
+    },
+    {
+      "label": "BIOS",
+      "value": "AMI UEFI BIOS with watchdog, Wake-on-LAN, and PXE"
+    },
+    {
+      "label": "TDP",
+      "value": "6W"
+    },
+    {
+      "label": "System",
+      "value": "Windows 10 / Windows 11 / Linux"
+    },
+    {
+      "label": "Working Environment",
+      "value": "0°C to 50°C; 5% to 90% relative humidity, non-condensing"
+    },
+    {
+      "label": "Power",
+      "value": "DC 12 V / 4 A input, 5.5 x 2.5 mm"
+    }
+  ]
+}

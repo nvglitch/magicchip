@@ -1,6 +1,7 @@
 'use client';
 
 import { useLanguage } from '@/lib/i18n/LanguageContext';
+import { categoryDescriptions } from '@/lib/category-labels';
 import { motion } from 'framer-motion';
 import { Cpu, Shield, Monitor, Brain, ArrowRight, CheckCircle } from 'lucide-react';
 import Link from '@/components/LocalizedLink';
@@ -28,15 +29,15 @@ const productsData = {
       },
       {
         title: 'Commercial Mini PC',
-        description: 'Compact desktop computers ideal for business, education, and digital signage applications.',
-        features: ['Intel N-series processors', '4K display support', 'Low power consumption', 'VESA mount compatible'],
+        description: categoryDescriptions['commercial-mini-pc'].en,
+        features: ['Intel and AMD processor options', 'HDMI and DisplayPort', '10GbE RJ45 or SFP+ options', 'Local storage expansion'],
         icon: Monitor,
         href: '/products/commercial-mini-pc'
       },
       {
         title: 'Firewall Mini PC / Server PC',
         description: 'Compact network appliances for firewall, routing, VPN, gateway, and edge-network deployments.',
-        features: ['Multiple Intel LAN ports', '2.5GbE and 10GbE options', 'DDR5 memory options', 'Flexible storage and expansion'],
+        features: ['Multiple Intel LAN ports', '2.5GbE connectivity options', 'DDR5 memory options', 'Flexible storage and expansion'],
         icon: Shield,
         href: '/products/firewall-mini-pc'
       }
@@ -70,8 +71,8 @@ const productsData = {
       },
       {
         title: 'Mini PC Commercial',
-        description: 'Ordinateurs de bureau compacts idéaux pour les applications commerciales, éducatives et de signalétique numérique.',
-        features: ['Processeurs Intel N-series', 'Support affichage 4K', 'Faible consommation', 'Compatible VESA'],
+        description: categoryDescriptions['commercial-mini-pc'].fr,
+        features: ['Processeurs Intel ou AMD', 'HDMI et DisplayPort', 'Options 10 GbE RJ45 ou SFP+', 'Extension du stockage local'],
         icon: Monitor,
         href: '/products/commercial-mini-pc'
       },
@@ -112,8 +113,8 @@ const productsData = {
       },
       {
         title: 'Kommerzieller Mini-PC',
-        description: 'Kompakte Desktop-Computer ideal für Business-, Bildungs- und Digital-Signage-Anwendungen.',
-        features: ['Intel N-series Prozessoren', '4K Display-Unterstützung', 'Geringer Stromverbrauch', 'VESA-kompatibel'],
+        description: categoryDescriptions['commercial-mini-pc'].de,
+        features: ['Intel- oder AMD-Prozessoren', 'HDMI und DisplayPort', '10 GbE über RJ45 oder SFP+ zur Auswahl', 'Erweiterbarer lokaler Speicher'],
         icon: Monitor,
         href: '/products/commercial-mini-pc'
       },
@@ -154,8 +155,8 @@ const productsData = {
       },
       {
         title: 'Mini PC Commerciale',
-        description: 'Computer desktop compatti ideali per applicazioni commerciali, educative e digital signage.',
-        features: ['Processori Intel N-series', 'Supporto display 4K', 'Basso consumo energetico', 'Compatibile VESA'],
+        description: categoryDescriptions['commercial-mini-pc'].it,
+        features: ['Processori Intel o AMD', 'HDMI e DisplayPort', 'Opzioni 10 GbE RJ45 o SFP+', 'Espansione dell’archiviazione locale'],
         icon: Monitor,
         href: '/products/commercial-mini-pc'
       },
@@ -196,8 +197,8 @@ const productsData = {
       },
       {
         title: 'Mini PC Comercial',
-        description: 'Computadoras de escritorio compactas ideales para aplicaciones comerciales, educativas y de señalización digital.',
-        features: ['Procesadores Intel N-series', 'Soporte de pantalla 4K', 'Bajo consumo de energía', 'Compatible con VESA'],
+        description: categoryDescriptions['commercial-mini-pc'].es,
+        features: ['Procesadores Intel o AMD', 'HDMI y DisplayPort', 'Opciones 10 GbE RJ45 o SFP+', 'Ampliación del almacenamiento local'],
         icon: Monitor,
         href: '/products/commercial-mini-pc'
       },

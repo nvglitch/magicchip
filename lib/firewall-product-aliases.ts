@@ -1,5 +1,9 @@
 // Confirmed renamed / merged SR models. MCSR613U stays available while N4 is deferred.
 export const firewallProductAliases: Record<string, string> = {
+  mcr10: '/products/commercial-mini-pc/mcr10',
+  mcr20: '/products/commercial-mini-pc/mcr20',
+  mcsrc26: '/products/commercial-mini-pc/mcsrc26',
+  mcsrh15: '/products/commercial-mini-pc/mcsrh15',
   mcsrg31f: '/products/firewall-mini-pc/mcsrg2',
   'mc30s-ddr4': '/products/firewall-mini-pc/mc30s#sku-ddr4',
   'mc30s-n100': '/products/firewall-mini-pc/mc30s#sku-ddr5',

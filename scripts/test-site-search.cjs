@@ -129,11 +129,23 @@ for (const entry of products) assert.equal(searchSite(entry.title)[0]?.href, ent
     for (const lang of ['de', 'fr', 'it', 'es']) assert.equal(sku.translations[lang].specs.length, sku.specs.length);
   }
 }
-const mcsrc26 = load('lib/firewall-catalog.ts').firewallCatalog.find(item => item.id === 'mcsrc26');
+const commercialNetworkModels = load('lib/commercial-catalog.ts').commercialCatalog.filter(item => item.series === '10G');
+const firewallNetworkModels = load('lib/firewall-catalog.ts').firewallCatalog;
+const tenGigabitIds = ['mcnas100', 'mcnas11', 'mcnas12', 'mcnas14a', 'mcnas14b', 'mcnash10', 'mcnash14', 'mcnash15', 'mcr10', 'mcr20', 'mcsrc26', 'mcsrh15'];
+assert.equal(commercialNetworkModels.map(item => item.id).sort().join(','), tenGigabitIds.join(','));
+assert(!firewallNetworkModels.some(item => tenGigabitIds.includes(item.id)));
+assert.equal(firewallNetworkModels.find(item => item.id === 'mcnash9')?.series, '2L');
+for (const id of tenGigabitIds) {
+  assert.equal(searchSite(id)[0]?.href, `/products/commercial-mini-pc/${id}`);
+}
+assert.equal(searchSite('MCNASH9')[0]?.href, '/products/firewall-mini-pc/mcnash9');
+assert(searchSite('MCNASH15 10GbE').some(entry => entry.href === '/products/commercial-mini-pc/mcnash15'));
+assert(!searchSite('MCNASH9 SFP+').some(entry => entry.href === '/products/firewall-mini-pc/mcnash9'));
+const mcsrc26 = commercialNetworkModels.find(item => item.id === 'mcsrc26');
 assert.equal(mcsrc26.series, '10G');
 assert.equal(mcsrc26.skus, undefined);
 for (const query of ['MCSRC26', 'Intel DDR5 10GbE', 'Cisco', 'Glasfaser', 'brochage Cisco', 'pinout Cisco', 'consola RJ45']) {
-  assert(searchSite(query).some(entry => entry.href === '/products/firewall-mini-pc/mcsrc26'), `MCSRC26 query failed: ${query}`);
+  assert(searchSite(query).some(entry => entry.href === '/products/commercial-mini-pc/mcsrc26'), `MCSRC26 query failed: ${query}`);
 }
 assert.match(mcsrc26.specs.find(spec => spec.label === 'Network').value, /2 x Intel 82599ES 10GbE SFP\+; 6 x Intel i226-V/);
 assert.match(mcsrc26.specs.find(spec => spec.label === 'Console').value, /separate from the Ethernet ports/);
@@ -168,7 +180,8 @@ for (const copy of [p1Hdmi, ...Object.values(p1Hdmi.translations)]) {
   assert(copy.galleryCards.every(card => card.description.includes('MCSRP2-HDMI') && fs.existsSync(path.join(__dirname, '..', 'public', card.image))));
 }
 const dualPortModels = groupProductNavigation(load('lib/firewall-catalog.ts').firewallCatalog.filter(item => item.series === '2L'));
-assert.deepEqual(Array.from(dualPortModels.slice(0, 2), group => ({ name: group.name, ids: Array.from(group.models, item => item.id) })), [
+assert.deepEqual(Array.from(dualPortModels.slice(0, 3), group => ({ name: group.name, ids: Array.from(group.models, item => item.id) })), [
+  { name: 'MCNASH9', ids: ['mcnash9'] },
   { name: 'MCSRP1', ids: ['mcsrp1', 'mcsrp1-hdmi'] },
   { name: 'MCSRP2', ids: ['mcsrp2', 'mcsrp2-hdmi'] },
 ]);

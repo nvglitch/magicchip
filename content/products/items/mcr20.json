@@ -1,6 +1,6 @@
 {
   "id": "mcr20",
-  "category": "firewall-mini-pc",
+  "category": "commercial-mini-pc",
   "name": "MCR20",
   "tagline": "Fanless Alder Lake-N network appliance with dual 10GbE and dual 2.5GbE",
   "description": "MCR20 is a compact network security and edge appliance for high-throughput routing, firewall, VPN, and gateway deployments, with flexible Intel networking and storage options.",
@@ -81,5 +81,6 @@
     }
   ],
   "brochure": "/assets/products/firewall/mcr20/documents/MCR20 brochure.pdf",
-  "alibabaUrl": "https://magicchip.en.alibaba.com"
+  "alibabaUrl": "https://magicchip.en.alibaba.com",
+  "series": "10G"
 }

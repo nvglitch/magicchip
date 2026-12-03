@@ -15,7 +15,7 @@ from pypdf import PdfReader
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--source', type=Path, default=Path(
-    r'D:\本地资源库\电脑相关\电脑册子归档\ver2\软路由SR\MCSRC26 brochure.pdf'))
+    r'D:\本地资源库\电脑相关\电脑册子归档\ver2\10Gbe PC系列\MCSRC26 brochure.pdf'))
 args = parser.parse_args()
 sys.dont_write_bytecode = True
 module_spec = importlib.util.spec_from_file_location('pdf_images', ROOT / 'scripts/pdf-product-images.py')

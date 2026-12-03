@@ -58,7 +58,7 @@ export const scenarios: { id: ScenarioId; products: ScenarioProduct[]; keywords:
   },
   {
     id: 'networkSecurity',
-    products: [product('firewall-mini-pc', 'mc30s', 'ddr5'), product('firewall-mini-pc', 'mcr20'), product('firewall-mini-pc', 'mc14n-1u6l')],
+    products: [product('firewall-mini-pc', 'mc30s', 'ddr5'), product('commercial-mini-pc', 'mcr20'), product('firewall-mini-pc', 'mc14n-1u6l')],
     keywords: ['network security', 'router', 'vpn', 'firewall', 'sd-wan', 'multi wan', 'rackmount'],
   },
   {

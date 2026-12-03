@@ -44,11 +44,11 @@ export const categoryDescriptions: Record<string, Record<string, string>> = {
     es: 'Mini PC de alto rendimiento para cargas de trabajo de IA, edge computing y aplicaciones profesionales.',
   },
   'commercial-mini-pc': {
-    en: 'Compact computers for business, education, digital signage, and everyday commercial use.',
-    fr: 'Ordinateurs compacts pour les entreprises, l’éducation, l’affichage dynamique et les usages commerciaux.',
-    de: 'Kompakte Computer für Unternehmen, Bildung, Digital Signage und den kommerziellen Alltag.',
-    it: 'Computer compatti per aziende, istruzione, digital signage e uso commerciale quotidiano.',
-    es: 'Computadoras compactas para empresas, educación, señalización digital y uso comercial cotidiano.',
+    en: 'Desktop PCs, 10GbE PC models and NAS motherboards for business computing, high-speed networking and local storage.',
+    fr: 'PC de bureau, PC 10 GbE et cartes mères NAS pour l’informatique professionnelle, les réseaux haut débit et le stockage local.',
+    de: 'Desktop-PCs, 10-GbE-PCs und NAS-Mainboards für den Geschäftseinsatz, schnelle Netzwerke und lokalen Speicher.',
+    it: 'PC desktop, PC 10 GbE e schede madri NAS per le attività aziendali, le reti ad alta velocità e l’archiviazione locale.',
+    es: 'PC de escritorio, PC de 10 GbE y placas base NAS para el trabajo, las redes de alta velocidad y el almacenamiento local.',
   },
   'firewall-mini-pc': {
     en: 'Compact and rackmount network appliances for firewall, routing, and enterprise network deployments.',

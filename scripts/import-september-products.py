@@ -38,9 +38,9 @@ PRODUCTS = {
     "MCIPCD5": ("D", "Intel N100 / i3-N305", "32GB DDR5", "4 x Intel I226-V LAN"),
     "MCIPCD5F": ("D", "Intel N100 / i3-N305", "32GB DDR5", "4 x Intel I226-V LAN"),
     "MCIPCD6": ("D", "Intel Celeron J6412", "64GB DDR4", "4 x 2.5GbE LAN"),
-    "MCNAS11": ("NAS", "Intel Core i3-1115G4", "64GB DDR4", "4 x RJ45 + 2 x SFP+"),
-    "MCNAS14A": ("NAS", "Intel Core Ultra 125H / 155H / 185H", "96GB DDR5", "4 x 2.5GbE + 2 x 10GbE SFP+"),
-    "MCNAS14B": ("NAS", "Intel Core Ultra 125H / 155H / 185H", "96GB DDR5", "4 x 2.5GbE + 4 x 10GbE SFP+"),
+    "MCNAS11": ("10G", "Intel Core i3-1115G4", "64GB DDR4", "4 x RJ45 + 2 x SFP+"),
+    "MCNAS14A": ("10G", "Intel Core Ultra 125H / 155H / 185H", "96GB DDR5", "4 x 2.5GbE + 2 x 10GbE SFP+"),
+    "MCNAS14B": ("10G", "Intel Core Ultra 125H / 155H / 185H", "96GB DDR5", "4 x 2.5GbE + 4 x 10GbE SFP+"),
     "MCNUC-4": ("DPC", "Intel N100 / N150", "16GB DDR4", "Dual Gigabit LAN"),
     "MCAIPC3A": ("AI", "AMD Ryzen / Ryzen AI options", "64GB onboard LPDDR5", "MCIO expansion"),
     "MCAIPC3B": ("AI", "AMD Ryzen AI options", "64GB DDR5 SO-DIMM", "OCuLink expansion"),
@@ -51,7 +51,7 @@ PRODUCTS = {
 
 
 def source_file(model):
-    found = [p for folder in ["工控机IPC", "AIPC", "NAS PC", "桌面端DPC"]
+    found = [p for folder in ["工控机IPC", "AIPC", "10Gbe PC系列", "桌面端DPC"]
              for p in (SOURCE_ROOT / folder).rglob("*.pdf")
              if re.sub(r"\s+brochure$", "", p.stem, flags=re.I).strip() == model]
     if len(found) != 1:
@@ -170,10 +170,10 @@ def build():
         for i, image in enumerate(product_images):
             square(image, output / f"view-{i + 1}.webp")
             cards.append({"image": f"{base}/view-{i + 1}.webp", "title": f"{model} {titles[i].lower()}"})
-        tagline = f"{cpu} compact {'industrial PC' if category == 'industrial' else 'NAS PC' if series == 'NAS' else 'AI PC' if series == 'AI' else 'desktop PC'}"
+        tagline = f"{cpu} compact {'industrial PC' if category == 'industrial' else 'NAS PC' if series == '10G' else 'AI PC' if series == 'AI' else 'desktop PC'}"
         if series in ["B", "D"]:
             description = f"{model} combines {cpu} processing, up to {memory}, and {connectivity.lower()} for industrial computing and connected equipment. Model-specific serial, display, storage, and expansion options are detailed below; optional interfaces depend on the selected configuration."
-        elif series == "NAS":
+        elif series == "10G":
             description = f"{model} combines {cpu} processor options, up to {memory}, and {connectivity} for compact storage and network-service deployments. NVMe, SATA, and PCIe expansion support project-specific storage and connectivity requirements."
         elif series == "AI":
             description = f"{model} combines {cpu}, up to {memory}, dual 2.5GbE networking, and {connectivity} in a 132 x 132 x 50.5 mm enclosure. Dual PCIe 4.0 M.2 storage, HDMI, DisplayPort, and USB4 support local computing and professional desktop workloads."

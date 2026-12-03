@@ -2469,7 +2469,7 @@ export const commercialBrochureProducts: (CommercialCatalogItem & Provenance)[] 
         "value": "5-90% RH, non-condensing"
       }
     ],
-    "series": "NAS",
+    "series": "10G",
     "operatingRange": "-20°C to 55°C",
     "sourceBrochure": "public/assets/NAS PC/MCNAS11 Brochure.pdf",
     "sourceSha256": "c9de402e10b8d4d8ff0bdfe53ec522a9ef87e4c874e5e21241c72aafb9fe4745"
@@ -2586,7 +2586,7 @@ export const commercialBrochureProducts: (CommercialCatalogItem & Provenance)[] 
         "value": "Power status LED"
       }
     ],
-    "series": "NAS",
+    "series": "10G",
     "sourceBrochure": "public/assets/NAS PC/MCNAS14A brochure.pdf",
     "sourceSha256": "fc7507eb67f0f47af6a6aee5e7b0e79c3633bc4224c914e987c3430977467693"
   },
@@ -2702,7 +2702,7 @@ export const commercialBrochureProducts: (CommercialCatalogItem & Provenance)[] 
         "value": "Power status LED"
       }
     ],
-    "series": "NAS",
+    "series": "10G",
     "sourceBrochure": "public/assets/NAS PC/MCNAS14B brochure.pdf",
     "sourceSha256": "656b4eed8c1ec883f77bd0c0c1c874b6b8dbeeaedc5b819c2230344433631a33"
   },

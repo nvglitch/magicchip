@@ -1,19 +1,19 @@
 import mcsrg1 from '@/content/products/items/mcsrg1.json';
 import mcsrg2 from '@/content/products/items/mcsrg2.json';
+import mcnash9 from '@/content/products/items/mcnash9.json';
 import { applyBrochureSpecCorrections } from '@/lib/brochure-spec-corrections';
 import { firewallBrochureSpecs } from '@/lib/firewall-brochure-specs';
 import { octoberFirewallProducts } from '@/lib/october-network-products';
 import { firewallProductAliases } from '@/lib/firewall-product-aliases';
 import type { ProductConfiguration } from '@/lib/product-specifications';
 import type { CatalogProductFeature, CatalogProductTranslations } from '@/lib/catalog-product-copy';
-import { mcsrc26 } from '@/lib/mcsrc26';
 import { mcsrp1Hdmi } from '@/lib/mcsrp1-hdmi';
 import mcsrp3 from '@/content/products/items/mcsrp3.json';
 import mcsrp4 from '@/content/products/items/mcsrp4.json';
 import mcsrp5 from '@/content/products/items/mcsrp5.json';
 import mcsrp6 from '@/content/products/items/mcsrp6.json';
 
-export type FirewallSeriesCode = '2L' | '4L' | '6L' | '10G' | '1U';
+export type FirewallSeriesCode = '2L' | '4L' | '6L' | '1U';
 
 export type FirewallCatalogSpec = {
   label: string;
@@ -49,7 +49,6 @@ const seriesDirectories: Record<FirewallSeriesCode, string> = {
   '2L': 'dual-port-series',
   '4L': 'quad-port-series',
   '6L': 'six-port-series',
-  '10G': 'high-speed-series',
   '1U': 'server-series',
 };
 
@@ -107,7 +106,7 @@ const createProduct = (input: ProductInput): FirewallCatalogItem => {
 };
 
 export const firewallCatalog: FirewallCatalogItem[] = [
-  mcsrc26,
+  mcnash9 as FirewallCatalogItem,
   mcsrp1Hdmi,
   createProduct({
     id: 'mcsrp1', name: 'MCSRP1', series: '2L',
@@ -221,34 +220,6 @@ export const firewallCatalog: FirewallCatalogItem[] = [
     highlights: ['13th Gen Intel Core U-series', '6 x Intel 2.5GbE', 'DDR4 up to 64GB', 'NVMe + dual SATA'],
   }),
   createProduct({
-    id: 'mcr10', name: 'MCR10', series: '10G',
-    tagline: 'Dual-10GbE and dual-2.5GbE compact appliance',
-    description: 'MCR10 combines two 10GbE interfaces with two Intel 2.5GbE ports, DDR5 memory, dual HDMI, and NVMe plus SATA storage for high-speed network edge deployments.',
-    cpu: 'Intel N100 or Core i3-N305', memory: 'DDR5, up to 32GB', network: '2 x Intel 82599ES 10GbE and 2 x Intel i226-V 2.5GbE',
-    display: '2 x HDMI 2.0', usb: 'USB 3.2, Type-C, and USB 2.0', storage: 'M.2 NVMe and SATA', power: 'DC 12V',
-    dimensions: '148 x 127 x 60 mm', operatingRange: '0°C to 70°C',
-    highlights: ['Intel Alder Lake-N', '2 x 10GbE + 2 x 2.5GbE', 'DDR5 up to 32GB', 'NVMe + SATA storage'],
-  }),
-  createProduct({
-    id: 'mcr20', name: 'MCR20', series: '10G',
-    tagline: 'Configurable 10GbE RJ45 or SFP+ network appliance',
-    description: 'MCR20 combines dual Intel 2.5GbE with a choice of dual 10GbE RJ45 or dual 10GbE SFP+ connectivity, DDR5 memory, and flexible local storage.',
-    cpu: 'Intel Alder Lake-N platform options', memory: 'DDR5, up to 48GB',
-    network: '2 x Intel i226-V 2.5GbE plus 2 x 10GbE RJ45 or SFP+', display: '2 x HDMI 2.0 and Type-C',
-    storage: 'M.2 NVMe and 2 x SATA', operatingRange: '0°C to 70°C', galleryCount: 3,
-    highlights: ['Intel Alder Lake-N', '2 x 10GbE + 2 x 2.5GbE', 'DDR5 up to 48GB', 'RJ45 or SFP+ options'],
-  }),
-  createProduct({
-    id: 'mcsrh15', name: 'MCSRH15', series: '10G',
-    tagline: 'Atom C3000 appliance with four 10GbE SFP+ ports',
-    description: 'MCSRH15 is a fanless network platform built around Intel Atom C3000 processors with four 10GbE SFP+ ports, four 2.5GbE interfaces, and expandable local storage.',
-    cpu: 'Intel Atom C3758 / C3858 / C3958', memory: 'DDR4, up to 64GB',
-    network: '4 x Intel X553 10GbE SFP+ and 4 x Intel i226 2.5GbE', display: 'VGA', usb: '2 x USB 3.0 and 2 x USB 2.0',
-    storage: 'M.2 NVMe and SATA', expansion: 'Mini PCIe', power: 'DC 12V / 10A', dimensions: '197 x 165 x 67 mm', operatingRange: '0°C to 50°C',
-    highlights: ['Intel Atom C3000', '4 x 10GbE SFP+ + 4 x 2.5GbE', 'DDR4 up to 64GB', 'NVMe + SATA storage'],
-  }),
-
-  createProduct({
     id: 'mc12n-1u4l', name: 'MC12N-1U4L', series: '1U',
     tagline: 'Alder Lake-N 1U four-port network server',
     description: 'MC12N-1U4L is a 1U rackmount network platform with four Intel 2.5GbE interfaces, DDR5 memory, multiple storage formats, and an integrated AC power supply.',
@@ -305,4 +276,4 @@ export const firewallCatalog: FirewallCatalogItem[] = [
   }),
 ].filter(item => !firewallProductAliases[item.id]).concat(octoberFirewallProducts, [mcsrg1, mcsrg2] as FirewallCatalogItem[]).map(applyBrochureSpecCorrections);
 
-export const firewallSeriesOrder: FirewallSeriesCode[] = ['2L', '4L', '6L', '10G', '1U'];
+export const firewallSeriesOrder: FirewallSeriesCode[] = ['2L', '4L', '6L', '1U'];

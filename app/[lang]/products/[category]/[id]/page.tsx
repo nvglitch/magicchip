@@ -118,11 +118,6 @@ const firewallSeriesFeatures: Record<FirewallSeriesCode, ProductFeature[]> = {
     { icon: 'Cpu', title: 'Intel Core Performance Options', description: 'Selected models use Intel Core U-series processors with higher memory capacity for more demanding services.' },
     { icon: 'HardDrive', title: 'Multi-Drive Storage', description: 'NVMe and SATA options support operating systems, logs, local applications, and project-specific storage needs.' },
   ],
-  '10G': [
-    { icon: 'Zap', title: '10GbE Connectivity', description: 'Selected models combine 10GbE RJ45 or SFP+ links with 2.5GbE interfaces for high-speed network edge designs.' },
-    { icon: 'Network', title: 'Copper and Fiber Options', description: 'Choose the model and interface format that matches the required uplink and local network infrastructure.' },
-    { icon: 'Server', title: 'Purpose-Built Network Platform', description: 'Dedicated multi-port hardware suits compatible routing, firewall, gateway, and network-service software.' },
-  ],
   '1U': [
     { icon: 'Server', title: '1U Rackmount Format', description: 'Rackmount chassis and integrated AC power suit equipment rooms, network cabinets, and centralized deployments.' },
     { icon: 'HardDrive', title: 'Storage and Expansion', description: 'Model-specific SATA, NVMe, PCIe, and wireless or cellular options support varied server and network roles.' },
@@ -136,10 +131,10 @@ const commercialSeriesFeatures: Record<CommercialSeriesCode, ProductFeature[]> =
     { icon: 'Monitor', title: 'Display & Peripheral Connectivity', description: 'Model-specific HDMI, DisplayPort, Type-C, USB4, Thunderbolt, and OCuLink options support varied commercial workspaces.' },
     { icon: 'HardDrive', title: 'Configurable Memory & Storage', description: 'Choose memory capacity, NVMe, SATA, wireless, and network options according to the target workload and deployment.' },
   ],
-  NAS: [
-    { icon: 'HardDrive', title: 'Storage-Oriented Architecture', description: 'NAS-focused systems provide model-specific NVMe, SATA, TF, and expansion options for local storage and service workloads.' },
-    { icon: 'Network', title: 'Multi-Gigabit Networking', description: 'Selected models combine 2.5GbE interfaces with 10GbE SFP+ or expandable high-speed network options.' },
-    { icon: 'Server', title: 'Compact Local Services', description: 'The platforms suit compatible NAS, backup, media, private-cloud, and other local network-service software.' },
+  '10G': [
+    { icon: 'Network', title: 'Multi-Gigabit Networking', description: 'Selected models provide 10GbE over RJ45 or SFP+. Port speeds and expansion options vary by model.' },
+    { icon: 'HardDrive', title: 'Local Storage Options', description: 'Choose among model-specific NVMe, SATA and expansion options for local storage and network services.' },
+    { icon: 'Server', title: 'Compact Local Services', description: 'The platforms suit compatible storage, backup, gateway and local network-service software.' },
   ],
 };
 const compactCatalogHighlights = (specs: ProductSpec[]) => {
@@ -570,7 +565,6 @@ const productCategories: Record<string, string> = {
   'mctpc-1506e': 'industrial-mini-pc',
   mcai1: 'ai-mini-pc',
   mcai2: 'ai-mini-pc',
-  mcr20: 'firewall-mini-pc',
 };
 const iconMap = {
   Cpu,

@@ -11,7 +11,7 @@ import type { Language } from '@/lib/i18n/config';
 export const categorySearchTerms: Record<string, string[]> = {
   'industrial-mini-pc': ['COM', 'LAN', 'GPIO', 'RS485', '9-36V', 'fanless'],
   'ai-mini-pc': ['AMD', 'Intel', 'LPDDR5', 'DDR5', 'USB4', '10GbE', 'OCuLink', 'MCIO'],
-  'commercial-mini-pc': ['Intel', 'AMD', 'DDR4', 'DDR5', 'NVMe', 'HDMI', 'USB4'],
+  'commercial-mini-pc': ['Intel', 'AMD', 'DDR4', 'DDR5', 'NVMe', 'HDMI', 'USB4', '10GbE', 'SFP+'],
   'firewall-mini-pc': ['LAN', '2.5GbE', '10GbE', 'DDR5', 'NVMe', 'Intel'],
 };
 
