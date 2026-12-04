@@ -92,24 +92,50 @@ const guideArticle = api.getArticle('technical', 'local-ai-mini-pc-memory');
 const guide = guideArticle.translations.en;
 assert.equal(guide.title, 'Local AI Hardware Guide: How Much RAM Do You Really Need?');
 assert.equal(guide.metaTitle, 'Local AI Hardware Guide: RAM, GPU Memory & Model Sizes');
-assert(!/MagicChip|MCAIPC\d|MCai2|mini\s+pc/i.test(JSON.stringify(guide.body)));
+assert.equal(guide.cta.label, 'Explore AI Hardware');
+const setupStart = guide.body.findIndex(block => block.type === 'heading' && /^7\./.test(block.text));
+assert(setupStart >= 0);
+assert(!/MagicChip|MCAIPC\d|MCai2/i.test(JSON.stringify(guide.body)));
 assert(!guide.body.some(block => block.type === 'image'));
 assert.equal(guide.body.filter(block => block.type === 'heading' && block.level !== 3).length, 7);
-const modelCards = guide.body.find(block => block.type === 'models').items;
-assert.equal(modelCards.length, 7);
-for (const model of modelCards) {
-  assert(api.isArticleReference(model.href));
-  assert.equal(model.command, `ollama run ${model.href.split('/').at(-1)}`);
+const tiers = guide.body.find(block => block.type === 'cards').items;
+assert.deepEqual(Array.from(tiers, card => parseInt(card.title, 10)), [16, 32, 64, 128]);
+const models = guide.body.find(block => block.type === 'models').items;
+assert(models.every(model => api.isArticleReference(model.href)));
+assert(models.some(model => model.command) && models.some(model => model.command === undefined));
+assert(models.every(model => /\d+ GB/.test(model.sharedLpddr)));
+const [textCapacity, mediaCapacity] = guide.body.filter(block => block.type === 'table');
+assert(textCapacity.rows.every(([, disk, ram]) => disk.endsWith('GB on SSD') && /GB RAM/.test(ram)));
+assert.deepEqual(Array.from(mediaCapacity.columns), ['Output and model', 'GPU VRAM in the example', 'System RAM']);
+const installerBlocks = guide.body.slice(setupStart).filter(block => block.type === 'links');
+assert.equal(installerBlocks.flatMap(block => block.items).length, 3);
+assert(installerBlocks.every(block => block.presentation === 'buttons'));
+assert(guide.body.some(block => block.type === 'code' && block.text === 'ollama run qwen3.5:4b'));
+for (const language of languages) {
+  const copy = guideArticle.translations[language];
+  assert(!/MagicChip|MCAIPC\d|MCai2/i.test(JSON.stringify(copy.body)));
+  const html = renderToStaticMarkup(React.createElement(Detail, { article: guideArticle, language }));
+  assert(html.includes('bg-[#101e31] text-white') && html.includes('radial-gradient('));
+  assert(!html.includes('background-size:36px 36px'));
+  assert(html.includes('data-article-toc'));
+  assert.equal((html.match(/<h2 id="section-/g) || []).length, copy.body.filter(block => block.type === 'heading' && block.level !== 3).length);
+  if (language === 'en') {
+    assert.equal((html.match(/href="\/en\/products\//g) || []).length, 1);
+    assert(html.includes('data-article-cta') && html.includes('Explore AI Hardware'));
+    assert(html.includes('qwen3-5-official.png') && !html.includes('ai-memory-formats.svg'));
+    assert(html.includes('https://docs.comfy.org/installation/desktop/overview'));
+    assert.equal((html.match(/min-h-11 items-center gap-2 rounded-xl bg-brand/g) || []).length, 3);
+    assert(!html.includes('<code></code>'));
+    assert(html.includes('SSD storage</dt> · <dd class="inline">About 42 GB'));
+    assert(html.includes('System RAM</dt> · <dd class="inline">32–64 GB'));
+    assert(html.includes('GPU VRAM</dt> · <dd class="inline">12 GB'));
+    assert.equal((html.match(/Shared LPDDR estimate<\/dt>/g) || []).length, models.length);
+  } else {
+    const lpddrTable = copy.body.find(block => block.type === 'table');
+    assert.deepEqual(Array.from(lpddrTable.rows, ([model]) => model), Array.from(models, model => model.name));
+    assert(lpddrTable.columns[1].includes('LPDDR'));
+  }
 }
-const guideHtml = renderToStaticMarkup(React.createElement(Detail, {article:guideArticle,language:'en'}));
-assert.equal((guideHtml.match(/href="\/en\/products\//g) || []).length, 1);
-assert(guideHtml.includes('data-article-cta') && guideHtml.includes('Explore AI Hardware'));
-assert(guideHtml.includes('qwen3-5-official.png') && !guideHtml.includes('ai-memory-formats.svg'));
-assert(guideHtml.includes('bg-[#101e31] text-white') && guideHtml.includes('radial-gradient('));
-assert(guideHtml.includes('<code>ollama run qwen3.5:9b</code>'));
-assert(guideHtml.includes('href="https://ollama.com/"') && guideHtml.includes('href="https://lmstudio.ai/"'));
-assert(guideHtml.includes('overflow-x-auto') && guideHtml.includes('data-article-toc'));
-assert.equal((guideHtml.match(/<h2 id="section-/g) || []).length, 7);
 for (const id of ['industrial-box-pc-vs-panel-pc','connect-multiple-rs232-devices']) {
   const article = api.getArticle('technical',id);
   const copy = article.translations.en;
@@ -125,6 +151,7 @@ for (const id of ['industrial-box-pc-vs-panel-pc','connect-multiple-rs232-device
   assert.equal((html.match(/<h2 id="section-/g)||[]).length,6);
   assert(html.includes('data-article-cta') && html.includes('Explore Industrial Computing'));
   assert(html.includes('data-article-body') && html.includes('data-article-toc') && html.includes('bg-[#101e31] text-white'));
+  assert(!html.includes('background-size:36px 36px'));
 }
 for (const lang of languages) {
   for (const kind of ['technical', 'case-study']) {

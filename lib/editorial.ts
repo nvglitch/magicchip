@@ -7,10 +7,10 @@ export type ArticleBlock =
   | { type: 'heading'; text: string; level?: 2 | 3 }
   | { type: 'list'; items: string[]; ordered?: boolean; start?: number }
   | { type: 'table'; columns: string[]; rows: string[][] }
-  | { type: 'links'; items: { text: string; href: string }[] }
+  | { type: 'links'; presentation?: 'buttons'; items: { text: string; href: string }[] }
   | { type: 'code'; text: string }
   | { type: 'cards'; items: { title: string; subtitle?: string; text: string }[] }
-  | { type: 'models'; items: { name: string; workload: string; download: string; command: string; note: string; href: string }[] }
+  | { type: 'models'; items: { name: string; workload: string; download: string; systemRam?: string; vram?: string; sharedLpddr?: string; command?: string; note: string; href: string }[] }
   | { type: 'image'; src: string; alt: string; caption?: string; presentation?: 'panel' | 'diagram' };
 export type ArticleCopy = {
   title: string; excerpt: string; imageAlt: string; body: ArticleBlock[];
@@ -35,7 +35,7 @@ export const articlePaths: Record<ArticleKind, string> = { technical: '/tech-doc
 const publicImage = (path: string) => typeof path === 'string' && /^\/assets\/(?!.*(?:\.\.|[?#]))[^\s]+\.(?:webp|png|jpe?g|svg)$/i.test(path);
 const text = (value: unknown): value is string => typeof value === 'string' && value.trim().length > 0;
 const internalLink = (href: string) => /^\/(?:products(?:\/[a-z0-9-]+){0,2}|tech-docs(?:\/[a-z0-9-]+)?|contact)(?:#[a-z0-9-]+)?$/.test(href);
-const referenceHosts = new Set(['ollama.com', 'docs.ollama.com', 'lmstudio.ai', 'huggingface.co', 'qwen.ai', 'qwenlm.github.io', 'www.ti.com', 'www.mathworks.com', 'www.beckhoff.com']);
+const referenceHosts = new Set(['ollama.com', 'docs.ollama.com', 'lmstudio.ai', 'huggingface.co', 'qwen.ai', 'qwenlm.github.io', 'www.ti.com', 'www.mathworks.com', 'www.beckhoff.com', 'docs.comfy.org']);
 export function isArticleReference(href: string) {
   try {
     const url = new URL(href);
@@ -55,11 +55,14 @@ function validBlock(block: ArticleBlock) {
   if (block.type === 'cards') return Array.isArray(block.items) && block.items.length > 0
     && block.items.every(item => item && text(item.title) && text(item.text) && (item.subtitle === undefined || text(item.subtitle)));
   if (block.type === 'models') return Array.isArray(block.items) && block.items.length > 0
-    && block.items.every(item => item && [item.name, item.workload, item.download, item.command, item.note].every(text) && isArticleReference(item.href));
+    && block.items.every(item => item && [item.name, item.workload, item.download, item.note].every(text)
+      && [item.systemRam, item.vram, item.sharedLpddr, item.command].every(value => value === undefined || text(value))
+      && isArticleReference(item.href));
   if (block.type === 'table') return Array.isArray(block.columns) && block.columns.length > 1 && block.columns.every(text)
     && Array.isArray(block.rows) && block.rows.length > 0
     && block.rows.every(row => Array.isArray(row) && row.length === block.columns.length && row.every(text));
   if (block.type === 'links') return Array.isArray(block.items) && block.items.length > 0
+    && (block.presentation === undefined || block.presentation === 'buttons')
     && block.items.every(item => item && text(item.text) && typeof item.href === 'string'
       && (internalLink(item.href) || isArticleReference(item.href)));
   return block.type === 'image' && publicImage(block.src) && text(block.alt)
