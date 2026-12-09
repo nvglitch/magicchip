@@ -11,6 +11,7 @@ import { firewallCatalog } from '@/lib/firewall-catalog';
 import { commercialCatalog } from '@/lib/commercial-catalog';
 import { commercialLegacyNames } from '@/lib/commercial-product-aliases';
 import { mergeSpecifications } from '@/lib/product-specifications';
+import { getProductPortCounts, type ProductPortCounts } from '@/lib/product-ports';
 import { firewallLegacyNames } from '@/lib/firewall-product-aliases';
 import { nasMotherboardCopy } from '@/lib/nas-motherboard-copy';
 import { tenGigabitPcCopy } from '@/lib/ten-gigabit-pc-copy';
@@ -27,6 +28,7 @@ export type SearchEntry = {
   keywords: string[];
   image?: string;
   specs?: { label: string; value: string }[];
+  portCounts?: ProductPortCounts;
   matchedSpecs?: string[];
 };
 
@@ -237,7 +239,17 @@ const catalogSpecs = new Map<string, { label: string; value: string }[]>(
 );
 catalogSpecs.set(mcai1.name, mcai1.specifications);
 for (const item of brochureUpdates) catalogSpecs.set(item.name, item.specs);
-export const siteSearchIndex: SearchEntry[] = baseSearchIndex.map(entry => ({ ...entry, ...(brochureUpdates.find(item => item.name === entry.title) ? { image: brochureUpdates.find(item => item.name === entry.title)!.image, description: brochureUpdates.find(item => item.name === entry.title)!.tagline } : {}), specs: entry.specs || catalogSpecs.get(entry.title) }));
+const configurableProducts = new Set(baseSearchIndex.filter(entry => entry.type === 'product' && entry.href.includes('#sku-'))
+  .map(entry => entry.href.split('#')[0]));
+
+export const siteSearchIndex: SearchEntry[] = baseSearchIndex.map(entry => {
+  const brochure = brochureUpdates.find(item => item.name === entry.title);
+  const specs = entry.specs || catalogSpecs.get(entry.title);
+  const modelSlug = entry.href.split('/')[3]?.split('#')[0];
+  // A family overview can combine specs from different machines. Count ports on its concrete SKUs.
+  const portCounts = entry.type !== 'product' ? undefined : configurableProducts.has(entry.href) ? {} : getProductPortCounts(specs || [], modelSlug);
+  return { ...entry, ...(brochure ? { image: brochure.image, description: brochure.tagline } : {}), specs, portCounts };
+});
 
 export function searchSite(query: string): SearchEntry[] {
   if (!query.trim()) return [];

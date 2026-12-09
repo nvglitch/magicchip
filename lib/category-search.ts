@@ -1,4 +1,4 @@
-import { searchSite, type SearchEntry } from '@/lib/site-search';
+import { searchSite, siteSearchIndex, type SearchEntry } from '@/lib/site-search';
 import { industrialCatalog } from '@/lib/industrial-catalog';
 import { commercialCatalog } from '@/lib/commercial-catalog';
 import { firewallCatalog } from '@/lib/firewall-catalog';
@@ -7,12 +7,13 @@ import { germanAiCopy } from '@/lib/ai-product-german';
 import type { CatalogProductTranslations } from '@/lib/catalog-product-copy';
 import type { ProductConfiguration } from '@/lib/product-specifications';
 import type { Language } from '@/lib/i18n/config';
+import { portKinds, removePortCountTerms, type PortKind } from '@/lib/product-ports';
 
 export const categorySearchTerms: Record<string, string[]> = {
-  'industrial-mini-pc': ['COM', 'LAN', 'GPIO', 'RS485', '9-36V', 'fanless'],
+  'industrial-mini-pc': ['GPIO', 'RS485', '9-36V', 'fanless'],
   'ai-mini-pc': ['AMD', 'Intel', 'LPDDR5', 'DDR5', 'USB4', '10GbE', 'OCuLink', 'MCIO'],
   'commercial-mini-pc': ['Intel', 'AMD', 'DDR4', 'DDR5', 'NVMe', 'HDMI', 'USB4', '10GbE', 'SFP+'],
-  'firewall-mini-pc': ['LAN', '2.5GbE', '10GbE', 'DDR5', 'NVMe', 'Intel'],
+  'firewall-mini-pc': ['2.5GbE', '10GbE', 'DDR5', 'NVMe', 'Intel'],
 };
 
 function termPattern(term: string) {
@@ -26,6 +27,24 @@ export function hasSearchTerm(query: string, term: string) {
 export function toggleSearchTerm(query: string, term: string, checked: boolean) {
   if (checked) return hasSearchTerm(query, term) ? query : `${query.trim()} ${term}`.trim();
   return query.replace(termPattern(term), ' ').replace(/\s+/g, ' ').trim();
+}
+
+export function setPortCountTerm(query: string, port: PortKind, count?: number) {
+  const rest = removePortCountTerms(query, port).replace(/\s+/g, ' ').trim();
+  return count === undefined ? rest : [rest, `${count} ${port}`].filter(Boolean).join(' ');
+}
+
+export function categoryPortOptions(category: string) {
+  const prefix = `/products/${category}/`;
+  const products = siteSearchIndex.filter(entry => entry.type === 'product' && entry.href.startsWith(prefix));
+  return portKinds.map(port => {
+    const counts = new Set<number>();
+    for (const entry of products) {
+      const count = entry.portCounts?.[port]?.count;
+      if (count) counts.add(count);
+    }
+    return { port, counts: [...counts].sort((a, b) => a - b) };
+  });
 }
 
 export function searchCategory(query: string, category: string) {

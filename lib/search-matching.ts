@@ -1,5 +1,6 @@
 import type { SearchEntry } from './site-search';
 import { translateSearchTerms, removeSearchFillers } from './search-language';
+import { getProductPortCounts, portCountTerms, removePortCountTerms } from './product-ports';
 
 export function normalizeSearch(value: string): string {
   return translateSearchTerms(value)
@@ -55,13 +56,25 @@ function networkRates(value: string) {
 }
 
 export function matchSearch(entry: SearchEntry, query: string): { score: number; matchedSpecs: string[] } | null {
-  let remaining = normalizeSearch(query);
+  const portRequests = portCountTerms(query);
+  if (portRequests.length && entry.type !== 'product') return null;
+  let remaining = normalizeSearch(portRequests.length ? removePortCountTerms(query) : query);
   const exactModel = remaining.replace(/[^a-z0-9]/g, '') === normalizeSearch(entry.title).replace(/[^a-z0-9]/g, '');
-  if (exactModel) return { score: 1000, matchedSpecs: [] };
+  if (exactModel && !portRequests.length) return { score: 1000, matchedSpecs: [] };
   const specs = entry.specs || [];
   const evidence = new Set<string>();
-  let score = 0;
+  let score = exactModel ? 1000 : 0;
   const add = (spec: { label: string; value: string }) => evidence.add(`${spec.label}: ${spec.value}`);
+  if (portRequests.length) {
+    const ports = entry.portCounts || getProductPortCounts(specs);
+    for (const { port, count } of portRequests) {
+      const match = ports[port];
+      if (!match || match.count !== count) return null;
+      match.specs.forEach(add);
+      score += 60;
+    }
+    if (exactModel) return { score, matchedSpecs: [...evidence].slice(0, 3) };
+  }
   const network = specs.filter(spec => /network|ethernet|\bnic\b|\blan\b/i.test(spec.label) && specified(spec.value));
   const ethernetQueries = [...query.matchAll(/\b(\d+(?:\.\d+)?)\s*(?:gbe|gigabit(?:\s+ethernet)?)\b/gi)];
   const networkQualified = ethernetQueries.length > 0 || /\b(lan|network|ethernet|i226|i225|i210|i211)\b/.test(remaining);

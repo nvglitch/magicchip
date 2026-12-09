@@ -17,9 +17,10 @@ function load(filename) {
   } });
   return exports;
 }
-const { hasSearchTerm, toggleSearchTerm, searchCategory, categorySearchTerms, categoryResultCopy } = load('lib/category-search.ts');
+const { hasSearchTerm, toggleSearchTerm, searchCategory, categorySearchTerms, categoryResultCopy, categoryPortOptions, setPortCountTerm } = load('lib/category-search.ts');
 const { matchSearch } = load('lib/search-matching.ts');
 const { categorySearchCopy } = load('lib/category-search-copy.ts');
+const { searchSite } = load('lib/site-search.ts');
 assert.equal(toggleSearchTerm('MCIPC9', 'COM', true), 'MCIPC9 COM');
 assert.equal(toggleSearchTerm('MCIPC9 COM', 'COM', false), 'MCIPC9');
 assert.equal(toggleSearchTerm('Intel DDR5', 'DDR5', true), 'Intel DDR5');
@@ -55,4 +56,36 @@ for (const absent of ['None', 'No COM ports', '0 x COM', 'Not listed', 'Not spec
 assert(matchSearch(box([{ label: 'Expansion', value: '2 x COM array-pin headers' }]), 'COM'));
 assert(!searchCategory('10GbE', 'commercial-mini-pc').some(result => result.title === 'MCN1'));
 assert.equal(searchCategory('10GbE', 'industrial-mini-pc').length, 0);
-console.log('Category search checks passed: checkbox/text synchronization, manual text preservation, full-catalog scope, SKU deep links, five languages and field-bound Ethernet/serial constraints.');
+
+assert.equal(setPortCountTerm('Intel 2COM 4LAN USB4', 'COM', 6), 'Intel 4LAN USB4 6 COM');
+assert.equal(setPortCountTerm('Intel 2 × COM 4LAN USB4', 'COM'), 'Intel 4LAN USB4');
+assert.equal(setPortCountTerm('2 x USB 3.0', 'USB', 6), '2 x USB 3.0 6 USB');
+const industrialOptions = Object.fromEntries(categoryPortOptions('industrial-mini-pc').map(({ port, counts }) => [port, counts]));
+assert(industrialOptions.COM.includes(1) && industrialOptions.COM.includes(12));
+assert(industrialOptions.LAN.includes(4) && industrialOptions.USB.includes(6));
+assert(categoryPortOptions('ai-mini-pc').find(option => option.port === 'COM').counts.length === 0);
+
+const externalPorts = box([
+  { label: 'Network', value: '2 x 2.5GbE RJ45; 2 x 10GbE RJ45 / 2 x 10GbE SFP+; 1 x IPMI RJ45' },
+  { label: 'Front I/O', value: '2 x USB 2.0; 1 x COM RST button' },
+  { label: 'Rear I/O', value: '2 x DB9 RS-232; 1 x USB 3.0; 1 x Type-C USB 3.2; 1 x USB4' },
+  { label: 'Internal I/O', value: '2 x USB 2.0 headers; 2 x COM headers' },
+]);
+assert(matchSearch(externalPorts, '2COM 4 LAN 4 USB'));
+assert(matchSearch(externalPorts, '4 USB USB4'));
+for (const query of ['1COM', '3COM', '5LAN', '6LAN', '5USB', '6USB', '2COM 4COM']) {
+  assert.equal(matchSearch(externalPorts, query), null, query);
+}
+
+const findPaths = query => Array.from(searchSite(query), result => result.href);
+assert.deepEqual(findPaths('Intel 2COM 5LAN 4USB'), ['/products/industrial-mini-pc/mcipcd1']);
+assert.equal(searchCategory('1COM 4LAN 6USB', 'industrial-mini-pc').some(result => result.title === 'MCIPCA2'), true);
+assert.deepEqual(findPaths('MCIPCE1 6COM 10USB'), ['/products/industrial-mini-pc/mcipce1#sku-10-usb']);
+assert.deepEqual(findPaths('MCIPCE1 12COM 10USB'), []);
+assert.deepEqual(findPaths('MCNAS14B 8LAN 8USB'), ['/products/commercial-mini-pc/mcnas14b']);
+assert.deepEqual(findPaths('MCNAS14B 6LAN'), []);
+assert.deepEqual(findPaths('MCR10 4LAN 6USB'), ['/products/commercial-mini-pc/mcr10']);
+assert.deepEqual(findPaths('MCR10 1COM'), []);
+assert.deepEqual(findPaths('MC30W 6USB'), ['/products/firewall-mini-pc/mc30w']);
+assert.deepEqual(findPaths('MC12N-1U6L 2USB'), ['/products/firewall-mini-pc/mc12n-1u6l']);
+console.log('Category search checks passed: control/text synchronization, full-catalog scope, exact external port counts, SKU deep links and five languages.');
