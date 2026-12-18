@@ -471,7 +471,7 @@ export default function Navbar() {
                                 })}
                               </div>
                             ) : (
-                              <AiFamilyCards products={activeMegaCategory.products} />
+                              <AiFamilyCards language={language} products={activeMegaCategory.products} />
                             )}
                           </div>
                         </div>

@@ -83,7 +83,7 @@ assert.equal(matchSearch(fixture([{ label: 'Dimensions', value: '159 × 80 × 13
 assert(matchSearch(power('65 W USB-C PD input'), '65W'));
 assert(matchSearch(power('65W USB-C PD input'), '65 W'));
 const products = siteSearchIndex.filter(e => e.type === 'product');
-assert.equal(products.length, 164);
+assert.equal(products.length, 165);
 assert(products.every(e => e.specs?.length));
 assert.equal(new Set(products.map(e => e.href)).size, products.length);
 for (const query of ['MCDPC2', 'Core Ultra 96GB Thunderbolt 4', 'Dampfkammer', 'chambre à vapeur', 'camera di vapore', 'cámara de vapor']) {
@@ -317,7 +317,29 @@ for (const entry of products.filter(item => item.href.includes('#sku-'))) {
 }
 
 // AIPC family routes retain exact model facts and configuration-specific images.
-assert.deepEqual(Array.from(aiCatalog, item => item.id).sort(), ['mcai2', 'mcaipc3']);
+assert.deepEqual(Array.from(aiCatalog, item => item.id).sort(), ['mcai2', 'mcaipc3', 'mcaipc4']);
+
+const mcaipc4 = load('content/products/items/mcaipc4.json');
+const mcaipc4Path = '/products/ai-mini-pc/mcaipc4';
+assert.equal(searchSite('MCAIPC4')[0]?.href, mcaipc4Path);
+for (const query of ['AMD 192GB LPDDR5X', 'MCAIPC4 2LAN 6USB', 'MCAIPC4 10GbE USB4', '192 Go de LPDDR5X']) {
+  assert(searchSite(query).some(item => item.href === mcaipc4Path), query);
+}
+for (const query of ['MCAIPC4 8USB', 'MCAIPC4 4LAN', 'MCAIPC4 2COM']) {
+  assert(!searchSite(query).some(item => item.href === mcaipc4Path), query);
+}
+assert.deepEqual(mcaipc4.specifications, mcaipc4.specs);
+for (const language of ['de', 'fr', 'it', 'es']) {
+  const copy = mcaipc4.translations[language];
+  assert.equal(copy.specs.length, mcaipc4.specs.length);
+  assert.equal(copy.highlights.length, mcaipc4.highlights.length);
+  assert.equal(copy.galleryCards.length, mcaipc4.galleryCards.length);
+  assert.equal(copy.features.length, mcaipc4.features.length);
+  assert.equal(load('lib/seo.ts').productSeo.mcaipc4.descriptionTranslations[language], copy.tagline);
+}
+for (const image of [mcaipc4.image, ...mcaipc4.galleryImages]) {
+  assert(fs.existsSync(path.join(__dirname, '..', 'public', image)), image);
+}
 for (const model of mcaipc3Models) {
   const result = searchSite(model.name)[0];
   assert.equal(result.href, aiProductAliases[model.id]);

@@ -1,0 +1,727 @@
+{
+  "id": "mcaipc4",
+  "name": "MCAIPC4",
+  "category": "ai-mini-pc",
+  "published": true,
+  "image": "/assets/products/ai/reviewed/mcaipc4/rear.webp",
+  "images": [
+    "/assets/products/ai/reviewed/mcaipc4/rear.webp"
+  ],
+  "galleryImages": [
+    "/assets/products/ai/reviewed/mcaipc4/front.webp",
+    "/assets/products/ai/reviewed/mcaipc4/rear.webp"
+  ],
+  "sourceBrochure": "AIPC/MCAIPC4 Brochure.pdf",
+  "sourceSha256": "fdc8bb914cb5aa35deaa08824035d7662b5685aa7993bf0ea19a7eb2fa0b93a7",
+  "tagline": "Ryzen AI Max+ 495 mini PC with up to 192 GB LPDDR5X",
+  "description": "MCAIPC4 combines AMD Ryzen AI Max+ 495 processing and Radeon 8065S graphics with up to 192 GB LPDDR5X memory for local AI and professional workloads. It supports four PCIe 4.0 M.2 SSDs, up to four displays and standard 10GbE plus 2.5GbE networking.",
+  "highlights": [
+    "AMD Ryzen AI Max+ 495",
+    "Up to 192 GB LPDDR5X",
+    "4 × M.2 2280 PCIe 4.0",
+    "10GbE + 2.5GbE (standard)"
+  ],
+  "specs": [
+    {
+      "label": "Model",
+      "value": "MCAIPC4"
+    },
+    {
+      "label": "CPU",
+      "value": "AMD Ryzen AI Max+ 495 (FP11), TDP up to 155 W"
+    },
+    {
+      "label": "Graphics",
+      "value": "AMD Radeon 8065S Graphics"
+    },
+    {
+      "label": "Memory",
+      "value": "256-bit LPDDR5X, up to 192 GB"
+    },
+    {
+      "label": "Display",
+      "value": "Up to four displays via HDMI 2.1, DisplayPort 2.1 and 2 × USB4 Type-C"
+    },
+    {
+      "label": "Network",
+      "value": "1 × 10GbE RJ45 (AQC113) + 1 × 2.5GbE RJ45 (Intel I226); optional dual 2.5GbE configuration"
+    },
+    {
+      "label": "Wi-Fi / Bluetooth",
+      "value": "1 × M.2 2230 E-key slot for a Wi-Fi and Bluetooth module"
+    },
+    {
+      "label": "Storage",
+      "value": "4 × M.2 2280 M-key slots for PCIe 4.0 SSDs (2 × PCIe x4 and 2 × PCIe x2)"
+    },
+    {
+      "label": "Storage expansion",
+      "value": "Optional controller for 4 × SATA 3.0 drives, up to 6 Gbps per port"
+    },
+    {
+      "label": "USB",
+      "value": "2 × USB 3.x Type-A (10 Gbps) + 4 × USB 3.0 Type-A + 2 × USB4 Type-C"
+    },
+    {
+      "label": "Audio",
+      "value": "Realtek ALC269 HD Audio with a 3.5 mm headset jack"
+    },
+    {
+      "label": "Front I/O",
+      "value": "1 × USB4 Type-C, 2 × USB Type-A (10 Gbps), SD card reader, power button, Clear CMOS button; optional CPU power-mode button (low / medium / high)"
+    },
+    {
+      "label": "Rear I/O",
+      "value": "1 × USB4 Type-C, 4 × USB 3.0 Type-A, HDMI, DisplayPort, 2 × RJ45, headset jack and DC input"
+    },
+    {
+      "label": "Power",
+      "value": "19 V DC (5.5 × 2.5 mm) by default; rear USB-C PD 3.1 (28 V, 5 A) or 8-pin ATX input on the board"
+    },
+    {
+      "label": "Cooling",
+      "value": "2 × 4-pin 12 V PWM headers for the CPU and system fans"
+    },
+    {
+      "label": "Motherboard",
+      "value": "Mini-ITX (170 × 170 mm), black PCB with solid capacitors"
+    },
+    {
+      "label": "BIOS",
+      "value": "AMI BIOS with SPI flash and multilingual support"
+    },
+    {
+      "label": "Status LEDs",
+      "value": "CPU, memory, graphics and boot indicators"
+    },
+    {
+      "label": "Power management",
+      "value": "Modern Standby, S4 and S5 with USB wake from Modern Standby"
+    },
+    {
+      "label": "OS",
+      "value": "Windows 10, Windows 11 and Linux"
+    },
+    {
+      "label": "Startup and wake",
+      "value": "Wake-on-LAN, PXE network boot, scheduled power-on and automatic restart after power loss. These features are disabled by default and can be enabled in the BIOS."
+    }
+  ],
+  "galleryCards": [
+    {
+      "image": "/assets/products/ai/reviewed/mcaipc4/front.webp",
+      "title": "MCAIPC4 front panel"
+    },
+    {
+      "image": "/assets/products/ai/reviewed/mcaipc4/rear.webp",
+      "title": "MCAIPC4 rear view",
+      "description": "Reference configuration. Port layout and installed options may vary by order."
+    }
+  ],
+  "features": [
+    {
+      "icon": "Cpu",
+      "title": "High-capacity memory",
+      "description": "Up to 192 GB of 256-bit LPDDR5X memory supports local AI workloads on the AMD Ryzen AI Max+ 495 and Radeon 8065S platform."
+    },
+    {
+      "icon": "HardDrive",
+      "title": "Four M.2 SSD slots",
+      "description": "Two PCIe 4.0 x4 and two PCIe 4.0 x2 M.2 2280 slots accommodate local storage. A SATA controller is optional."
+    },
+    {
+      "icon": "Network",
+      "title": "Dual Ethernet and display connectivity",
+      "description": "Standard 10GbE and 2.5GbE Ethernet, HDMI 2.1, DisplayPort 2.1 and two USB4 ports connect networks and up to four displays."
+    }
+  ],
+  "specificationHeading": "Technical specifications",
+  "specifications": [
+    {
+      "label": "Model",
+      "value": "MCAIPC4"
+    },
+    {
+      "label": "CPU",
+      "value": "AMD Ryzen AI Max+ 495 (FP11), TDP up to 155 W"
+    },
+    {
+      "label": "Graphics",
+      "value": "AMD Radeon 8065S Graphics"
+    },
+    {
+      "label": "Memory",
+      "value": "256-bit LPDDR5X, up to 192 GB"
+    },
+    {
+      "label": "Display",
+      "value": "Up to four displays via HDMI 2.1, DisplayPort 2.1 and 2 × USB4 Type-C"
+    },
+    {
+      "label": "Network",
+      "value": "1 × 10GbE RJ45 (AQC113) + 1 × 2.5GbE RJ45 (Intel I226); optional dual 2.5GbE configuration"
+    },
+    {
+      "label": "Wi-Fi / Bluetooth",
+      "value": "1 × M.2 2230 E-key slot for a Wi-Fi and Bluetooth module"
+    },
+    {
+      "label": "Storage",
+      "value": "4 × M.2 2280 M-key slots for PCIe 4.0 SSDs (2 × PCIe x4 and 2 × PCIe x2)"
+    },
+    {
+      "label": "Storage expansion",
+      "value": "Optional controller for 4 × SATA 3.0 drives, up to 6 Gbps per port"
+    },
+    {
+      "label": "USB",
+      "value": "2 × USB 3.x Type-A (10 Gbps) + 4 × USB 3.0 Type-A + 2 × USB4 Type-C"
+    },
+    {
+      "label": "Audio",
+      "value": "Realtek ALC269 HD Audio with a 3.5 mm headset jack"
+    },
+    {
+      "label": "Front I/O",
+      "value": "1 × USB4 Type-C, 2 × USB Type-A (10 Gbps), SD card reader, power button, Clear CMOS button; optional CPU power-mode button (low / medium / high)"
+    },
+    {
+      "label": "Rear I/O",
+      "value": "1 × USB4 Type-C, 4 × USB 3.0 Type-A, HDMI, DisplayPort, 2 × RJ45, headset jack and DC input"
+    },
+    {
+      "label": "Power",
+      "value": "19 V DC (5.5 × 2.5 mm) by default; rear USB-C PD 3.1 (28 V, 5 A) or 8-pin ATX input on the board"
+    },
+    {
+      "label": "Cooling",
+      "value": "2 × 4-pin 12 V PWM headers for the CPU and system fans"
+    },
+    {
+      "label": "Motherboard",
+      "value": "Mini-ITX (170 × 170 mm), black PCB with solid capacitors"
+    },
+    {
+      "label": "BIOS",
+      "value": "AMI BIOS with SPI flash and multilingual support"
+    },
+    {
+      "label": "Status LEDs",
+      "value": "CPU, memory, graphics and boot indicators"
+    },
+    {
+      "label": "Power management",
+      "value": "Modern Standby, S4 and S5 with USB wake from Modern Standby"
+    },
+    {
+      "label": "OS",
+      "value": "Windows 10, Windows 11 and Linux"
+    },
+    {
+      "label": "Startup and wake",
+      "value": "Wake-on-LAN, PXE network boot, scheduled power-on and automatic restart after power loss. These features are disabled by default and can be enabled in the BIOS."
+    }
+  ],
+  "translations": {
+    "de": {
+      "tagline": "Mini-PC mit Ryzen AI Max+ 495 und bis zu 192 GB LPDDR5X",
+      "description": "Der MCAIPC4 kombiniert den AMD Ryzen AI Max+ 495 und Radeon-8065S-Grafik mit bis zu 192 GB LPDDR5X-Arbeitsspeicher für lokale KI und professionelle Anwendungen. Er unterstützt vier PCIe-4.0-M.2-SSDs, bis zu vier Bildschirme und standardmäßig 10GbE plus 2,5GbE.",
+      "highlights": [
+        "AMD Ryzen AI Max+ 495",
+        "Bis zu 192 GB LPDDR5X",
+        "4 × M.2 2280 PCIe 4.0",
+        "10GbE + 2,5GbE (Standard)"
+      ],
+      "specs": [
+        {
+          "label": "Modell",
+          "value": "MCAIPC4"
+        },
+        {
+          "label": "Prozessor",
+          "value": "AMD Ryzen AI Max+ 495 (FP11), TDP bis zu 155 W"
+        },
+        {
+          "label": "Grafik",
+          "value": "AMD Radeon 8065S"
+        },
+        {
+          "label": "Arbeitsspeicher",
+          "value": "256-Bit-LPDDR5X, bis zu 192 GB"
+        },
+        {
+          "label": "Bildschirmausgänge",
+          "value": "Bis zu vier Bildschirme über HDMI 2.1, DisplayPort 2.1 und 2 × USB4 Typ-C"
+        },
+        {
+          "label": "Netzwerk",
+          "value": "1 × 10GbE RJ45 (AQC113) + 1 × 2,5GbE RJ45 (Intel I226); optional zwei 2,5GbE-Anschlüsse"
+        },
+        {
+          "label": "WLAN / Bluetooth",
+          "value": "1 × M.2-2230-E-Key-Steckplatz für ein WLAN- und Bluetooth-Modul"
+        },
+        {
+          "label": "Speicher",
+          "value": "4 × M.2-2280-M-Key-Steckplätze für PCIe-4.0-SSDs (2 × PCIe x4 und 2 × PCIe x2)"
+        },
+        {
+          "label": "Speichererweiterung",
+          "value": "Optionaler Controller für 4 × SATA-3.0-Laufwerke, bis zu 6 Gbit/s pro Anschluss"
+        },
+        {
+          "label": "USB",
+          "value": "2 × USB 3.x Typ-A (10 Gbit/s) + 4 × USB 3.0 Typ-A + 2 × USB4 Typ-C"
+        },
+        {
+          "label": "Audio",
+          "value": "Realtek ALC269 HD Audio mit 3,5-mm-Headsetanschluss"
+        },
+        {
+          "label": "Vordere Anschlüsse",
+          "value": "1 × USB4 Typ-C, 2 × USB Typ-A (10 Gbit/s), SD-Kartenleser, Ein-/Ausschalter, Clear-CMOS-Taste; optionaler Schalter für CPU-Leistungsstufen (niedrig / mittel / hoch)"
+        },
+        {
+          "label": "Hintere Anschlüsse",
+          "value": "1 × USB4 Typ-C, 4 × USB 3.0 Typ-A, HDMI, DisplayPort, 2 × RJ45, Headsetanschluss und Gleichstromeingang"
+        },
+        {
+          "label": "Stromversorgung",
+          "value": "Standardmäßig 19 V DC (5,5 × 2,5 mm); USB-C PD 3.1 (28 V, 5 A) auf der Rückseite oder 8-poliger ATX-Stromeingang auf der Platine"
+        },
+        {
+          "label": "Kühlung",
+          "value": "2 × 4-polige 12-V-PWM-Anschlüsse für CPU- und Systemlüfter"
+        },
+        {
+          "label": "Mainboard",
+          "value": "Mini-ITX (170 × 170 mm), schwarze Leiterplatte mit Feststoffkondensatoren"
+        },
+        {
+          "label": "BIOS",
+          "value": "AMI BIOS mit SPI-Flash und mehrsprachiger Unterstützung"
+        },
+        {
+          "label": "Status-LEDs",
+          "value": "Anzeigen für CPU, Arbeitsspeicher, Grafik und Systemstart"
+        },
+        {
+          "label": "Energieverwaltung",
+          "value": "Modern Standby, S4 und S5 mit USB-Weckfunktion aus Modern Standby"
+        },
+        {
+          "label": "Betriebssysteme",
+          "value": "Windows 10, Windows 11 und Linux"
+        },
+        {
+          "label": "Start- und Weckfunktionen",
+          "value": "Wake-on-LAN, PXE-Netzwerkstart, zeitgesteuertes Einschalten und automatischer Neustart nach Stromausfall. Diese Funktionen sind standardmäßig deaktiviert und lassen sich im BIOS einschalten."
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/ai/reviewed/mcaipc4/front.webp",
+          "title": "MCAIPC4 Vorderseite"
+        },
+        {
+          "image": "/assets/products/ai/reviewed/mcaipc4/rear.webp",
+          "title": "MCAIPC4 Rückansicht",
+          "description": "Referenzkonfiguration. Anschlussbelegung und installierte Optionen können je nach Bestellung abweichen."
+        }
+      ],
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Große Speicherkapazität",
+          "description": "Bis zu 192 GB 256-Bit-LPDDR5X stehen für lokale KI-Anwendungen auf der Plattform mit AMD Ryzen AI Max+ 495 und Radeon 8065S bereit."
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Vier M.2-SSD-Steckplätze",
+          "description": "Zwei M.2-2280-Steckplätze mit PCIe 4.0 x4 und zwei mit PCIe 4.0 x2 bieten Platz für lokale SSDs. Ein SATA-Controller ist optional erhältlich."
+        },
+        {
+          "icon": "Network",
+          "title": "Dual-LAN und Bildschirmausgänge",
+          "description": "Standardmäßig verbinden 10GbE und 2,5GbE das System mit dem Netzwerk. HDMI 2.1, DisplayPort 2.1 und zwei USB4-Anschlüsse unterstützen bis zu vier Bildschirme."
+        }
+      ],
+      "specificationHeading": "Technische Daten"
+    },
+    "fr": {
+      "tagline": "Mini PC Ryzen AI Max+ 495 avec jusqu’à 192 Go de LPDDR5X",
+      "description": "Le MCAIPC4 associe le processeur AMD Ryzen AI Max+ 495 et le circuit graphique Radeon 8065S à une mémoire LPDDR5X pouvant atteindre 192 Go pour l’IA locale et les applications professionnelles. Il prend en charge quatre SSD M.2 PCIe 4.0, jusqu’à quatre écrans et une connexion réseau 10GbE plus 2,5GbE en standard.",
+      "highlights": [
+        "AMD Ryzen AI Max+ 495",
+        "Jusqu’à 192 Go de LPDDR5X",
+        "4 × M.2 2280 PCIe 4.0",
+        "10GbE + 2,5GbE (standard)"
+      ],
+      "specs": [
+        {
+          "label": "Modèle",
+          "value": "MCAIPC4"
+        },
+        {
+          "label": "Processeur",
+          "value": "AMD Ryzen AI Max+ 495 (FP11), TDP jusqu’à 155 W"
+        },
+        {
+          "label": "Graphismes",
+          "value": "AMD Radeon 8065S"
+        },
+        {
+          "label": "Mémoire vive",
+          "value": "LPDDR5X 256 bits, jusqu’à 192 Go"
+        },
+        {
+          "label": "Affichage",
+          "value": "Jusqu’à quatre écrans via HDMI 2.1, DisplayPort 2.1 et 2 × USB4 Type-C"
+        },
+        {
+          "label": "Réseau",
+          "value": "1 × RJ45 10GbE (AQC113) + 1 × RJ45 2,5GbE (Intel I226); double 2,5GbE en option"
+        },
+        {
+          "label": "Wi-Fi / Bluetooth",
+          "value": "1 × emplacement M.2 2230 E-key pour un module Wi-Fi et Bluetooth"
+        },
+        {
+          "label": "Stockage",
+          "value": "4 × emplacements M.2 2280 M-key pour SSD PCIe 4.0 (2 × PCIe x4 et 2 × PCIe x2)"
+        },
+        {
+          "label": "Extension de stockage",
+          "value": "Contrôleur en option pour 4 × disques SATA 3.0, jusqu’à 6 Gbit/s par port"
+        },
+        {
+          "label": "USB",
+          "value": "2 × USB 3.x Type-A (10 Gbit/s) + 4 × USB 3.0 Type-A + 2 × USB4 Type-C"
+        },
+        {
+          "label": "Audio",
+          "value": "Realtek ALC269 HD Audio avec prise casque-micro de 3,5 mm"
+        },
+        {
+          "label": "Interfaces avant",
+          "value": "1 × USB4 Type-C, 2 × USB Type-A (10 Gbit/s), lecteur de cartes SD, bouton d’alimentation, bouton Clear CMOS; bouton optionnel de réglage de la puissance du processeur (faible / moyenne / élevée)"
+        },
+        {
+          "label": "Interfaces arrière",
+          "value": "1 × USB4 Type-C, 4 × USB 3.0 Type-A, HDMI, DisplayPort, 2 × RJ45, prise casque-micro et entrée d’alimentation DC"
+        },
+        {
+          "label": "Alimentation",
+          "value": "19 V DC (5,5 × 2,5 mm) par défaut; USB-C PD 3.1 arrière (28 V, 5 A) ou entrée ATX à 8 broches sur la carte"
+        },
+        {
+          "label": "Refroidissement",
+          "value": "2 × connecteurs PWM 12 V à 4 broches pour les ventilateurs du processeur et du système"
+        },
+        {
+          "label": "Carte mère",
+          "value": "Mini-ITX (170 × 170 mm), circuit imprimé noir avec condensateurs solides"
+        },
+        {
+          "label": "BIOS",
+          "value": "BIOS AMI avec mémoire flash SPI et prise en charge de plusieurs langues"
+        },
+        {
+          "label": "Voyants d’état",
+          "value": "Indicateurs du processeur, de la mémoire, des graphismes et du démarrage"
+        },
+        {
+          "label": "Gestion de l’énergie",
+          "value": "Modern Standby, S4 et S5 avec réveil par USB depuis Modern Standby"
+        },
+        {
+          "label": "Systèmes d’exploitation",
+          "value": "Windows 10, Windows 11 et Linux"
+        },
+        {
+          "label": "Démarrage et réveil",
+          "value": "Wake-on-LAN, démarrage réseau PXE, mise en marche programmée et redémarrage automatique après une coupure de courant. Ces fonctions sont désactivées par défaut et peuvent être activées dans le BIOS."
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/ai/reviewed/mcaipc4/front.webp",
+          "title": "Face avant du MCAIPC4"
+        },
+        {
+          "image": "/assets/products/ai/reviewed/mcaipc4/rear.webp",
+          "title": "Vue arrière du MCAIPC4",
+          "description": "Configuration indicative. La disposition des ports et les options installées peuvent varier selon la commande."
+        }
+      ],
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Mémoire de grande capacité",
+          "description": "Jusqu’à 192 Go de LPDDR5X 256 bits pour les tâches d’IA locale sur une plateforme AMD Ryzen AI Max+ 495 et Radeon 8065S."
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Quatre emplacements SSD M.2",
+          "description": "Deux emplacements M.2 2280 en PCIe 4.0 x4 et deux en PCIe 4.0 x2 assurent le stockage local. Un contrôleur SATA est proposé en option."
+        },
+        {
+          "icon": "Network",
+          "title": "Double réseau Ethernet et affichage",
+          "description": "Les ports Ethernet 10GbE et 2,5GbE standard assurent la connexion réseau. HDMI 2.1, DisplayPort 2.1 et deux ports USB4 prennent en charge jusqu’à quatre écrans."
+        }
+      ],
+      "specificationHeading": "Caractéristiques techniques"
+    },
+    "it": {
+      "tagline": "Mini PC Ryzen AI Max+ 495 con fino a 192 GB di LPDDR5X",
+      "description": "MCAIPC4 abbina il processore AMD Ryzen AI Max+ 495 e la grafica Radeon 8065S a una memoria LPDDR5X fino a 192 GB per l’IA locale e le applicazioni professionali. Supporta quattro SSD M.2 PCIe 4.0, fino a quattro schermi e connettività Ethernet 10GbE più 2,5GbE di serie.",
+      "highlights": [
+        "AMD Ryzen AI Max+ 495",
+        "Fino a 192 GB LPDDR5X",
+        "4 × M.2 2280 PCIe 4.0",
+        "10GbE + 2,5GbE (standard)"
+      ],
+      "specs": [
+        {
+          "label": "Modello",
+          "value": "MCAIPC4"
+        },
+        {
+          "label": "Processore",
+          "value": "AMD Ryzen AI Max+ 495 (FP11), TDP fino a 155 W"
+        },
+        {
+          "label": "Grafica",
+          "value": "AMD Radeon 8065S"
+        },
+        {
+          "label": "Memoria",
+          "value": "LPDDR5X a 256 bit, fino a 192 GB"
+        },
+        {
+          "label": "Uscite video",
+          "value": "Fino a quattro schermi tramite HDMI 2.1, DisplayPort 2.1 e 2 × USB4 Type-C"
+        },
+        {
+          "label": "Rete",
+          "value": "1 × RJ45 10GbE (AQC113) + 1 × RJ45 2,5GbE (Intel I226); opzione con due porte 2,5GbE"
+        },
+        {
+          "label": "Wi-Fi / Bluetooth",
+          "value": "1 × slot M.2 2230 E-key per un modulo Wi-Fi e Bluetooth"
+        },
+        {
+          "label": "Archiviazione",
+          "value": "4 × slot M.2 2280 M-key per SSD PCIe 4.0 (2 × PCIe x4 e 2 × PCIe x2)"
+        },
+        {
+          "label": "Espansione archiviazione",
+          "value": "Controller opzionale per 4 × unità SATA 3.0, fino a 6 Gbit/s per porta"
+        },
+        {
+          "label": "USB",
+          "value": "2 × USB 3.x Type-A (10 Gbit/s) + 4 × USB 3.0 Type-A + 2 × USB4 Type-C"
+        },
+        {
+          "label": "Audio",
+          "value": "Realtek ALC269 HD Audio con jack cuffie e microfono da 3,5 mm"
+        },
+        {
+          "label": "Interfacce anteriori",
+          "value": "1 × USB4 Type-C, 2 × USB Type-A (10 Gbit/s), lettore di schede SD, pulsante di accensione, pulsante Clear CMOS; pulsante opzionale per i livelli di potenza della CPU (basso / medio / alto)"
+        },
+        {
+          "label": "Interfacce posteriori",
+          "value": "1 × USB4 Type-C, 4 × USB 3.0 Type-A, HDMI, DisplayPort, 2 × RJ45, jack cuffie e microfono e ingresso DC"
+        },
+        {
+          "label": "Alimentazione",
+          "value": "19 V DC (5,5 × 2,5 mm) di serie; USB-C PD 3.1 posteriore (28 V, 5 A) o ingresso ATX a 8 pin sulla scheda"
+        },
+        {
+          "label": "Raffreddamento",
+          "value": "2 × connettori PWM 12 V a 4 pin per le ventole della CPU e del sistema"
+        },
+        {
+          "label": "Scheda madre",
+          "value": "Mini-ITX (170 × 170 mm), PCB nero con condensatori a stato solido"
+        },
+        {
+          "label": "BIOS",
+          "value": "BIOS AMI con flash SPI e supporto multilingue"
+        },
+        {
+          "label": "LED di stato",
+          "value": "Indicatori della CPU, della memoria, della grafica e dell’avvio"
+        },
+        {
+          "label": "Gestione energetica",
+          "value": "Modern Standby, S4 e S5 con riattivazione USB da Modern Standby"
+        },
+        {
+          "label": "Sistemi operativi",
+          "value": "Windows 10, Windows 11 e Linux"
+        },
+        {
+          "label": "Avvio e riattivazione",
+          "value": "Wake-on-LAN, avvio da rete PXE, accensione programmata e riavvio automatico dopo un’interruzione di corrente. Queste funzioni sono disattivate di serie e possono essere abilitate nel BIOS."
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/ai/reviewed/mcaipc4/front.webp",
+          "title": "Pannello anteriore MCAIPC4"
+        },
+        {
+          "image": "/assets/products/ai/reviewed/mcaipc4/rear.webp",
+          "title": "Vista posteriore MCAIPC4",
+          "description": "Configurazione di riferimento. La disposizione delle porte e le opzioni installate possono variare in base all’ordine."
+        }
+      ],
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Memoria ad alta capacità",
+          "description": "Fino a 192 GB di LPDDR5X a 256 bit per carichi di lavoro di IA locale sulla piattaforma AMD Ryzen AI Max+ 495 e Radeon 8065S."
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Quattro slot SSD M.2",
+          "description": "Due slot M.2 2280 PCIe 4.0 x4 e due PCIe 4.0 x2 per l’archiviazione locale. Il controller SATA è opzionale."
+        },
+        {
+          "icon": "Network",
+          "title": "Doppia Ethernet e uscite video",
+          "description": "Le porte Ethernet 10GbE e 2,5GbE di serie collegano il sistema alla rete. HDMI 2.1, DisplayPort 2.1 e due porte USB4 supportano fino a quattro schermi."
+        }
+      ],
+      "specificationHeading": "Specifiche tecniche"
+    },
+    "es": {
+      "tagline": "Mini PC Ryzen AI Max+ 495 con hasta 192 GB de LPDDR5X",
+      "description": "El MCAIPC4 combina el procesador AMD Ryzen AI Max+ 495 y los gráficos Radeon 8065S con hasta 192 GB de memoria LPDDR5X para IA local y aplicaciones profesionales. Admite cuatro SSD M.2 PCIe 4.0, hasta cuatro pantallas y conectividad Ethernet 10GbE más 2,5GbE de serie.",
+      "highlights": [
+        "AMD Ryzen AI Max+ 495",
+        "Hasta 192 GB de LPDDR5X",
+        "4 × M.2 2280 PCIe 4.0",
+        "10GbE + 2,5GbE (estándar)"
+      ],
+      "specs": [
+        {
+          "label": "Modelo",
+          "value": "MCAIPC4"
+        },
+        {
+          "label": "Procesador",
+          "value": "AMD Ryzen AI Max+ 495 (FP11), TDP de hasta 155 W"
+        },
+        {
+          "label": "Gráficos",
+          "value": "AMD Radeon 8065S"
+        },
+        {
+          "label": "Memoria",
+          "value": "LPDDR5X de 256 bits, hasta 192 GB"
+        },
+        {
+          "label": "Salidas de vídeo",
+          "value": "Hasta cuatro pantallas mediante HDMI 2.1, DisplayPort 2.1 y 2 × USB4 Tipo-C"
+        },
+        {
+          "label": "Red",
+          "value": "1 × RJ45 10GbE (AQC113) + 1 × RJ45 2,5GbE (Intel I226); opción con dos puertos 2,5GbE"
+        },
+        {
+          "label": "Wi-Fi / Bluetooth",
+          "value": "1 × ranura M.2 2230 E-key para un módulo Wi-Fi y Bluetooth"
+        },
+        {
+          "label": "Almacenamiento",
+          "value": "4 × ranuras M.2 2280 M-key para SSD PCIe 4.0 (2 × PCIe x4 y 2 × PCIe x2)"
+        },
+        {
+          "label": "Ampliación de almacenamiento",
+          "value": "Controlador opcional para 4 × unidades SATA 3.0, hasta 6 Gbit/s por puerto"
+        },
+        {
+          "label": "USB",
+          "value": "2 × USB 3.x Tipo-A (10 Gbit/s) + 4 × USB 3.0 Tipo-A + 2 × USB4 Tipo-C"
+        },
+        {
+          "label": "Audio",
+          "value": "Realtek ALC269 HD Audio con conector combinado de auriculares y micrófono de 3,5 mm"
+        },
+        {
+          "label": "Interfaces frontales",
+          "value": "1 × USB4 Tipo-C, 2 × USB Tipo-A (10 Gbit/s), lector de tarjetas SD, botón de encendido, botón Clear CMOS; botón opcional para ajustar la potencia del procesador (baja / media / alta)"
+        },
+        {
+          "label": "Interfaces traseras",
+          "value": "1 × USB4 Tipo-C, 4 × USB 3.0 Tipo-A, HDMI, DisplayPort, 2 × RJ45, conector de auriculares y micrófono y entrada DC"
+        },
+        {
+          "label": "Alimentación",
+          "value": "19 V DC (5,5 × 2,5 mm) de serie; USB-C PD 3.1 posterior (28 V, 5 A) o entrada ATX de 8 pines en la placa"
+        },
+        {
+          "label": "Refrigeración",
+          "value": "2 × conectores PWM de 12 V y 4 pines para los ventiladores del procesador y del sistema"
+        },
+        {
+          "label": "Placa base",
+          "value": "Mini-ITX (170 × 170 mm), PCB negro con condensadores sólidos"
+        },
+        {
+          "label": "BIOS",
+          "value": "BIOS AMI con memoria flash SPI y compatibilidad multilingüe"
+        },
+        {
+          "label": "LED de estado",
+          "value": "Indicadores del procesador, la memoria, los gráficos y el arranque"
+        },
+        {
+          "label": "Gestión de energía",
+          "value": "Modern Standby, S4 y S5 con activación por USB desde Modern Standby"
+        },
+        {
+          "label": "Sistemas operativos",
+          "value": "Windows 10, Windows 11 y Linux"
+        },
+        {
+          "label": "Arranque y activación",
+          "value": "Wake-on-LAN, arranque de red PXE, encendido programado y reinicio automático tras un corte eléctrico. Estas funciones están desactivadas de serie y pueden habilitarse en la BIOS."
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/ai/reviewed/mcaipc4/front.webp",
+          "title": "Panel frontal del MCAIPC4"
+        },
+        {
+          "image": "/assets/products/ai/reviewed/mcaipc4/rear.webp",
+          "title": "Vista trasera del MCAIPC4",
+          "description": "Configuración de referencia. La distribución de los puertos y las opciones instaladas pueden variar según el pedido."
+        }
+      ],
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Memoria de alta capacidad",
+          "description": "Hasta 192 GB de LPDDR5X de 256 bits para cargas de IA local en la plataforma AMD Ryzen AI Max+ 495 y Radeon 8065S."
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Cuatro ranuras SSD M.2",
+          "description": "Dos ranuras M.2 2280 PCIe 4.0 x4 y dos PCIe 4.0 x2 para almacenamiento local. El controlador SATA está disponible como opción."
+        },
+        {
+          "icon": "Network",
+          "title": "Ethernet dual y salidas de vídeo",
+          "description": "Los puertos Ethernet 10GbE y 2,5GbE de serie conectan el equipo a la red. HDMI 2.1, DisplayPort 2.1 y dos puertos USB4 admiten hasta cuatro pantallas."
+        }
+      ],
+      "specificationHeading": "Especificaciones técnicas"
+    }
+  }
+}

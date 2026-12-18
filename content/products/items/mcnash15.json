@@ -110,8 +110,8 @@
       "value": "Standard: H15-155H-6L (6 x 2.5 GbE) Optional: H15-155H-6L-2S (+2 x 10G SFP+) / H15-155H-6L-4S (+4 x 10G SFP+)"
     }
   ],
-  "sourceBrochure": "软路由SR/MCNASH15 brochure.pdf",
-  "sourceSha256": "5931f9dcf3e6a606f4c51e962ea0dc09a9e0e5671abc6db07654c8042e6428fc",
+  "sourceBrochure": "10Gbe PC系列/MCNASH15 brochure.pdf",
+  "sourceSha256": "979ec54118dc66a2221905ec5a8b9e49773c336e9ed80098d7bc0ad5eafd9503",
   "category": "commercial-mini-pc",
   "images": [
     "/assets/products/commercial/ver2/mcnash15/main.webp"

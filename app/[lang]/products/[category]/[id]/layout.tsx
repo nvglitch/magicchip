@@ -46,7 +46,7 @@ export default async function ProductLayout({ children, params }: ProductLayoutP
   const catalogItem = [...industrialCatalog, ...firewallCatalog, ...commercialCatalog, ...aiCatalog].find((item) => item.id === id);
   const translatedCopy = lang === 'de' && category === 'ai-mini-pc' && germanAiCopy[id]
     ? { ...germanAiCopy[id], specs: translateAiSpecsDe(catalogItem?.specs || []) }
-    : [...industrialCatalog, ...commercialCatalog, ...firewallCatalog].find(item => item.id === id)?.translations?.[isValidLanguage(lang) ? lang : 'en'];
+    : catalogItem?.translations?.[isValidLanguage(lang) ? lang : 'en'];
   const configurationProduct = category === 'industrial-mini-pc' ? industrialCatalog.find(item => item.id === id) : category === 'ai-mini-pc' ? aiCatalog.find(item => item.id === id) : category === 'firewall-mini-pc' ? firewallCatalog.find(item => item.id === id) : undefined;
   const configurationSkus: ProductConfiguration[] | undefined = configurationProduct?.skus;
 

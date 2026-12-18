@@ -100,7 +100,7 @@
   "operatingRange": "0°C to 50°C; 5% to 90% relative humidity, non-condensing",
   "category": "firewall-mini-pc",
   "published": true,
-  "sourceBrochure": "10Gbe PC系列/MCNASH9 brochure.pdf",
+  "sourceBrochure": "软路由SR/MCNASH9 brochure.pdf",
   "sourceSha256": "4282397e6476d61e34eb1f4ae93c0244cc9f28482267a21872ce577cea9a7d52",
   "images": [
     "/assets/products/commercial/nas/mcnash9/images/main-square.png"

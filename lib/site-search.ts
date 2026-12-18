@@ -110,7 +110,18 @@ const baseSearchIndex: SearchEntry[] = [
     keywords: [cert.reportNumber, cert.models, ...cert.standards, ...Object.values(certificateCopy).map(copy => `${copy.title} ${copy.names[index]}`)],
   })),
 
-  ...aiCatalog.flatMap((item): SearchEntry[] => [{ title: item.name, description: item.tagline, href: `/products/ai-mini-pc/${item.id}`, type: 'product', keywords: ['ai mini pc', ...item.highlights, ...item.specs.filter((spec) => ['CPU', 'Mainboard series', 'Network', 'High-speed interface'].includes(spec.label)).map((spec) => spec.value)], image: item.image }, ...(item.skus?.map((sku): SearchEntry => ({
+  ...aiCatalog.flatMap((item): SearchEntry[] => [{
+    title: item.name,
+    description: item.tagline,
+    href: `/products/ai-mini-pc/${item.id}`,
+    type: 'product',
+    keywords: [
+      'ai mini pc', ...item.highlights,
+      ...item.specs.filter(spec => ['CPU', 'Mainboard series', 'Network', 'High-speed interface'].includes(spec.label)).map(spec => spec.value),
+      ...Object.values(item.translations || {}).flatMap(copy => [copy.tagline, copy.description, ...copy.highlights, ...copy.specs.map(spec => `${spec.label} ${spec.value}`)]),
+    ],
+    image: item.image,
+  }, ...(item.skus?.map((sku): SearchEntry => ({
     title: sku.legacyNames[0] || `${item.name} — ${sku.label}`,
     description: `${item.name} ${sku.label} configuration`,
     href: `/products/ai-mini-pc/${item.id}#sku-${sku.key}`,

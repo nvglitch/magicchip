@@ -1,10 +1,24 @@
 import { aiBrochureProducts } from '@/lib/brochure-products';
 import type { ProductConfiguration } from '@/lib/product-specifications';
+import type { CatalogProductCopy, CatalogProductFeature, CatalogProductTranslations } from '@/lib/catalog-product-copy';
+import mcaipc4 from '@/content/products/items/mcaipc4.json';
 
 type AiFeature = {
   icon: 'Cpu' | 'Network' | 'HardDrive' | 'Layers';
   title: string;
   description: string;
+};
+
+type AiCatalogItem = CatalogProductCopy & {
+  id: string;
+  name: string;
+  image: string;
+  galleryImages: string[];
+  features: CatalogProductFeature[];
+  sourceBrochure: string;
+  sourceSha256: string;
+  skus?: ProductConfiguration[];
+  translations?: CatalogProductTranslations;
 };
 
 const mcaipc2Features: AiFeature[] = [
@@ -152,10 +166,14 @@ export const mcaipc3 = {
     { icon: 'HardDrive', title: 'Memory and Expansion Choices', description: 'A and D use onboard LPDDR5; B and C use DDR5 SO-DIMM slots. A provides MCIO, while B, C and D provide OCuLink. All four support two PCIe 4.0 M.2 SSDs.' },
   ] as AiFeature[],
 };
-export const aiCatalog = [mcaipc3, ...aiModels.filter(item => !item.id.startsWith('mcaipc3')).map(item => ({
-  ...item,
-  galleryCards: item.id === 'mcai2' ? [] : item.galleryCards,
-  galleryImages: item.id === 'mcai2' ? [] : item.galleryImages,
-  skus: item.id === 'mcai2' ? mcaipc2Configurations : undefined,
-}))];
+export const aiCatalog: AiCatalogItem[] = [
+  mcaipc3,
+  ...aiModels.filter(item => !item.id.startsWith('mcaipc3')).map(item => ({
+    ...item,
+    galleryCards: item.id === 'mcai2' ? [] : item.galleryCards,
+    galleryImages: item.id === 'mcai2' ? [] : item.galleryImages,
+    skus: item.id === 'mcai2' ? mcaipc2Configurations : undefined,
+  })),
+  mcaipc4 as AiCatalogItem,
+];
 export const mcaipc2 = aiCatalog.find(item => item.id === 'mcai2')!;

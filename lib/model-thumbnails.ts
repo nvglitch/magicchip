@@ -511,5 +511,9 @@ export const modelThumbnails: Record<string, { image: string; source: string }> 
   "mcsrg2": {
     "image": "/assets/products/thumbnails/mcsrg2.webp",
     "source": "/assets/products/firewall/reviewed/mcsrg2/front.webp"
+  },
+  "mcaipc4": {
+    "image": "/assets/products/thumbnails/mcaipc4.webp",
+    "source": "/assets/products/ai/reviewed/mcaipc4/rear.webp"
   }
 };

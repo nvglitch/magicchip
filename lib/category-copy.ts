@@ -1,10 +1,11 @@
 import type { Language } from '@/lib/i18n/config';
+import mcaipc4 from '@/content/products/items/mcaipc4.json';
 
 type AiCopy = {
   overview: string; qualifier: string; sceneAlt: string;
   capabilities: { title: string; description: string }[];
   scenarios: { title: string; description: string; products: string[] }[];
-  products: Record<'mcai1' | 'mcai2' | 'mcaipc3', string>;
+  products: Record<'mcai1' | 'mcai2' | 'mcaipc3' | 'mcaipc4', string>;
 };
 
 export const aiCategoryCopy: Record<Language, AiCopy> = {
@@ -22,7 +23,7 @@ export const aiCategoryCopy: Record<Language, AiCopy> = {
       { title: 'Computer vision development', description: 'Use high-performance computing and external camera connectivity to prototype visual-analysis workflows.', products: ['MCAIPC2', 'MCAIPC1'] },
       { title: 'Professional multi-display work', description: 'Quad-display support suits engineering, visualization, media, and information-dense workspaces.', products: ['MCAIPC2', 'MCAIPC1'] },
     ],
-    products: { mcai1: 'AMD Ryzen AI Max+ 395 flagship mini PC with quad-display support', mcai2: 'Three mainboard series with configurable memory, networking, and chassis', mcaipc3: 'Compact AI PC with four AMD and Intel configurations' },
+    products: { mcai1: 'AMD Ryzen AI Max+ 395 flagship mini PC with quad-display support', mcai2: 'Three mainboard series with configurable memory, networking, and chassis', mcaipc3: 'Compact AI PC with four AMD and Intel configurations', mcaipc4: mcaipc4.tagline },
   },
   de: {
     overview: 'KI-Mini-PCs vereinen leistungsstarke AMD- und Intel-Prozessoren, modellspezifische Speicheroptionen, schnelle lokale Datenspeicher und mehrere Bildschirmausgänge in einem kompakten Arbeitsplatzrechner. Sie eignen sich für lokale KI-Anwendungen und anspruchsvolle professionelle Aufgaben.',
@@ -38,7 +39,7 @@ export const aiCategoryCopy: Record<Language, AiCopy> = {
       { title: 'Entwicklung für maschinelles Sehen', description: 'Nutzen Sie hohe Rechenleistung und Anschlüsse für externe Kameras, um Prototypen für die visuelle Datenanalyse zu entwickeln.', products: ['MCAIPC2', 'MCAIPC1'] },
       { title: 'Professionelles Arbeiten mit mehreren Bildschirmen', description: 'Die Unterstützung für vier Bildschirme eignet sich für Konstruktion, Visualisierung, Medienarbeit und Arbeitsplätze mit vielen Informationsquellen.', products: ['MCAIPC2', 'MCAIPC1'] },
     ],
-    products: { mcai1: 'Leistungsstarker Mini-PC mit AMD Ryzen AI Max+ 395 und Unterstützung für vier Bildschirme', mcai2: 'Drei Mainboard-Serien mit konfigurierbarem Speicher, Netzwerk und Gehäuse', mcaipc3: 'Kompakter KI-PC mit vier AMD- und Intel-Konfigurationen' },
+    products: { mcai1: 'Leistungsstarker Mini-PC mit AMD Ryzen AI Max+ 395 und Unterstützung für vier Bildschirme', mcai2: 'Drei Mainboard-Serien mit konfigurierbarem Speicher, Netzwerk und Gehäuse', mcaipc3: 'Kompakter KI-PC mit vier AMD- und Intel-Konfigurationen', mcaipc4: mcaipc4.translations.de.tagline },
   },
   fr: {
     overview: 'Les mini PC IA réunissent des processeurs AMD et Intel performants, des options de mémoire propres à chaque modèle, un stockage local rapide et plusieurs sorties vidéo dans un poste de travail compact pour l’IA locale et les applications professionnelles exigeantes.',
@@ -54,7 +55,7 @@ export const aiCategoryCopy: Record<Language, AiCopy> = {
       { title: 'Développement en vision par ordinateur', description: 'Associez une puissance de calcul élevée et des caméras externes pour prototyper des applications d’analyse visuelle.', products: ['MCAIPC2', 'MCAIPC1'] },
       { title: 'Travail professionnel sur plusieurs écrans', description: 'La prise en charge de quatre écrans convient à l’ingénierie, à la visualisation, aux médias et aux postes riches en informations.', products: ['MCAIPC2', 'MCAIPC1'] },
     ],
-    products: { mcai1: 'Mini PC haut de gamme AMD Ryzen AI Max+ 395 prenant en charge quatre écrans', mcai2: 'Trois séries de cartes mères avec mémoire, réseau et boîtier configurables', mcaipc3: 'PC IA compact avec quatre configurations AMD et Intel' },
+    products: { mcai1: 'Mini PC haut de gamme AMD Ryzen AI Max+ 395 prenant en charge quatre écrans', mcai2: 'Trois séries de cartes mères avec mémoire, réseau et boîtier configurables', mcaipc3: 'PC IA compact avec quatre configurations AMD et Intel', mcaipc4: mcaipc4.translations.fr.tagline },
   },
   it: {
     overview: 'I mini PC per l’IA riuniscono processori AMD e Intel ad alte prestazioni, opzioni di memoria specifiche per modello, archiviazione locale veloce e uscite per più schermi in una workstation compatta per l’IA locale e le applicazioni professionali impegnative.',
@@ -70,7 +71,7 @@ export const aiCategoryCopy: Record<Language, AiCopy> = {
       { title: 'Sviluppo di visione artificiale', description: 'Usa un’elevata potenza di calcolo e telecamere esterne per realizzare prototipi di applicazioni di analisi visiva.', products: ['MCAIPC2', 'MCAIPC1'] },
       { title: 'Lavoro professionale con più schermi', description: 'Il supporto per quattro schermi è adatto a progettazione, visualizzazione, contenuti multimediali e postazioni ricche di informazioni.', products: ['MCAIPC2', 'MCAIPC1'] },
     ],
-    products: { mcai1: 'Mini PC di punta con AMD Ryzen AI Max+ 395 e supporto per quattro schermi', mcai2: 'Tre serie di schede madri con memoria, rete e chassis configurabili', mcaipc3: 'PC IA compatto con quattro configurazioni AMD e Intel' },
+    products: { mcai1: 'Mini PC di punta con AMD Ryzen AI Max+ 395 e supporto per quattro schermi', mcai2: 'Tre serie di schede madri con memoria, rete e chassis configurabili', mcaipc3: 'PC IA compatto con quattro configurazioni AMD e Intel', mcaipc4: mcaipc4.translations.it.tagline },
   },
   es: {
     overview: 'Los mini PC con IA reúnen procesadores AMD e Intel de alto rendimiento, opciones de memoria específicas de cada modelo, almacenamiento local rápido y varias salidas de pantalla en una estación de trabajo compacta para IA local y aplicaciones profesionales exigentes.',
@@ -86,7 +87,7 @@ export const aiCategoryCopy: Record<Language, AiCopy> = {
       { title: 'Desarrollo de visión artificial', description: 'Utilice una elevada capacidad de cómputo y cámaras externas para crear prototipos de aplicaciones de análisis visual.', products: ['MCAIPC2', 'MCAIPC1'] },
       { title: 'Trabajo profesional con varias pantallas', description: 'El soporte para cuatro pantallas es adecuado para ingeniería, visualización, medios y puestos con numerosas fuentes de información.', products: ['MCAIPC2', 'MCAIPC1'] },
     ],
-    products: { mcai1: 'Mini PC de gama alta con AMD Ryzen AI Max+ 395 y soporte para cuatro pantallas', mcai2: 'Tres series de placas base con memoria, red y chasis configurables', mcaipc3: 'PC con IA compacto con cuatro configuraciones AMD e Intel' },
+    products: { mcai1: 'Mini PC de gama alta con AMD Ryzen AI Max+ 395 y soporte para cuatro pantallas', mcai2: 'Tres series de placas base con memoria, red y chasis configurables', mcaipc3: 'PC con IA compacto con cuatro configuraciones AMD e Intel', mcaipc4: mcaipc4.translations.es.tagline },
   },
 };
 

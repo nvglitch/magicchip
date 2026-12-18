@@ -16,7 +16,7 @@ import { germanAiCopy } from '@/lib/ai-product-german';
 export const SITE_URL = 'https://szmagicchip.com';
 export const SITE_NAME = 'MagicChip';
 // Update this only when the published site or product catalog materially changes.
-export const SITE_CONTENT_LAST_UPDATED = new Date('2026-11-06T00:00:00.000Z');
+export const SITE_CONTENT_LAST_UPDATED = new Date('2026-12-18T00:00:00.000Z');
 export const DEFAULT_SOCIAL_IMAGE = '/assets/brand/og-default.png';
 
 export type SeoEntry = {
@@ -60,6 +60,13 @@ const productPageTitles: Partial<Record<string, Partial<Record<Language, string>
   '/products/ai-mini-pc/mcai1': { de: 'MCAIPC1 KI-Mini-PC mit Ryzen AI Max+ 395' },
   '/products/ai-mini-pc/mcai2': { de: 'MCAIPC2 KI-Mini-PC mit drei Mainboard-Serien' },
   '/products/ai-mini-pc/mcaipc3': { de: 'MCAIPC3 KI-Mini-PC mit AMD- und Intel-Konfigurationen' },
+  '/products/ai-mini-pc/mcaipc4': {
+    en: 'MCAIPC4 Ryzen AI Max+ 495 Mini PC',
+    de: 'MCAIPC4 KI-Mini-PC mit Ryzen AI Max+ 495',
+    fr: 'MCAIPC4 Mini PC IA Ryzen AI Max+ 495',
+    it: 'MCAIPC4 Mini PC AI Ryzen AI Max+ 495',
+    es: 'MCAIPC4 Mini PC con IA Ryzen AI Max+ 495',
+  },
 };
 
 const productPageDescriptions: Partial<Record<string, Record<Language, string>>> = {
@@ -149,7 +156,14 @@ const catalogCommercialProductSeo: Record<string, SeoEntry & { category: string 
   ]),
 );
 export const productSeo: Record<string, SeoEntry & { category: string }> = {
-  ...Object.fromEntries(aiCatalog.map((item) => [item.id, { name: `${item.name} AI Mini PC`, description: item.tagline, path: `/products/ai-mini-pc/${item.id}`, image: item.image, category: 'ai-mini-pc' }])),
+  ...Object.fromEntries(aiCatalog.map(item => [item.id, {
+    name: `${item.name} AI Mini PC`,
+    description: item.tagline,
+    descriptionTranslations: Object.fromEntries(Object.entries(item.translations || {}).map(([language, copy]) => [language, copy.tagline])),
+    path: `/products/ai-mini-pc/${item.id}`,
+    image: item.image,
+    category: 'ai-mini-pc',
+  }])),
   ...catalogProductSeo,
   ...catalogFirewallProductSeo,
   ...catalogCommercialProductSeo,

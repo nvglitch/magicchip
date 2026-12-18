@@ -1,9 +1,10 @@
 const assert = require('node:assert/strict');
 const articles = require('../content/articles.json').filter(article => article.published);
+const mcaipc4 = require('../content/products/items/mcaipc4.json');
 const origin = process.env.TEST_ORIGIN || 'http://127.0.0.1:3109';
 const languages = ['en', 'de', 'fr', 'it', 'es'];
 const decode = value => value.replaceAll('&amp;', '&').replaceAll('&#x27;', "'").replaceAll('&quot;', '"').replaceAll('&lt;', '<').replaceAll('&gt;', '>');
-async function page(path) {
+async function page(path, expectedTitle) {
   const response = await fetch(origin + path, { headers: { 'user-agent': 'Googlebot' } });
   assert.equal(response.status, 200, path);
   const html = await response.text();
@@ -11,7 +12,8 @@ async function page(path) {
   assert(html.includes(`rel="canonical" href="https://szmagicchip.com${path}"`), path);
   for (const language of languages) assert(html.includes(`hrefLang="${language}"`) || html.includes(`hreflang="${language}"`), path);
   const title = decode(html.match(/<title>(.*?)<\/title>/s)?.[1] || '');
-  assert(title && title.endsWith('| MagicChip'), path);
+  if (expectedTitle) assert.equal(title, expectedTitle, path);
+  else assert(title && title.endsWith('| MagicChip'), path);
   assert(/name="description" content="[^"]+"/.test(html), path);
   const body = decode((html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] || '')
     .replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' '));
@@ -22,6 +24,17 @@ async function main() {
     const industrial = await page(`/${lang}/products/industrial-mini-pc`);
     assert(industrial.html.includes('selection-heading'));
     const ai = await page(`/${lang}/products/ai-mini-pc`);
+    const ai4Copy = lang === 'en' ? mcaipc4 : mcaipc4.translations[lang];
+    assert(ai.html.includes(`/${lang}/products/ai-mini-pc/mcaipc4`));
+    assert(ai.body.includes(ai4Copy.tagline));
+    const ai4 = await page(`/${lang}/products/ai-mini-pc/mcaipc4`);
+    assert(ai4.title.includes('Ryzen AI Max+ 495'));
+    assert(ai4.body.includes(ai4Copy.tagline) && ai4.body.includes(ai4Copy.specificationHeading));
+    assert(ai4.body.includes(ai4Copy.specs[3].value));
+    for (const image of mcaipc4.galleryImages) assert(ai4.html.includes(image), image);
+    const newProductData = [...ai4.html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+      .map(match => JSON.parse(match[1])).find(item => item['@type'] === 'Product' && item.sku === 'MCAIPC4');
+    assert(newProductData && newProductData.additionalProperty.some(item => item.value === ai4Copy.specs[3].value), lang);
     for (const category of ['industrial-mini-pc', 'ai-mini-pc', 'commercial-mini-pc', 'firewall-mini-pc']) {
       const categoryPage = category === 'industrial-mini-pc' ? industrial : category === 'ai-mini-pc' ? ai : await page(`/${lang}/products/${category}`);
       assert(categoryPage.html.includes(`data-category-search="${category}"`));
@@ -42,7 +55,7 @@ async function main() {
     const listing = await page(`/${lang}/tech-docs`);
     for (const article of articles) {
       assert(listing.html.includes(`/${lang}/tech-docs/${article.id}`));
-      const detail = await page(`/${lang}/tech-docs/${article.id}`);
+      const detail = await page(`/${lang}/tech-docs/${article.id}`, article.translations[lang].metaTitle);
       assert(detail.body.includes(article.translations[lang].title));
       assert(detail.html.includes('<table'));
       assert(detail.html.includes('data-article-intro') && detail.html.includes('data-article-toc'));
@@ -68,6 +81,7 @@ async function main() {
     assert(result.body.includes('Zurück zu') && result.body.includes('Industrie-Mini-PC'));
   }
   const sitemap = await (await fetch(origin + '/sitemap.xml')).text();
+  for (const lang of languages) assert(sitemap.includes(`/${lang}/products/ai-mini-pc/mcaipc4`));
   for (const article of articles) for (const lang of languages) assert(sitemap.includes(`/${lang}/tech-docs/${article.id}`));
   console.log('Live SEO/localization checks passed: three focus pages in five languages, German industrial content and five product samples, three five-language articles, internal links, canonical/hreflang and article sitemap entries.');
 }

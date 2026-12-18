@@ -20,7 +20,7 @@ import { nasMotherboardCopy } from '@/lib/nas-motherboard-copy';
 import { tenGigabitPcCopy } from '@/lib/ten-gigabit-pc-copy';
 import { actionButtonStyles } from '@/lib/action-button-styles';
 import { categoryNames, categoryDescriptions } from '@/lib/category-labels';
-import { aiCategoryCopy, categoryUiCopy } from '@/lib/category-copy';
+import { categoryUiCopy } from '@/lib/category-copy';
 import { industrialCategoryCopy } from '@/lib/category-content-translations';
 import CategorySelection from '@/components/CategorySelection';
 
@@ -319,7 +319,7 @@ export default function CategoryPage() {
               })}
             </div>
           ) : category === 'ai-mini-pc' ? (
-            <AiFamilyCards language={language} products={products.map(product => ({ ...product, tagline: aiCategoryCopy[language].products[product.id as keyof typeof aiCategoryCopy.en.products] || product.tagline }))} />
+            <AiFamilyCards language={language} products={products} />
           ) : (
             <div className="space-y-8">
               {products.map((product, index) => (
