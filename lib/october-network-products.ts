@@ -723,11 +723,11 @@ export const octoberFirewallProducts: FirewallCatalogItem[] = [
     "operatingRange": "0°C to 65°C"
   },
   {
-    "id": "mgsrn100",
-    "name": "MGSRN100",
+    "id": "mcsrn100",
+    "name": "MCSRN100",
     "series": "4L",
     "tagline": "DDR5 four-port 2.5GbE Alder Lake-N appliance",
-    "description": "MGSRN100 offers Intel N100 / N200 / i3-N305, up to 32GB DDR5, four Intel i226-V 2.5GbE ports, NVMe and M.2 E-key wireless expansion. The 145.6 x 145.4 x 53.6 mm enclosure uses 12V DC input.",
+    "description": "MCSRN100 offers Intel N100 / N200 / i3-N305, up to 32GB DDR5, four Intel i226-V 2.5GbE ports, NVMe and M.2 E-key wireless expansion. The 145.6 x 145.4 x 53.6 mm enclosure uses 12V DC input.",
     "highlights": [
       "Intel N100 / N200 / i3-N305",
       "DDR5 up to 32GB",
@@ -737,7 +737,7 @@ export const octoberFirewallProducts: FirewallCatalogItem[] = [
     "specs": [
       {
         "label": "Model",
-        "value": "MGSRN100"
+        "value": "MCSRN100"
       },
       {
         "label": "CPU",
@@ -824,15 +824,15 @@ export const octoberFirewallProducts: FirewallCatalogItem[] = [
     "galleryCards": [
       {
         "image": "/assets/products/firewall/ver2/mgsrn100/front.webp",
-        "title": "MGSRN100 front panel"
+        "title": "MCSRN100 front panel"
       },
       {
         "image": "/assets/products/firewall/ver2/mgsrn100/rear.webp",
-        "title": "MGSRN100 rear panel"
+        "title": "MCSRN100 rear panel"
       }
     ],
-    "sourceBrochure": "软路由SR/MGSRN100 brochure.pdf",
-    "sourceSha256": "5aafb096c94e4016cc81680ceb5aa865208600e26d2541e359828d4dc7537d7d",
+    "sourceBrochure": "软路由SR/MCSRN100 brochure.pdf",
+    "sourceSha256": "0277ba0703c36c226c041b16a9841e4dfc541bed18ca83f1d68de433d4b1c37e",
     "operatingRange": "0°C to 70°C"
   }
 ];

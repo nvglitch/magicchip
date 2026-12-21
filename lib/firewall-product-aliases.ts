@@ -10,7 +10,8 @@ export const firewallProductAliases: Record<string, string> = {
   'mc30w-n100': '/products/firewall-mini-pc/mc30w',
   'mcsr6n12u': '/products/firewall-mini-pc/mcsr6n1',
   'mcsr6n13u': '/products/firewall-mini-pc/mcsr6n2',
-  'mgsrn100-v1': '/products/firewall-mini-pc/mgsrn100',
+  mgsrn100: '/products/firewall-mini-pc/mcsrn100',
+  'mgsrn100-v1': '/products/firewall-mini-pc/mcsrn100',
 };
 
 export const firewallLegacyNames: Record<string, string[]> = {
@@ -19,5 +20,5 @@ export const firewallLegacyNames: Record<string, string[]> = {
   mc30w: ['MC30W N100'],
   mcsr6n1: ['MCSR6N12U'],
   mcsr6n2: ['MCSR6N13U'],
-  mgsrn100: ['MGSRN100-V1'],
+  mcsrn100: ['MGSRN100', 'MGSRN100-V1'],
 };

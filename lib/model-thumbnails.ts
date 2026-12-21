@@ -456,6 +456,10 @@ export const modelThumbnails: Record<string, { image: string; source: string }> 
     "image": "/assets/products/thumbnails/mgsrn100.webp",
     "source": "/assets/products/firewall/ver2/mgsrn100/front.webp"
   },
+  "mcsrn100": {
+    "image": "/assets/products/thumbnails/mgsrn100.webp",
+    "source": "/assets/products/firewall/ver2/mgsrn100/front.webp"
+  },
   "nasd2700": {
     "image": "/assets/products/thumbnails/nasd2700.webp",
     "source": "/assets/products/commercial/nas-motherboards/nasd2700/top.webp"

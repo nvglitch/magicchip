@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "sourceRoot": "D:\\本地资源库\\电脑相关\\电脑册子归档\\ver2",
-  "observedAtUtc": "2026-12-21T01:59:28.717826+00:00",
+  "observedAtUtc": "2026-12-21T10:02:30.959562+00:00",
   "observationOnly": false,
   "totalPdfCount": 120,
   "inScopePdfCount": 112,
@@ -12,11 +12,11 @@
     "retired-by-user": 7,
     "superseded-by-merged-brochure": 22,
     "superseded-by-relocated-brochure": 15,
-    "superseded-by-renamed-brochure": 10,
+    "superseded-by-renamed-brochure": 11,
     "updated": 54,
     "verified-current": 49
   },
-  "previousObservation": "brochure-history/before-2026-12-21-product-update.json",
+  "previousObservation": "brochure-history/before-2026-12-21-mcsrn100-rename.json",
   "files": [
     {
       "relativePath": "AIPC/MCAIPC1 brochure.pdf",
@@ -3040,6 +3040,33 @@
       "notes": "已核对册子与网站主要参数；已落实无争议修正，网站保留摘要展示方式。"
     },
     {
+      "relativePath": "软路由SR/MCSRN100 brochure.pdf",
+      "sizeBytes": 3244822,
+      "modifiedAtUtc": "2026-12-21T09:50:00.066232+00:00",
+      "observedSha256": "0277ba0703c36c226c041b16a9841e4dfc541bed18ca83f1d68de433d4b1c37e",
+      "appliedSha256": "0277ba0703c36c226c041b16a9841e4dfc541bed18ca83f1d68de433d4b1c37e",
+      "excluded": false,
+      "present": true,
+      "status": "updated",
+      "changeSincePreviousObservation": "new",
+      "modelIds": [
+        "mcsrn100"
+      ],
+      "legacyModelIds": [
+        "mgsrn100",
+        "mgsrn100-v1"
+      ],
+      "hrefs": [
+        "/products/firewall-mini-pc/mcsrn100"
+      ],
+      "reviewedAtUtc": "2026-12-21T10:02:30.959562+00:00",
+      "appliedAtUtc": "2026-12-21T10:02:30.959562+00:00",
+      "supersedes": "软路由SR/MGSRN100 brochure.pdf",
+      "previousSha256": "5aafb096c94e4016cc81680ceb5aa865208600e26d2541e359828d4dc7537d7d",
+      "sourceBackupPath": "D:\\本地资源库\\电脑相关\\电脑册子归档\\修订备份\\MGSRN100-before-MCSRN100-rename-20261221-175205.pdf",
+      "notes": "2026-12-21 按用户指令更名。保留嵌入字体，仅更改 PDF 页内两处型号和文档标题，右侧型号维持原右对齐；全文和逐像素对照确认原参数、图片与其他版面一致。源册已以 MCSRN100 名称归档，原册移入 ver2 外修订备份。官网同步 4L 分类、详情、CMS、缩略图映射、旧名搜索、五语直接永久跳转、SEO 和站点地图。生产构建、166 条搜索索引回归及桌面与手机页面验证通过。"
+    },
+    {
       "relativePath": "软路由SR/MCSRP1 Brochure.pdf",
       "sizeBytes": 847588,
       "modifiedAtUtc": "2026-08-24T10:03:25.591425+00:00",
@@ -3231,18 +3258,26 @@
       "sizeBytes": 3244830,
       "modifiedAtUtc": "2026-10-13T08:06:19.005790+00:00",
       "observedSha256": "5aafb096c94e4016cc81680ceb5aa865208600e26d2541e359828d4dc7537d7d",
-      "present": true,
-      "changeSincePreviousObservation": "unchanged",
+      "present": false,
+      "changeSincePreviousObservation": "missing",
       "modelIds": [
         "mgsrn100"
       ],
       "hrefs": [
         "/products/firewall-mini-pc/mgsrn100"
       ],
-      "reviewedAtUtc": "2026-10-13T09:54:12.159012+00:00",
-      "notes": "原 MGSRN100-V1 改名，新版参数、图片、旧路由及关联入口已验证。",
-      "status": "updated",
-      "appliedAtUtc": "2026-10-13T09:54:12.159012+00:00"
+      "reviewedAtUtc": "2026-12-21T10:02:30.959562+00:00",
+      "notes": "原 MGSRN100-V1 改名，新版参数、图片、旧路由及关联入口已验证。 2026-12-21 用户确认 MGSRN100 更名为 MCSRN100 并同步册子；原 PDF 已备份，旧指纹仅作历史记录，旧详情地址直接永久跳转到新地址。",
+      "status": "superseded-by-renamed-brochure",
+      "appliedAtUtc": "2026-10-13T09:54:12.159012+00:00",
+      "supersededBy": "软路由SR/MCSRN100 brochure.pdf",
+      "legacyModelIds": [
+        "mgsrn100"
+      ],
+      "canonicalHrefs": [
+        "/products/firewall-mini-pc/mcsrn100"
+      ],
+      "sourceBackupPath": "D:\\本地资源库\\电脑相关\\电脑册子归档\\修订备份\\MGSRN100-before-MCSRN100-rename-20261221-175205.pdf"
     },
     {
       "relativePath": "软路由SR/MGSRN100-V1 brochure.pdf",
@@ -3262,10 +3297,10 @@
       ],
       "reviewedAtUtc": "2026-10-13T09:54:12.159012+00:00",
       "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
-      "notes": "旧文件名消失；内容已对照 软路由SR/MGSRN100 brochure.pdf 核对。旧路由永久跳转至 /products/firewall-mini-pc/mgsrn100。保留历史应用指纹；新册疑点以其自身记录为准。",
+      "notes": "旧文件名消失；内容已对照 软路由SR/MGSRN100 brochure.pdf 核对。旧路由永久跳转至 /products/firewall-mini-pc/mgsrn100。保留历史应用指纹；新册疑点以其自身记录为准。 2026-12-21 后续更名为 MCSRN100，原 MGSRN100-V1 地址直接永久跳转到 MCSRN100。",
       "supersededBy": "软路由SR/MGSRN100 brochure.pdf",
       "canonicalHrefs": [
-        "/products/firewall-mini-pc/mgsrn100"
+        "/products/firewall-mini-pc/mcsrn100"
       ]
     },
     {
@@ -3649,7 +3684,7 @@
       "excluded": false,
       "present": true,
       "status": "updated",
-      "changeSincePreviousObservation": "new",
+      "changeSincePreviousObservation": "unchanged",
       "modelIds": [
         "mcnuc-6"
       ],

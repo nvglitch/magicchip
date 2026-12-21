@@ -41,7 +41,7 @@ records=json.loads(existing[existing.index('=',existing.index('export const'))+1
 with ThreadPoolExecutor(max_workers=6) as pool: updated=dict(pool.map(build,items))
 records.update(updated)
 # Keep legacy preview IDs aligned with their canonical SR pages.
-for alias,target in {'mc30s-ddr4':'mc30s','mc30s-ddr5':'mc30s','mc30s-n100':'mc30s','mc30w-n100':'mc30w','mcsr6n12u':'mcsr6n1','mcsr6n13u':'mcsr6n2','mgsrn100-v1':'mgsrn100'}.items():
+for alias,target in {'mc30s-ddr4':'mc30s','mc30s-ddr5':'mc30s','mc30s-n100':'mc30s','mc30w-n100':'mc30w','mcsr6n12u':'mcsr6n1','mcsr6n13u':'mcsr6n2','mgsrn100':'mcsrn100','mgsrn100-v1':'mcsrn100'}.items():
     if target in updated: records[alias]=updated[target]
 (ROOT/'lib/model-thumbnails.ts').write_text('// Generated from detail hero images by scripts/build-model-thumbnails.py.\nexport const modelThumbnails: Record<string, { image: string; source: string }> = '+json.dumps(records,indent=2)+';\n',encoding='utf-8')
 print('Generated',len(updated),'thumbnails; retained',len(records),'total mappings')
