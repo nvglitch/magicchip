@@ -209,7 +209,7 @@ const commercialMegaSeries: ProductMegaSeries[] = [
 const productCategoryImages: Record<string, string> = {
   'industrial-mini-pc': '/assets/home/categories/industrial-mini-pc.png',
   'ai-mini-pc': '/assets/home/categories/ai-mini-pc.png',
-  'commercial-mini-pc': '/assets/home/categories/commercial-mini-pc.png',
+  'commercial-mini-pc': '/assets/home/categories/commercial-mini-pc-mcmq.png',
   'firewall-mini-pc': '/assets/home/categories/firewall-mini-pc-server-pc.png',
 };
 

@@ -33,6 +33,9 @@ export interface Product {
   order: number;
   icon: string;
   gradient: string;
+  image?: string;
+  imagePosition?: string;
+  mobileImage?: string;
   title: MultiLangText;
   description: MultiLangText;
   features?: MultiLangText;

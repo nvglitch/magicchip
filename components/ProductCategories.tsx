@@ -20,6 +20,8 @@ interface Product {
   icon: string;
   gradient: string;
   image?: string;
+  imagePosition?: string;
+  mobileImage?: string;
   url?: string;
   title: MultiLangText;
   description: MultiLangText;
@@ -44,7 +46,8 @@ export default function ProductCategories({ products }: ProductCategoriesProps) 
       title: getLocalizedText(product.title, language),
       description: getLocalizedText(product.description, language),
       image: product.image || '',
-      mobileImage: '/assets/home/categories/mobile/' + product.id + '.webp',
+      imagePosition: product.imagePosition,
+      mobileImage: product.mobileImage || '/assets/home/categories/mobile/' + product.id + '.webp',
       url: product.url,
     };
   });
@@ -82,6 +85,7 @@ export default function ProductCategories({ products }: ProductCategoriesProps) 
                       alt=""
                       fill
                       className="hidden object-cover transition-transform duration-300 group-hover:scale-105 md:block"
+                      style={{ objectPosition: category.imagePosition }}
                       sizes="(max-width: 1279px) 50vw, 640px"
                     />
                   </>
