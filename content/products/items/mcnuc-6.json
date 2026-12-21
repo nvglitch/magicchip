@@ -1,0 +1,747 @@
+{
+  "id": "mcnuc-6",
+  "name": "MCNUC-6",
+  "category": "commercial-mini-pc",
+  "series": "DPC",
+  "published": true,
+  "image": "/assets/products/commercial/dpc/mcnuc-6/front.webp",
+  "images": [
+    "/assets/products/commercial/dpc/mcnuc-6/front.webp"
+  ],
+  "galleryImages": [
+    "/assets/products/commercial/dpc/mcnuc-6/front.webp",
+    "/assets/products/commercial/dpc/mcnuc-6/rear.webp"
+  ],
+  "sourceBrochure": "桌面端DPC/MCNUC-6 Brochure.pdf",
+  "sourceSha256": "3cbde20fa34a7fe93e08684b18ec9d593f04826364df817eb5f2c328adcbb202",
+  "tagline": "Core Ultra H desktop mini PC with GeForce RTX 4060 and 8 GB VRAM",
+  "description": "MCNUC-6 combines Intel Core Ultra H Series 1 or 2 processors with NVIDIA GeForce RTX 4060 discrete graphics and 8 GB of dedicated video memory. Two DDR5 SO-DIMM slots support up to 128 GB, while three M.2 2280 SSD slots, dual 2.5GbE and dedicated display outputs support demanding desktop workloads.",
+  "highlights": [
+    "Intel Core Ultra H Series 1 / 2",
+    "GeForce RTX 4060 · 8 GB VRAM",
+    "Up to 128 GB DDR5",
+    "3 × M.2 2280 NVMe"
+  ],
+  "specs": [
+    {
+      "label": "Model",
+      "value": "MCNUC-6"
+    },
+    {
+      "label": "CPU",
+      "value": "Intel Core Ultra H-series processors, Series 1 or Series 2 (configuration-dependent)"
+    },
+    {
+      "label": "Graphics",
+      "value": "NVIDIA GeForce RTX 4060 discrete GPU with 8 GB dedicated video memory"
+    },
+    {
+      "label": "Memory",
+      "value": "2 × DDR5 SO-DIMM slots, up to 128 GB total (configuration-dependent)"
+    },
+    {
+      "label": "Network",
+      "value": "2 × 2.5GbE RJ45 (Realtek RTL8125BG)"
+    },
+    {
+      "label": "USB",
+      "value": "5 × USB 3.2 Gen 2 Type-A (10 Gbps) + 1 × USB 3.2 Type-C (20 Gbps)"
+    },
+    {
+      "label": "Thunderbolt 4",
+      "value": "1 × Thunderbolt 4 (as listed in the brochure, connector assignment to be confirmed)"
+    },
+    {
+      "label": "Audio",
+      "value": "Separate headphone and microphone jacks"
+    },
+    {
+      "label": "Display",
+      "value": "2 × DisplayPort 2.1 + 1 × HDMI 2.1"
+    },
+    {
+      "label": "Storage",
+      "value": "3 × M.2 2280 NVMe SSD slots, one also accepts an M.2 SATA SSD (up to three drives total)"
+    },
+    {
+      "label": "Expansion",
+      "value": "1 × M.2 slot for a Wi-Fi module"
+    },
+    {
+      "label": "Front I/O",
+      "value": "3 × USB Type-A, 1 × USB Type-C, headphone jack, microphone jack and power button"
+    },
+    {
+      "label": "Rear I/O",
+      "value": "2 × USB Type-A, 2 × RJ45, 2 × DisplayPort, 1 × HDMI and DC input"
+    },
+    {
+      "label": "OS",
+      "value": "Windows 10, Windows 11 and Linux"
+    },
+    {
+      "label": "Power-on features",
+      "value": "Wake-on-LAN, automatic startup after power loss, scheduled power-on and diskless boot"
+    },
+    {
+      "label": "Power",
+      "value": "12-19 V DC, 240 W"
+    },
+    {
+      "label": "Enclosure",
+      "value": "Flame-retardant ABS housing for desktop use"
+    },
+    {
+      "label": "Dimensions",
+      "value": "217 × 176 × 62 mm, including silicone feet"
+    },
+    {
+      "label": "Weight",
+      "value": "3 kg"
+    },
+    {
+      "label": "Operating temperature",
+      "value": "-20 to +60 °C"
+    },
+    {
+      "label": "Storage temperature",
+      "value": "-30 to +70 °C"
+    },
+    {
+      "label": "Storage humidity",
+      "value": "10% to 90% RH at 30 °C, non-condensing"
+    }
+  ],
+  "features": [
+    {
+      "icon": "Cpu",
+      "title": "Core Ultra and dedicated graphics",
+      "description": "Intel Core Ultra H processor options work with the GeForce RTX 4060 and its 8 GB of dedicated video memory."
+    },
+    {
+      "icon": "HardDrive",
+      "title": "Expandable RAM and SSDs",
+      "description": "Two DDR5 SO-DIMM slots support up to 128 GB. Three M.2 2280 slots accept NVMe SSDs, with SATA available in one of those slots."
+    },
+    {
+      "icon": "Network",
+      "title": "Dual LAN and display outputs",
+      "description": "Two 2.5GbE RJ45 ports, two DisplayPort 2.1 outputs and HDMI 2.1 connect networks and compatible monitors."
+    }
+  ],
+  "galleryCards": [
+    {
+      "image": "/assets/products/commercial/dpc/mcnuc-6/front.webp",
+      "title": "MCNUC-6 front panel"
+    },
+    {
+      "image": "/assets/products/commercial/dpc/mcnuc-6/rear.webp",
+      "title": "MCNUC-6 rear panel"
+    }
+  ],
+  "specificationHeading": "Technical specifications",
+  "specifications": [
+    {
+      "label": "Model",
+      "value": "MCNUC-6"
+    },
+    {
+      "label": "CPU",
+      "value": "Intel Core Ultra H-series processors, Series 1 or Series 2 (configuration-dependent)"
+    },
+    {
+      "label": "Graphics",
+      "value": "NVIDIA GeForce RTX 4060 discrete GPU with 8 GB dedicated video memory"
+    },
+    {
+      "label": "Memory",
+      "value": "2 × DDR5 SO-DIMM slots, up to 128 GB total (configuration-dependent)"
+    },
+    {
+      "label": "Network",
+      "value": "2 × 2.5GbE RJ45 (Realtek RTL8125BG)"
+    },
+    {
+      "label": "USB",
+      "value": "5 × USB 3.2 Gen 2 Type-A (10 Gbps) + 1 × USB 3.2 Type-C (20 Gbps)"
+    },
+    {
+      "label": "Thunderbolt 4",
+      "value": "1 × Thunderbolt 4 (as listed in the brochure, connector assignment to be confirmed)"
+    },
+    {
+      "label": "Audio",
+      "value": "Separate headphone and microphone jacks"
+    },
+    {
+      "label": "Display",
+      "value": "2 × DisplayPort 2.1 + 1 × HDMI 2.1"
+    },
+    {
+      "label": "Storage",
+      "value": "3 × M.2 2280 NVMe SSD slots, one also accepts an M.2 SATA SSD (up to three drives total)"
+    },
+    {
+      "label": "Expansion",
+      "value": "1 × M.2 slot for a Wi-Fi module"
+    },
+    {
+      "label": "Front I/O",
+      "value": "3 × USB Type-A, 1 × USB Type-C, headphone jack, microphone jack and power button"
+    },
+    {
+      "label": "Rear I/O",
+      "value": "2 × USB Type-A, 2 × RJ45, 2 × DisplayPort, 1 × HDMI and DC input"
+    },
+    {
+      "label": "OS",
+      "value": "Windows 10, Windows 11 and Linux"
+    },
+    {
+      "label": "Power-on features",
+      "value": "Wake-on-LAN, automatic startup after power loss, scheduled power-on and diskless boot"
+    },
+    {
+      "label": "Power",
+      "value": "12-19 V DC, 240 W"
+    },
+    {
+      "label": "Enclosure",
+      "value": "Flame-retardant ABS housing for desktop use"
+    },
+    {
+      "label": "Dimensions",
+      "value": "217 × 176 × 62 mm, including silicone feet"
+    },
+    {
+      "label": "Weight",
+      "value": "3 kg"
+    },
+    {
+      "label": "Operating temperature",
+      "value": "-20 to +60 °C"
+    },
+    {
+      "label": "Storage temperature",
+      "value": "-30 to +70 °C"
+    },
+    {
+      "label": "Storage humidity",
+      "value": "10% to 90% RH at 30 °C, non-condensing"
+    }
+  ],
+  "translations": {
+    "de": {
+      "tagline": "Core-Ultra-H-Mini-PC mit GeForce RTX 4060 und 8 GB Grafikspeicher",
+      "description": "Der MCNUC-6 kombiniert Intel Core Ultra H der Serie 1 oder 2 mit einer dedizierten NVIDIA GeForce RTX 4060 und 8 GB Grafikspeicher. Zwei DDR5-SO-DIMM-Steckplätze unterstützen bis zu 128 GB. Drei M.2-2280-SSD-Steckplätze, Dual-2,5GbE und Bildschirmausgänge eignen sich für anspruchsvolle Desktop-Anwendungen.",
+      "highlights": [
+        "Intel Core Ultra H Serie 1 / 2",
+        "GeForce RTX 4060 · 8 GB VRAM",
+        "Bis zu 128 GB DDR5",
+        "3 × M.2 2280 NVMe"
+      ],
+      "specs": [
+        {
+          "label": "Modell",
+          "value": "MCNUC-6"
+        },
+        {
+          "label": "Prozessor",
+          "value": "Intel Core Ultra H, Serie 1 oder Serie 2 (je nach Konfiguration)"
+        },
+        {
+          "label": "Grafik",
+          "value": "Dedizierte NVIDIA GeForce RTX 4060 mit 8 GB Grafikspeicher"
+        },
+        {
+          "label": "Arbeitsspeicher",
+          "value": "2 × DDR5-SO-DIMM-Steckplätze, insgesamt bis zu 128 GB (je nach Konfiguration)"
+        },
+        {
+          "label": "Netzwerk",
+          "value": "2 × 2,5GbE RJ45 (Realtek RTL8125BG)"
+        },
+        {
+          "label": "USB",
+          "value": "5 × USB 3.2 Gen 2 Typ-A (10 Gbit/s) + 1 × USB 3.2 Typ-C (20 Gbit/s)"
+        },
+        {
+          "label": "Thunderbolt 4",
+          "value": "1 × Thunderbolt 4 (laut Datenblatt, Anschlusszuordnung bei Bestellung bestätigen)"
+        },
+        {
+          "label": "Audio",
+          "value": "Separate Kopfhörer- und Mikrofonanschlüsse"
+        },
+        {
+          "label": "Bildschirmausgänge",
+          "value": "2 × DisplayPort 2.1 + 1 × HDMI 2.1"
+        },
+        {
+          "label": "Speicher",
+          "value": "3 × M.2-2280-NVMe-SSD-Steckplätze, einer davon unterstützt auch eine M.2-SATA-SSD (insgesamt bis zu drei Laufwerke)"
+        },
+        {
+          "label": "Erweiterung",
+          "value": "1 × M.2-Steckplatz für ein WLAN-Modul"
+        },
+        {
+          "label": "Vordere Anschlüsse",
+          "value": "3 × USB Typ-A, 1 × USB Typ-C, Kopfhörer- und Mikrofonanschluss sowie Ein-/Ausschalter"
+        },
+        {
+          "label": "Hintere Anschlüsse",
+          "value": "2 × USB Typ-A, 2 × RJ45, 2 × DisplayPort, 1 × HDMI und Gleichstromeingang"
+        },
+        {
+          "label": "Betriebssysteme",
+          "value": "Windows 10, Windows 11 und Linux"
+        },
+        {
+          "label": "Startfunktionen",
+          "value": "Wake-on-LAN, automatischer Start nach Stromausfall, zeitgesteuertes Einschalten und Start ohne lokales Laufwerk"
+        },
+        {
+          "label": "Stromversorgung",
+          "value": "12-19 V DC, 240 W"
+        },
+        {
+          "label": "Gehäuse",
+          "value": "Flammhemmendes ABS-Gehäuse für den Desktopbetrieb"
+        },
+        {
+          "label": "Abmessungen",
+          "value": "217 × 176 × 62 mm einschließlich Silikonfüßen"
+        },
+        {
+          "label": "Gewicht",
+          "value": "3 kg"
+        },
+        {
+          "label": "Betriebstemperatur",
+          "value": "-20 bis +60 °C"
+        },
+        {
+          "label": "Lagertemperatur",
+          "value": "-30 bis +70 °C"
+        },
+        {
+          "label": "Lagerfeuchtigkeit",
+          "value": "10 bis 90 % relative Luftfeuchte bei 30 °C, ohne Kondensation"
+        }
+      ],
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Core Ultra und dedizierte Grafik",
+          "description": "Die Intel-Core-Ultra-H-Prozessoren arbeiten mit der GeForce RTX 4060 und ihren 8 GB dediziertem Grafikspeicher."
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Erweiterbarer RAM und SSD-Speicher",
+          "description": "Zwei DDR5-SO-DIMM-Steckplätze unterstützen bis zu 128 GB. Drei M.2-2280-Steckplätze nehmen NVMe-SSDs auf, einer davon auch eine SATA-SSD."
+        },
+        {
+          "icon": "Network",
+          "title": "Dual-LAN und Bildschirmausgänge",
+          "description": "Zwei 2,5GbE-RJ45-Anschlüsse, zwei DisplayPort-2.1-Ausgänge und HDMI 2.1 verbinden Netzwerke und kompatible Monitore."
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/commercial/dpc/mcnuc-6/front.webp",
+          "title": "MCNUC-6 Vorderseite"
+        },
+        {
+          "image": "/assets/products/commercial/dpc/mcnuc-6/rear.webp",
+          "title": "MCNUC-6 Rückseite"
+        }
+      ],
+      "specificationHeading": "Technische Daten"
+    },
+    "fr": {
+      "tagline": "Mini PC Core Ultra H avec GeForce RTX 4060 et 8 Go de VRAM",
+      "description": "Le MCNUC-6 associe les processeurs Intel Core Ultra H de série 1 ou 2 à une carte graphique dédiée NVIDIA GeForce RTX 4060 dotée de 8 Go de mémoire vidéo. Deux emplacements DDR5 SO-DIMM permettent d’atteindre 128 Go. Trois emplacements SSD M.2 2280, deux ports Ethernet 2,5GbE et des sorties vidéo répondent aux besoins des applications de bureau exigeantes.",
+      "highlights": [
+        "Intel Core Ultra H série 1 / 2",
+        "GeForce RTX 4060 · 8 Go de VRAM",
+        "Jusqu’à 128 Go de DDR5",
+        "3 × M.2 2280 NVMe"
+      ],
+      "specs": [
+        {
+          "label": "Modèle",
+          "value": "MCNUC-6"
+        },
+        {
+          "label": "Processeur",
+          "value": "Intel Core Ultra série H, série 1 ou série 2 (selon la configuration)"
+        },
+        {
+          "label": "Graphismes",
+          "value": "GPU dédié NVIDIA GeForce RTX 4060 avec 8 Go de mémoire vidéo dédiée"
+        },
+        {
+          "label": "Mémoire vive",
+          "value": "2 × emplacements DDR5 SO-DIMM, jusqu’à 128 Go au total (selon la configuration)"
+        },
+        {
+          "label": "Réseau",
+          "value": "2 × RJ45 2,5GbE (Realtek RTL8125BG)"
+        },
+        {
+          "label": "USB",
+          "value": "5 × USB 3.2 Gen 2 Type-A (10 Gbit/s) + 1 × USB 3.2 Type-C (20 Gbit/s)"
+        },
+        {
+          "label": "Thunderbolt 4",
+          "value": "1 × Thunderbolt 4 (selon la fiche technique, connecteur à confirmer lors de la commande)"
+        },
+        {
+          "label": "Audio",
+          "value": "Prises casque et microphone séparées"
+        },
+        {
+          "label": "Affichage",
+          "value": "2 × DisplayPort 2.1 + 1 × HDMI 2.1"
+        },
+        {
+          "label": "Stockage",
+          "value": "3 × emplacements SSD M.2 2280 NVMe, dont un accepte aussi un SSD M.2 SATA (jusqu’à trois disques au total)"
+        },
+        {
+          "label": "Extension",
+          "value": "1 × emplacement M.2 pour module Wi-Fi"
+        },
+        {
+          "label": "Interfaces avant",
+          "value": "3 × USB Type-A, 1 × USB Type-C, prise casque, prise microphone et bouton d’alimentation"
+        },
+        {
+          "label": "Interfaces arrière",
+          "value": "2 × USB Type-A, 2 × RJ45, 2 × DisplayPort, 1 × HDMI et entrée DC"
+        },
+        {
+          "label": "Systèmes d’exploitation",
+          "value": "Windows 10, Windows 11 et Linux"
+        },
+        {
+          "label": "Fonctions de démarrage",
+          "value": "Wake-on-LAN, démarrage automatique après coupure de courant, mise en marche programmée et démarrage sans disque"
+        },
+        {
+          "label": "Alimentation",
+          "value": "12-19 V DC, 240 W"
+        },
+        {
+          "label": "Boîtier",
+          "value": "Boîtier en ABS retardateur de flamme pour une utilisation sur bureau"
+        },
+        {
+          "label": "Dimensions",
+          "value": "217 × 176 × 62 mm, pieds en silicone compris"
+        },
+        {
+          "label": "Poids",
+          "value": "3 kg"
+        },
+        {
+          "label": "Température de fonctionnement",
+          "value": "-20 à +60 °C"
+        },
+        {
+          "label": "Température de stockage",
+          "value": "-30 à +70 °C"
+        },
+        {
+          "label": "Humidité de stockage",
+          "value": "10 à 90 % HR à 30 °C, sans condensation"
+        }
+      ],
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Core Ultra et graphismes dédiés",
+          "description": "Les processeurs Intel Core Ultra H sont associés à la GeForce RTX 4060 et à ses 8 Go de mémoire vidéo dédiée."
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Mémoire et SSD évolutifs",
+          "description": "Deux emplacements DDR5 SO-DIMM prennent en charge jusqu’à 128 Go. Trois emplacements M.2 2280 accueillent des SSD NVMe, dont un accepte aussi un SSD SATA."
+        },
+        {
+          "icon": "Network",
+          "title": "Double Ethernet et sorties vidéo",
+          "description": "Deux ports RJ45 2,5GbE, deux sorties DisplayPort 2.1 et HDMI 2.1 connectent les réseaux et les écrans compatibles."
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/commercial/dpc/mcnuc-6/front.webp",
+          "title": "Face avant du MCNUC-6"
+        },
+        {
+          "image": "/assets/products/commercial/dpc/mcnuc-6/rear.webp",
+          "title": "Face arrière du MCNUC-6"
+        }
+      ],
+      "specificationHeading": "Caractéristiques techniques"
+    },
+    "it": {
+      "tagline": "Mini PC Core Ultra H con GeForce RTX 4060 e 8 GB di VRAM",
+      "description": "MCNUC-6 combina processori Intel Core Ultra H delle serie 1 o 2 con grafica dedicata NVIDIA GeForce RTX 4060 e 8 GB di memoria video. Due slot DDR5 SO-DIMM supportano fino a 128 GB. Tre slot SSD M.2 2280, due porte Ethernet 2,5GbE e uscite video supportano applicazioni desktop impegnative.",
+      "highlights": [
+        "Intel Core Ultra H serie 1 / 2",
+        "GeForce RTX 4060 · 8 GB VRAM",
+        "Fino a 128 GB DDR5",
+        "3 × M.2 2280 NVMe"
+      ],
+      "specs": [
+        {
+          "label": "Modello",
+          "value": "MCNUC-6"
+        },
+        {
+          "label": "Processore",
+          "value": "Intel Core Ultra serie H, serie 1 o serie 2 (in base alla configurazione)"
+        },
+        {
+          "label": "Grafica",
+          "value": "GPU dedicata NVIDIA GeForce RTX 4060 con 8 GB di memoria video dedicata"
+        },
+        {
+          "label": "Memoria",
+          "value": "2 × slot DDR5 SO-DIMM, fino a 128 GB totali (in base alla configurazione)"
+        },
+        {
+          "label": "Rete",
+          "value": "2 × RJ45 2,5GbE (Realtek RTL8125BG)"
+        },
+        {
+          "label": "USB",
+          "value": "5 × USB 3.2 Gen 2 Type-A (10 Gbit/s) + 1 × USB 3.2 Type-C (20 Gbit/s)"
+        },
+        {
+          "label": "Thunderbolt 4",
+          "value": "1 × Thunderbolt 4 (secondo la scheda tecnica, connettore da confermare al momento dell’ordine)"
+        },
+        {
+          "label": "Audio",
+          "value": "Jack separati per cuffie e microfono"
+        },
+        {
+          "label": "Uscite video",
+          "value": "2 × DisplayPort 2.1 + 1 × HDMI 2.1"
+        },
+        {
+          "label": "Archiviazione",
+          "value": "3 × slot SSD M.2 2280 NVMe, uno compatibile anche con SSD M.2 SATA (fino a tre unità totali)"
+        },
+        {
+          "label": "Espansione",
+          "value": "1 × slot M.2 per un modulo Wi-Fi"
+        },
+        {
+          "label": "Interfacce anteriori",
+          "value": "3 × USB Type-A, 1 × USB Type-C, jack cuffie, jack microfono e pulsante di accensione"
+        },
+        {
+          "label": "Interfacce posteriori",
+          "value": "2 × USB Type-A, 2 × RJ45, 2 × DisplayPort, 1 × HDMI e ingresso DC"
+        },
+        {
+          "label": "Sistemi operativi",
+          "value": "Windows 10, Windows 11 e Linux"
+        },
+        {
+          "label": "Funzioni di avvio",
+          "value": "Wake-on-LAN, avvio automatico dopo un’interruzione di corrente, accensione programmata e avvio senza disco"
+        },
+        {
+          "label": "Alimentazione",
+          "value": "12-19 V DC, 240 W"
+        },
+        {
+          "label": "Scocca",
+          "value": "Scocca in ABS ritardante di fiamma per uso su scrivania"
+        },
+        {
+          "label": "Dimensioni",
+          "value": "217 × 176 × 62 mm, inclusi i piedini in silicone"
+        },
+        {
+          "label": "Peso",
+          "value": "3 kg"
+        },
+        {
+          "label": "Temperatura operativa",
+          "value": "Da -20 a +60 °C"
+        },
+        {
+          "label": "Temperatura di stoccaggio",
+          "value": "Da -30 a +70 °C"
+        },
+        {
+          "label": "Umidità di stoccaggio",
+          "value": "Dal 10 al 90% di umidità relativa a 30 °C, senza condensa"
+        }
+      ],
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Core Ultra e grafica dedicata",
+          "description": "Le opzioni Intel Core Ultra H lavorano insieme alla GeForce RTX 4060 e ai suoi 8 GB di memoria video dedicata."
+        },
+        {
+          "icon": "HardDrive",
+          "title": "RAM e SSD espandibili",
+          "description": "Due slot DDR5 SO-DIMM supportano fino a 128 GB. Tre slot M.2 2280 ospitano SSD NVMe, uno dei quali può ospitare anche un SSD SATA."
+        },
+        {
+          "icon": "Network",
+          "title": "Doppia Ethernet e uscite video",
+          "description": "Due porte RJ45 2,5GbE, due uscite DisplayPort 2.1 e HDMI 2.1 collegano reti e monitor compatibili."
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/commercial/dpc/mcnuc-6/front.webp",
+          "title": "Pannello anteriore MCNUC-6"
+        },
+        {
+          "image": "/assets/products/commercial/dpc/mcnuc-6/rear.webp",
+          "title": "Pannello posteriore MCNUC-6"
+        }
+      ],
+      "specificationHeading": "Specifiche tecniche"
+    },
+    "es": {
+      "tagline": "Mini PC Core Ultra H con GeForce RTX 4060 y 8 GB de VRAM",
+      "description": "El MCNUC-6 combina procesadores Intel Core Ultra H de las series 1 o 2 con gráficos dedicados NVIDIA GeForce RTX 4060 y 8 GB de memoria de vídeo. Dos ranuras DDR5 SO-DIMM admiten hasta 128 GB. Tres ranuras SSD M.2 2280, dos puertos Ethernet 2,5GbE y salidas de vídeo permiten configurar el equipo para aplicaciones de sobremesa exigentes.",
+      "highlights": [
+        "Intel Core Ultra H serie 1 / 2",
+        "GeForce RTX 4060 · 8 GB VRAM",
+        "Hasta 128 GB DDR5",
+        "3 × M.2 2280 NVMe"
+      ],
+      "specs": [
+        {
+          "label": "Modelo",
+          "value": "MCNUC-6"
+        },
+        {
+          "label": "Procesador",
+          "value": "Intel Core Ultra serie H, serie 1 o serie 2 (según configuración)"
+        },
+        {
+          "label": "Gráficos",
+          "value": "GPU dedicada NVIDIA GeForce RTX 4060 con 8 GB de memoria de vídeo dedicada"
+        },
+        {
+          "label": "Memoria",
+          "value": "2 × ranuras DDR5 SO-DIMM, hasta 128 GB en total (según configuración)"
+        },
+        {
+          "label": "Red",
+          "value": "2 × RJ45 2,5GbE (Realtek RTL8125BG)"
+        },
+        {
+          "label": "USB",
+          "value": "5 × USB 3.2 Gen 2 Tipo-A (10 Gbit/s) + 1 × USB 3.2 Tipo-C (20 Gbit/s)"
+        },
+        {
+          "label": "Thunderbolt 4",
+          "value": "1 × Thunderbolt 4 (según la ficha técnica, conector pendiente de confirmar al realizar el pedido)"
+        },
+        {
+          "label": "Audio",
+          "value": "Conectores separados de auriculares y micrófono"
+        },
+        {
+          "label": "Salidas de vídeo",
+          "value": "2 × DisplayPort 2.1 + 1 × HDMI 2.1"
+        },
+        {
+          "label": "Almacenamiento",
+          "value": "3 × ranuras SSD M.2 2280 NVMe, una admite también SSD M.2 SATA (hasta tres unidades en total)"
+        },
+        {
+          "label": "Expansión",
+          "value": "1 × ranura M.2 para un módulo Wi-Fi"
+        },
+        {
+          "label": "Interfaces frontales",
+          "value": "3 × USB Tipo-A, 1 × USB Tipo-C, conector de auriculares, conector de micrófono y botón de encendido"
+        },
+        {
+          "label": "Interfaces traseras",
+          "value": "2 × USB Tipo-A, 2 × RJ45, 2 × DisplayPort, 1 × HDMI y entrada DC"
+        },
+        {
+          "label": "Sistemas operativos",
+          "value": "Windows 10, Windows 11 y Linux"
+        },
+        {
+          "label": "Funciones de arranque",
+          "value": "Wake-on-LAN, arranque automático tras un corte eléctrico, encendido programado y arranque sin disco"
+        },
+        {
+          "label": "Alimentación",
+          "value": "12-19 V DC, 240 W"
+        },
+        {
+          "label": "Carcasa",
+          "value": "Carcasa de ABS retardante de llama para uso de sobremesa"
+        },
+        {
+          "label": "Dimensiones",
+          "value": "217 × 176 × 62 mm, incluidas las patas de silicona"
+        },
+        {
+          "label": "Peso",
+          "value": "3 kg"
+        },
+        {
+          "label": "Temperatura de funcionamiento",
+          "value": "-20 a +60 °C"
+        },
+        {
+          "label": "Temperatura de almacenamiento",
+          "value": "-30 a +70 °C"
+        },
+        {
+          "label": "Humedad de almacenamiento",
+          "value": "10 a 90% de humedad relativa a 30 °C, sin condensación"
+        }
+      ],
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Core Ultra y gráficos dedicados",
+          "description": "Los procesadores Intel Core Ultra H se combinan con la GeForce RTX 4060 y sus 8 GB de memoria de vídeo dedicada."
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Memoria y SSD ampliables",
+          "description": "Dos ranuras DDR5 SO-DIMM admiten hasta 128 GB. Tres ranuras M.2 2280 alojan SSD NVMe, una de ellas también admite un SSD SATA."
+        },
+        {
+          "icon": "Network",
+          "title": "Doble Ethernet y salidas de vídeo",
+          "description": "Dos puertos RJ45 2,5GbE, dos salidas DisplayPort 2.1 y HDMI 2.1 conectan redes y monitores compatibles."
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/commercial/dpc/mcnuc-6/front.webp",
+          "title": "Panel frontal del MCNUC-6"
+        },
+        {
+          "image": "/assets/products/commercial/dpc/mcnuc-6/rear.webp",
+          "title": "Panel trasero del MCNUC-6"
+        }
+      ],
+      "specificationHeading": "Especificaciones técnicas"
+    }
+  }
+}

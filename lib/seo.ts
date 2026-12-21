@@ -16,7 +16,7 @@ import { germanAiCopy } from '@/lib/ai-product-german';
 export const SITE_URL = 'https://szmagicchip.com';
 export const SITE_NAME = 'MagicChip';
 // Update this only when the published site or product catalog materially changes.
-export const SITE_CONTENT_LAST_UPDATED = new Date('2026-12-18T00:00:00.000Z');
+export const SITE_CONTENT_LAST_UPDATED = new Date('2026-12-21T00:00:00.000Z');
 export const DEFAULT_SOCIAL_IMAGE = '/assets/brand/og-default.png';
 
 export type SeoEntry = {
@@ -56,6 +56,13 @@ const productPageTitles: Partial<Record<string, Partial<Record<Language, string>
     fr: 'MCN1 Mini PC Intel N95/N100/N150',
     it: 'MCN1 Mini PC Intel N95/N100/N150',
     es: 'MCN1 Mini PC Intel N95/N100/N150',
+  },
+  '/products/commercial-mini-pc/mcnuc-6': {
+    en: 'MCNUC-6 Core Ultra H RTX 4060 Mini PC',
+    de: 'MCNUC-6 Mini-PC mit Core Ultra H und RTX 4060',
+    fr: 'MCNUC-6 Mini PC Core Ultra H et RTX 4060',
+    it: 'MCNUC-6 Mini PC Core Ultra H e RTX 4060',
+    es: 'MCNUC-6 Mini PC Core Ultra H y RTX 4060',
   },
   '/products/ai-mini-pc/mcai1': { de: 'MCAIPC1 KI-Mini-PC mit Ryzen AI Max+ 395' },
   '/products/ai-mini-pc/mcai2': { de: 'MCAIPC2 KI-Mini-PC mit drei Mainboard-Serien' },

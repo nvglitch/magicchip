@@ -515,5 +515,9 @@ export const modelThumbnails: Record<string, { image: string; source: string }> 
   "mcaipc4": {
     "image": "/assets/products/thumbnails/mcaipc4.webp",
     "source": "/assets/products/ai/reviewed/mcaipc4/rear.webp"
+  },
+  "mcnuc-6": {
+    "image": "/assets/products/thumbnails/mcnuc-6.webp",
+    "source": "/assets/products/commercial/dpc/mcnuc-6/front.webp"
   }
 };

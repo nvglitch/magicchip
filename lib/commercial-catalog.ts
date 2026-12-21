@@ -3,6 +3,7 @@ import mcnash14 from '@/content/products/items/mcnash14.json';
 import mcnash15 from '@/content/products/items/mcnash15.json';
 import mcnucM1 from '@/content/products/items/mcnucm1.json';
 import mcnuc5 from '@/content/products/items/mcnuc-5.json';
+import mcnuc6 from '@/content/products/items/mcnuc-6.json';
 import { commercialNetworkProducts } from '@/lib/commercial-network-products';
 import { applyBrochureSpecCorrections } from '@/lib/brochure-spec-corrections';
 import { brochureUpdates } from '@/lib/brochure-updates';
@@ -47,6 +48,7 @@ export const commercialCatalog: CommercialCatalogItem[] = [
   ...commercialNetworkProducts,
   ...nasMotherboards,
   mcnuc5 as CommercialCatalogItem,
+  mcnuc6 as CommercialCatalogItem,
   mcnucM1 as CommercialCatalogItem,
   {
     "id": "mc12",

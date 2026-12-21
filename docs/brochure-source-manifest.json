@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceRoot": "D:\\本地资源库\\电脑相关\\电脑册子归档\\ver2",
-  "observedAtUtc": "2026-12-18T01:12:09.214820+00:00",
+  "observedAtUtc": "2026-12-21T01:59:28.717826+00:00",
   "observationOnly": false,
-  "totalPdfCount": 119,
-  "inScopePdfCount": 111,
+  "totalPdfCount": 120,
+  "inScopePdfCount": 112,
   "statusCounts": {
     "deferred-by-user": 2,
     "excluded-custom": 7,
@@ -13,10 +13,10 @@
     "superseded-by-merged-brochure": 22,
     "superseded-by-relocated-brochure": 15,
     "superseded-by-renamed-brochure": 10,
-    "updated": 53,
+    "updated": 54,
     "verified-current": 49
   },
-  "previousObservation": "brochure-history/before-2026-12-18-product-update.json",
+  "previousObservation": "brochure-history/before-2026-12-21-product-update.json",
   "files": [
     {
       "relativePath": "AIPC/MCAIPC1 brochure.pdf",
@@ -536,8 +536,8 @@
       "excluded": false,
       "changeSincePreviousObservation": "unchanged",
       "status": "pending-confirmation",
-      "reviewedAtUtc": "2026-12-18T01:41:12.248562+00:00",
-      "notes": "已合并 Type A/B 与 i3-N305 风扇款到同页。HDMI 1.4 的 4K60 表述待确认，网页未承诺该上限。 2026-12-18 再核对相同指纹册子和官网对应参数，上述资料疑点仍存在；保留原应用指纹。",
+      "reviewedAtUtc": "2026-12-21T02:16:50.468819+00:00",
+      "notes": "已合并 Type A/B 与 i3-N305 风扇款到同页。HDMI 1.4 的 4K60 表述待确认，网页未承诺该上限。 2026-12-18 再核对相同指纹册子和官网对应参数，上述资料疑点仍存在；保留原应用指纹。 2026-12-21 再核对相同指纹及对应网站参数，既有疑点仍在。",
       "modelIds": [
         "mcipcb1"
       ],
@@ -583,8 +583,8 @@
       "hrefs": [
         "/products/industrial-mini-pc/mcipcb11"
       ],
-      "reviewedAtUtc": "2026-12-18T01:41:12.248562+00:00",
-      "notes": "2026-12-01 处理器由 N100 改为 Intel Core i3/i5/i7；内存由 DDR4 改为 DDR3L；图形改为随处理器变化的 Intel 集成显卡，TDP 按处理器变化。旧 N100 频率/缓存、6 W 和 DDR4 内部描述从五语记录与 CMS 同步移除。M.2 2880 / 内部 2280 冲突仍在，网页不填写模块尺寸；保留原应用指纹并记录本次部分同步。 六款五语页面、18 张图、参数搜索、生产构建及相关旧路由已验证。 2026-12-18 再核对相同指纹册子和官网对应参数，上述资料疑点仍存在；保留原应用指纹。",
+      "reviewedAtUtc": "2026-12-21T02:16:50.468819+00:00",
+      "notes": "2026-12-01 处理器由 N100 改为 Intel Core i3/i5/i7；内存由 DDR4 改为 DDR3L；图形改为随处理器变化的 Intel 集成显卡，TDP 按处理器变化。旧 N100 频率/缓存、6 W 和 DDR4 内部描述从五语记录与 CMS 同步移除。M.2 2880 / 内部 2280 冲突仍在，网页不填写模块尺寸；保留原应用指纹并记录本次部分同步。 六款五语页面、18 张图、参数搜索、生产构建及相关旧路由已验证。 2026-12-18 再核对相同指纹册子和官网对应参数，上述资料疑点仍存在；保留原应用指纹。 2026-12-21 再核对相同指纹及对应网站参数，既有疑点仍在。",
       "appliedAtUtc": "2026-11-10T07:08:25.011639+00:00",
       "previousSha256": "9845fc0d5add7dc19109c423c471051a9deb471ac1d7de3cbff5fe76abeb7f9c",
       "observedAtUtc": "2026-11-19T02:12:01.644178+00:00",
@@ -626,7 +626,7 @@
       "excluded": false,
       "status": "pending-confirmation",
       "present": true,
-      "notes": "新版两页 Type A/B 已同步各自后面板与五语完整配置参数，头图和缩略图保持不变。两款串口均确认 2 × DB9 RS-232；Type A 八代仍列单/双 SO-DIMM 平台，Type B Wi-Fi 原册列 M.2 2232 并提示确认；网页保留限定，应用指纹仍为空。详见册子更新报告-2026-11-05-MCIPCB13.md。 2026-12-18 再核对相同指纹册子和官网对应参数，上述资料疑点仍存在；保留原应用指纹。",
+      "notes": "新版两页 Type A/B 已同步各自后面板与五语完整配置参数，头图和缩略图保持不变。两款串口均确认 2 × DB9 RS-232；Type A 八代仍列单/双 SO-DIMM 平台，Type B Wi-Fi 原册列 M.2 2232 并提示确认；网页保留限定，应用指纹仍为空。详见册子更新报告-2026-11-05-MCIPCB13.md。 2026-12-18 再核对相同指纹册子和官网对应参数，上述资料疑点仍存在；保留原应用指纹。 2026-12-21 再核对相同指纹及对应网站参数，既有疑点仍在。",
       "modelIds": [
         "mcipcb13"
       ],
@@ -634,7 +634,7 @@
         "/products/industrial-mini-pc/mcipcb13"
       ],
       "changeSincePreviousObservation": "unchanged",
-      "reviewedAtUtc": "2026-12-18T01:41:12.248562+00:00",
+      "reviewedAtUtc": "2026-12-21T02:16:50.468819+00:00",
       "previousSha256": "747e9e9214d76ab83c66e2fb5e187602209091d79eda292e1b8134cd0f5b8c4b",
       "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
       "lastPendingReviewResult": "复核源册文字、SHA-256 和本地产品记录。既有疑点待确认。"
@@ -731,8 +731,8 @@
       "excluded": false,
       "changeSincePreviousObservation": "unchanged",
       "status": "pending-confirmation",
-      "reviewedAtUtc": "2026-12-18T01:41:12.248562+00:00",
-      "notes": "已合并 Type A-D 与风扇款到同页；Type A 机箱尺寸比其余型号多 1 mm，按册子区分，实物待确认。 2026-12-18 再核对相同指纹册子和官网对应参数，上述资料疑点仍存在；保留原应用指纹。",
+      "reviewedAtUtc": "2026-12-21T02:16:50.468819+00:00",
+      "notes": "已合并 Type A-D 与风扇款到同页；Type A 机箱尺寸比其余型号多 1 mm，按册子区分，实物待确认。 2026-12-18 再核对相同指纹册子和官网对应参数，上述资料疑点仍存在；保留原应用指纹。 2026-12-21 再核对相同指纹及对应网站参数，既有疑点仍在。",
       "modelIds": [
         "mcipcb15"
       ],
@@ -979,8 +979,8 @@
       "excluded": false,
       "changeSincePreviousObservation": "unchanged",
       "status": "pending-confirmation",
-      "reviewedAtUtc": "2026-12-18T01:41:12.248562+00:00",
-      "notes": "已合并 Type A/B 与 J5005 到同页；Type A 的 DDR3 2400 MHz 记载待确认，网页未展示速度。 2026-12-18 再核对相同指纹册子和官网对应参数，上述资料疑点仍存在；保留原应用指纹。",
+      "reviewedAtUtc": "2026-12-21T02:16:50.468819+00:00",
+      "notes": "已合并 Type A/B 与 J5005 到同页；Type A 的 DDR3 2400 MHz 记载待确认，网页未展示速度。 2026-12-18 再核对相同指纹册子和官网对应参数，上述资料疑点仍存在；保留原应用指纹。 2026-12-21 再核对相同指纹及对应网站参数，既有疑点仍在。",
       "modelIds": [
         "mcipcb2"
       ],
@@ -1086,8 +1086,8 @@
       "hrefs": [
         "/products/industrial-mini-pc/mcipcb4"
       ],
-      "reviewedAtUtc": "2026-12-18T01:41:12.248562+00:00",
-      "notes": "已同步明确的网口和存储参数；册子将 N5105 芯片组误写为 Alder Lake-N，待来源核实。 2026-12-18 再核对相同指纹册子和官网对应参数，上述资料疑点仍存在；保留原应用指纹。",
+      "reviewedAtUtc": "2026-12-21T02:16:50.468819+00:00",
+      "notes": "已同步明确的网口和存储参数；册子将 N5105 芯片组误写为 Alder Lake-N，待来源核实。 2026-12-18 再核对相同指纹册子和官网对应参数，上述资料疑点仍存在；保留原应用指纹。 2026-12-21 再核对相同指纹及对应网站参数，既有疑点仍在。",
       "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
       "lastPendingReviewResult": "复核源册文字、SHA-256 和本地产品记录。既有疑点待确认。"
     },
@@ -1107,8 +1107,8 @@
       "hrefs": [
         "/products/industrial-mini-pc/mcipcb5"
       ],
-      "reviewedAtUtc": "2026-12-18T01:41:12.248562+00:00",
-      "notes": "CPU/平台命名与芯片组表述冲突，未照搬存疑项目。 2026-12-18 再核对相同指纹册子和官网对应参数，上述资料疑点仍存在；保留原应用指纹。",
+      "reviewedAtUtc": "2026-12-21T02:16:50.468819+00:00",
+      "notes": "CPU/平台命名与芯片组表述冲突，未照搬存疑项目。 2026-12-18 再核对相同指纹册子和官网对应参数，上述资料疑点仍存在；保留原应用指纹。 2026-12-21 再核对相同指纹及对应网站参数，既有疑点仍在。",
       "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
       "lastPendingReviewResult": "复核源册文字、SHA-256 和本地产品记录。既有疑点待确认。"
     },
@@ -1652,9 +1652,9 @@
       "hrefs": [
         "/products/industrial-mini-pc/mcipce1"
       ],
-      "reviewedAtUtc": "2026-12-18T01:41:12.248562+00:00",
+      "reviewedAtUtc": "2026-12-21T02:16:50.468819+00:00",
       "appliedAtUtc": "2026-09-11T01:14:40.127470+00:00",
-      "notes": "新版参数表列 4 个 RJ45，两张后板参考照片各显示 2 个。新版内存表缺少 11 代规格。页面已标明订购时确认，应用指纹保留在此前完整核实版本。 2026-12-18 再核对相同指纹册子和官网对应参数，上述资料疑点仍存在；保留原应用指纹。",
+      "notes": "新版参数表列 4 个 RJ45，两张后板参考照片各显示 2 个。新版内存表缺少 11 代规格。页面已标明订购时确认，应用指纹保留在此前完整核实版本。 2026-12-18 再核对相同指纹册子和官网对应参数，上述资料疑点仍存在；保留原应用指纹。 2026-12-21 再核对相同指纹及对应网站参数，既有疑点仍在。",
       "previousSha256": "9de88443cbf0b1795d08159ac9a753ab206596a89d78840db5cc69394835efd0",
       "partialUpdate": true,
       "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
@@ -2848,8 +2848,8 @@
       "hrefs": [
         "/products/firewall-mini-pc/mcsr6n2"
       ],
-      "reviewedAtUtc": "2026-12-18T01:41:12.248562+00:00",
-      "notes": "仅同步确定字段。CPU/平台名称及 HDMI 1.4 的 4K@60Hz 描述冲突，省略平台、显示版本和分辨率，待核实，不推进应用指纹。旧名称跳转已验证。 2026-12-18 再核对相同指纹册子和官网对应参数，上述资料疑点仍存在；保留原应用指纹。",
+      "reviewedAtUtc": "2026-12-21T02:16:50.468819+00:00",
+      "notes": "仅同步确定字段。CPU/平台名称及 HDMI 1.4 的 4K@60Hz 描述冲突，省略平台、显示版本和分辨率，待核实，不推进应用指纹。旧名称跳转已验证。 2026-12-18 再核对相同指纹册子和官网对应参数，上述资料疑点仍存在；保留原应用指纹。 2026-12-21 再核对相同指纹及对应网站参数，既有疑点仍在。",
       "status": "pending-confirmation",
       "partialUpdate": true,
       "partialAppliedAtUtc": "2026-10-13T09:54:12.159012+00:00",
@@ -3593,7 +3593,7 @@
       "sizeBytes": 654544,
       "modifiedAtUtc": "2026-12-07T06:19:02.799704+00:00",
       "observedSha256": "979ec54118dc66a2221905ec5a8b9e49773c336e9ed80098d7bc0ad5eafd9503",
-      "changeSincePreviousObservation": "moved-and-modified",
+      "changeSincePreviousObservation": "unchanged",
       "movedFrom": "软路由SR/MCNASH15 brochure.pdf",
       "lastLocationReviewAtUtc": "2026-12-18T01:41:12.248562+00:00",
       "previousSha256": "5931f9dcf3e6a606f4c51e962ea0dc09a9e0e5671abc6db07654c8042e6428fc"
@@ -3607,7 +3607,7 @@
       "excluded": false,
       "present": true,
       "status": "updated",
-      "changeSincePreviousObservation": "new",
+      "changeSincePreviousObservation": "unchanged",
       "modelIds": [
         "mcaipc4"
       ],
@@ -3627,7 +3627,7 @@
       "excluded": false,
       "present": true,
       "status": "verified-current",
-      "changeSincePreviousObservation": "moved",
+      "changeSincePreviousObservation": "unchanged",
       "modelIds": [
         "mcnash9"
       ],
@@ -3639,6 +3639,26 @@
       "notes": "2026-12-18 移回软路由 SR 目录，指纹与原册一致。再次核对标准双 2.5GbE、可扩展四个 LAN 及参考图，未列 SFP 选项。保留防火墙 2L 组、原官网地址和历史应用时间。",
       "movedFrom": "10Gbe PC系列/MCNASH9 brochure.pdf",
       "lastLocationReviewAtUtc": "2026-12-18T01:41:12.248562+00:00"
+    },
+    {
+      "relativePath": "桌面端DPC/MCNUC-6 Brochure.pdf",
+      "sizeBytes": 3202177,
+      "modifiedAtUtc": "2026-12-21T01:17:57.027054+00:00",
+      "observedSha256": "3cbde20fa34a7fe93e08684b18ec9d593f04826364df817eb5f2c328adcbb202",
+      "appliedSha256": "3cbde20fa34a7fe93e08684b18ec9d593f04826364df817eb5f2c328adcbb202",
+      "excluded": false,
+      "present": true,
+      "status": "updated",
+      "changeSincePreviousObservation": "new",
+      "modelIds": [
+        "mcnuc-6"
+      ],
+      "hrefs": [
+        "/products/commercial-mini-pc/mcnuc-6"
+      ],
+      "reviewedAtUtc": "2026-12-21T02:16:50.468819+00:00",
+      "appliedAtUtc": "2026-12-21T02:16:50.468819+00:00",
+      "notes": "2026-12-21 新增商业机 DPC 独立型号 MCNUC-6。原册的 Core Ultra H 系列 1/2、RTX 4060 8 GB 独显、DDR5 最高 128 GB、三个 M.2 2280（其中一个兼容 SATA）、双 2.5GbE、前 3A+1C 和后 2A 的六个 USB 3.x、供电及其他字段已同步。原册单列 Thunderbolt 4，端口对应关系未注明，页面按原册列出能力并提示确认接口对应，USB 数量以六个可确认接口计算。使用原册前后面板图、640×400 缩略图，五语详情、分类、SEO、结构化数据、站点地图、搜索及浏览器验证通过。"
     }
   ]
 }

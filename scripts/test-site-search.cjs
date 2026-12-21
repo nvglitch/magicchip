@@ -83,12 +83,36 @@ assert.equal(matchSearch(fixture([{ label: 'Dimensions', value: '159 × 80 × 13
 assert(matchSearch(power('65 W USB-C PD input'), '65W'));
 assert(matchSearch(power('65W USB-C PD input'), '65 W'));
 const products = siteSearchIndex.filter(e => e.type === 'product');
-assert.equal(products.length, 165);
+assert.equal(products.length, 166);
 assert(products.every(e => e.specs?.length));
 assert.equal(new Set(products.map(e => e.href)).size, products.length);
 for (const query of ['MCDPC2', 'Core Ultra 96GB Thunderbolt 4', 'Dampfkammer', 'chambre à vapeur', 'camera di vapore', 'cámara de vapor']) {
   assert(searchSite(query).some(entry => entry.href === '/products/commercial-mini-pc/mcnuc-5'), `MCNUC-5 query failed: ${query}`);
 }
+const nuc6 = load('content/products/items/mcnuc-6.json');
+const nuc6Path = '/products/commercial-mini-pc/mcnuc-6';
+const nuc6Entry = searchSite('MCNUC-6')[0];
+assert.equal(nuc6Entry?.href, nuc6Path);
+assert.equal(nuc6Entry.portCounts.LAN.count, 2);
+assert.equal(nuc6Entry.portCounts.USB.count, 6);
+for (const query of ['RTX 4060 128GB DDR5', 'MCNUC-6 2LAN 6USB', 'MCNUC-6 Thunderbolt 4', 'MCNUC-6 12-19V', 'RTX 4060 128 Go DDR5']) {
+  assert(searchSite(query).some(entry => entry.href === nuc6Path), query);
+}
+for (const query of ['MCNUC-6 7USB', 'MCNUC-6 4LAN', 'MCNUC-6 1COM', 'MCNUC-6 9-36V']) {
+  assert(!searchSite(query).some(entry => entry.href === nuc6Path), query);
+}
+const nuc6Groups = groupProductNavigation(load('lib/commercial-catalog.ts').commercialCatalog.filter(item => item.series === 'DPC'));
+const nuc6Index = nuc6Groups.findIndex(group => group.name === 'MCNUC-6');
+assert.equal(nuc6Groups[nuc6Index - 1]?.name, 'MCNUC-5');
+assert.equal(nuc6Groups[nuc6Index].models[0].id, nuc6.id);
+assert.deepEqual(nuc6.specs, nuc6.specifications);
+for (const [lang, copy] of Object.entries(nuc6.translations)) {
+  assert.equal(copy.specs.length, nuc6.specs.length);
+  assert.equal(copy.galleryCards.length, nuc6.galleryCards.length);
+  assert.equal(copy.features.length, nuc6.features.length);
+  assert.equal(load('lib/seo.ts').productSeo[nuc6.id].descriptionTranslations[lang], copy.tagline);
+}
+for (const image of [nuc6.image, ...nuc6.galleryImages]) assert(fs.existsSync(path.join(__dirname, '..', 'public', image)), image);
 const { commercialProductAliases, commercialLegacyNames } = load('lib/commercial-product-aliases.ts');
 for (const [id, legacyNames] of Object.entries(commercialLegacyNames)) {
   const href = `/products/commercial-mini-pc/${id}`;

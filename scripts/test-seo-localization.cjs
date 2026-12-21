@@ -1,6 +1,7 @@
 const assert = require('node:assert/strict');
 const articles = require('../content/articles.json').filter(article => article.published);
 const mcaipc4 = require('../content/products/items/mcaipc4.json');
+const nuc6 = require('../content/products/items/mcnuc-6.json');
 const origin = process.env.TEST_ORIGIN || 'http://127.0.0.1:3109';
 const languages = ['en', 'de', 'fr', 'it', 'es'];
 const decode = value => value.replaceAll('&amp;', '&').replaceAll('&#x27;', "'").replaceAll('&quot;', '"').replaceAll('&lt;', '<').replaceAll('&gt;', '>');
@@ -40,7 +41,17 @@ async function main() {
       assert(categoryPage.html.includes(`data-category-search="${category}"`));
       assert(categoryPage.html.includes('type="checkbox"'));
       assert(categoryPage.html.includes('data-category-query'));
+      if (category === 'commercial-mini-pc') assert(categoryPage.html.includes(`/${lang}/products/commercial-mini-pc/mcnuc-6`));
     }
+    const nuc6Copy = lang === 'en' ? nuc6 : nuc6.translations[lang];
+    const nuc6Page = await page(`/${lang}/products/commercial-mini-pc/mcnuc-6`);
+    assert(nuc6Page.title.includes('RTX 4060'));
+    assert(nuc6Page.body.includes(nuc6Copy.tagline) && nuc6Page.body.includes(nuc6Copy.specificationHeading));
+    assert(nuc6Page.body.includes(nuc6Copy.specs[2].value));
+    for (const image of nuc6.galleryImages) assert(nuc6Page.html.includes(image), image);
+    const nuc6Data = [...nuc6Page.html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+      .map(match => JSON.parse(match[1])).find(item => item['@type'] === 'Product' && item.sku === 'MCNUC-6');
+    assert(nuc6Data && nuc6Data.additionalProperty.some(item => item.value === nuc6Copy.specs[2].value), lang);
     const mcn1 = await page(`/${lang}/products/commercial-mini-pc/mcn1`);
     assert(mcn1.title.includes('N95/N100/N150'));
     if (lang === 'en') {
@@ -81,6 +92,7 @@ async function main() {
     assert(result.body.includes('Zurück zu') && result.body.includes('Industrie-Mini-PC'));
   }
   const sitemap = await (await fetch(origin + '/sitemap.xml')).text();
+  for (const lang of languages) assert(sitemap.includes(`/${lang}/products/commercial-mini-pc/mcnuc-6`));
   for (const lang of languages) assert(sitemap.includes(`/${lang}/products/ai-mini-pc/mcaipc4`));
   for (const article of articles) for (const lang of languages) assert(sitemap.includes(`/${lang}/tech-docs/${article.id}`));
   console.log('Live SEO/localization checks passed: three focus pages in five languages, German industrial content and five product samples, three five-language articles, internal links, canonical/hreflang and article sitemap entries.');
