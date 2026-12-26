@@ -1,0 +1,709 @@
+{
+  "id": "mcsrb1",
+  "name": "MCSRB1",
+  "category": "firewall-mini-pc",
+  "series": "4L",
+  "published": true,
+  "image": "/assets/products/firewall/reviewed/mcsrb1/front.webp",
+  "images": [
+    "/assets/products/firewall/reviewed/mcsrb1/front.webp"
+  ],
+  "galleryImages": [
+    "/assets/products/firewall/reviewed/mcsrb1/front.webp",
+    "/assets/products/firewall/reviewed/mcsrb1/rear.webp"
+  ],
+  "tagline": "Four-port 2.5GbE network appliance with Intel Celeron J4105 or J6412",
+  "description": "The MCSRB1 has four 2.5GbE ports labeled ETH0–ETH3 and a separate RJ45 console port. Choose a Wi-Fi card or a 4G or 5G module for wireless access. Wi-Fi and cellular connections cannot run at the same time.",
+  "highlights": [
+    "Intel Celeron J4105 / J6412",
+    "4 × 2.5GbE RJ45",
+    "DDR4 · up to 8 GB",
+    "Optional 4G / 5G"
+  ],
+  "specs": [
+    {
+      "label": "Model",
+      "value": "MCSRB1"
+    },
+    {
+      "label": "CPU",
+      "value": "Intel Celeron J4105 or J6412, both quad-core"
+    },
+    {
+      "label": "Memory",
+      "value": "1 × DDR4 SO-DIMM slot, up to 8 GB"
+    },
+    {
+      "label": "Network",
+      "value": "4 × 2.5GbE RJ45 with Intel I225 controllers (Intel I226 optional)"
+    },
+    {
+      "label": "Console",
+      "value": "1 × RJ45 console port, separate from the four Ethernet ports"
+    },
+    {
+      "label": "USB",
+      "value": "2 × USB 3.0"
+    },
+    {
+      "label": "Display",
+      "value": "Integrated Intel graphics, 1 × VGA output"
+    },
+    {
+      "label": "Storage",
+      "value": "1 × mSATA SSD slot and 1 × SATA 3.0 connector"
+    },
+    {
+      "label": "Wireless expansion",
+      "value": "1 × Mini PCIe for a half-size or full-size Wi-Fi or 4G card. 1 × M.2 for a 5G module. Wi-Fi and cellular connections are mutually exclusive."
+    },
+    {
+      "label": "Indicators and controls",
+      "value": "Front status LEDs, rear power and drive activity LEDs, reset button"
+    },
+    {
+      "label": "BIOS",
+      "value": "AMI EFI BIOS"
+    },
+    {
+      "label": "Startup and recovery",
+      "value": "Automatic power-on, scheduled startup, Wake-on-LAN, PXE boot and watchdog timer"
+    },
+    {
+      "label": "Power",
+      "value": "12 V DC, 4 A, 5.5 × 2.5 mm barrel jack"
+    },
+    {
+      "label": "Enclosure",
+      "value": "Painted sheet metal with fan cooling"
+    },
+    {
+      "label": "Dimensions",
+      "value": "200 × 175 × 40 mm"
+    },
+    {
+      "label": "Weight",
+      "value": "1.1 kg barebone, 1.5 kg fully assembled"
+    },
+    {
+      "label": "Package size",
+      "value": "330 × 230 × 80 mm"
+    },
+    {
+      "label": "Operating temperature",
+      "value": "0 to 50 °C with a commercial HDD or −20 to 50 °C with an industrial SSD. Airflow required."
+    },
+    {
+      "label": "Humidity",
+      "value": "5–90% RH, non-condensing"
+    },
+    {
+      "label": "Certifications",
+      "value": "CE, CCC, FCC and RoHS listed in the brochure. Confirm coverage for the ordered configuration."
+    }
+  ],
+  "galleryCards": [
+    {
+      "image": "/assets/products/firewall/reviewed/mcsrb1/front.webp",
+      "title": "MCSRB1 · Ethernet, console, USB and VGA ports"
+    },
+    {
+      "image": "/assets/products/firewall/reviewed/mcsrb1/rear.webp",
+      "title": "MCSRB1 · Status indicators"
+    }
+  ],
+  "specificationHeading": "MCSRB1 hardware specifications",
+  "featureHeading": "Network and storage options",
+  "advantageSummary": "Intel I225 controllers come as standard. Intel I226 is optional. For operation below 0 °C, use an industrial SSD and allow airflow around the enclosure.",
+  "features": [
+    {
+      "icon": "Cpu",
+      "title": "CPU",
+      "description": "Intel Celeron J4105 or J6412, both quad-core"
+    },
+    {
+      "icon": "Network",
+      "title": "Network",
+      "description": "4 × 2.5GbE RJ45 with Intel I225 controllers (Intel I226 optional)"
+    },
+    {
+      "icon": "HardDrive",
+      "title": "Storage",
+      "description": "1 × mSATA SSD slot and 1 × SATA 3.0 connector"
+    }
+  ],
+  "translations": {
+    "de": {
+      "tagline": "Netzwerkgerät mit vier 2,5-GbE-Ports und Intel Celeron J4105 oder J6412",
+      "description": "Der MCSRB1 hat vier 2,5-GbE-Ports mit den Bezeichnungen ETH0 bis ETH3 und einen separaten RJ45-Konsolenanschluss. Für die drahtlose Verbindung stehen eine WLAN-Karte oder ein 4G- bzw. 5G-Modul zur Wahl. WLAN und Mobilfunk lassen sich nur abwechselnd nutzen.",
+      "highlights": [
+        "Intel Celeron J4105 / J6412",
+        "4 × 2,5 GbE RJ45",
+        "DDR4 · bis zu 8 GB",
+        "4G / 5G optional"
+      ],
+      "specs": [
+        {
+          "label": "Modell",
+          "value": "MCSRB1"
+        },
+        {
+          "label": "Prozessor",
+          "value": "Intel Celeron J4105 oder J6412, jeweils mit vier Kernen"
+        },
+        {
+          "label": "Arbeitsspeicher",
+          "value": "1 × DDR4-SO-DIMM-Steckplatz, bis zu 8 GB"
+        },
+        {
+          "label": "Netzwerk",
+          "value": "4 × 2,5 GbE RJ45 mit Intel-I225-Controllern (Intel I226 optional)"
+        },
+        {
+          "label": "Konsole",
+          "value": "1 × RJ45-Konsolenanschluss zusätzlich zu den vier Ethernet-Ports"
+        },
+        {
+          "label": "USB",
+          "value": "2 × USB 3.0"
+        },
+        {
+          "label": "Bildausgabe",
+          "value": "Integrierte Intel-Grafik, 1 × VGA-Ausgang"
+        },
+        {
+          "label": "Massenspeicher",
+          "value": "1 × Steckplatz für eine mSATA-SSD und 1 × SATA-3.0-Anschluss"
+        },
+        {
+          "label": "Drahtlose Erweiterung",
+          "value": "1 × Mini PCIe für eine WLAN- oder 4G-Karte im Half- oder Full-Size-Format. 1 × M.2 für ein 5G-Modul. WLAN und Mobilfunk sind nur getrennt nutzbar."
+        },
+        {
+          "label": "Anzeigen und Bedienelemente",
+          "value": "Status-LEDs vorne, Betriebs- und Laufwerks-LEDs hinten, Reset-Taste"
+        },
+        {
+          "label": "BIOS",
+          "value": "AMI EFI BIOS"
+        },
+        {
+          "label": "Start und Wiederherstellung",
+          "value": "Automatisches und zeitgesteuertes Einschalten, Wake-on-LAN, PXE-Start und Watchdog-Timer"
+        },
+        {
+          "label": "Stromversorgung",
+          "value": "12 V DC, 4 A, Hohlsteckerbuchse 5,5 × 2,5 mm"
+        },
+        {
+          "label": "Gehäuse",
+          "value": "Lackiertes Blechgehäuse mit Lüfter"
+        },
+        {
+          "label": "Abmessungen",
+          "value": "200 × 175 × 40 mm"
+        },
+        {
+          "label": "Gewicht",
+          "value": "1,1 kg als Barebone, 1,5 kg komplett montiert"
+        },
+        {
+          "label": "Verpackungsmaße",
+          "value": "330 × 230 × 80 mm"
+        },
+        {
+          "label": "Betriebstemperatur",
+          "value": "0 bis 50 °C mit handelsüblicher HDD oder −20 bis 50 °C mit Industrie-SSD. Luftzirkulation erforderlich."
+        },
+        {
+          "label": "Luftfeuchtigkeit",
+          "value": "5–90 % relative Luftfeuchtigkeit, nicht kondensierend"
+        },
+        {
+          "label": "Zertifizierungen",
+          "value": "In der Broschüre aufgeführt: CE, CCC, FCC und RoHS. Gültigkeit für die bestellte Konfiguration prüfen."
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrb1/front.webp",
+          "title": "MCSRB1 · Ethernet-, Konsolen-, USB- und VGA-Anschlüsse"
+        },
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrb1/rear.webp",
+          "title": "MCSRB1 · Statusanzeigen"
+        }
+      ],
+      "specificationHeading": "Technische Daten des MCSRB1",
+      "featureHeading": "Netzwerk und Speicher",
+      "advantageSummary": "Zur Standardausstattung gehören Intel-I225-Controller. Intel I226 ist optional erhältlich. Für den Betrieb unter 0 °C ist eine Industrie-SSD erforderlich. Sorgen Sie für ausreichend Luftzirkulation am Gehäuse.",
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Prozessor",
+          "description": "Intel Celeron J4105 oder J6412, jeweils mit vier Kernen"
+        },
+        {
+          "icon": "Network",
+          "title": "Netzwerk",
+          "description": "4 × 2,5 GbE RJ45 mit Intel-I225-Controllern (Intel I226 optional)"
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Massenspeicher",
+          "description": "1 × Steckplatz für eine mSATA-SSD und 1 × SATA-3.0-Anschluss"
+        }
+      ]
+    },
+    "fr": {
+      "tagline": "Boîtier réseau à quatre ports 2,5 GbE avec Intel Celeron J4105 ou J6412",
+      "description": "Le MCSRB1 dispose de quatre ports Ethernet 2,5 GbE repérés de ETH0 à ETH3 et d’un port console RJ45 distinct. Pour la connexion sans fil, choisissez une carte Wi-Fi ou un module 4G ou 5G. Le Wi-Fi et le réseau mobile s’utilisent séparément.",
+      "highlights": [
+        "Intel Celeron J4105 / J6412",
+        "4 × 2,5 GbE RJ45",
+        "DDR4 · jusqu’à 8 Go",
+        "4G / 5G en option"
+      ],
+      "specs": [
+        {
+          "label": "Modèle",
+          "value": "MCSRB1"
+        },
+        {
+          "label": "Processeur",
+          "value": "Intel Celeron J4105 ou J6412, quatre cœurs dans les deux cas"
+        },
+        {
+          "label": "Mémoire",
+          "value": "1 emplacement SO-DIMM DDR4, jusqu’à 8 Go"
+        },
+        {
+          "label": "Réseau",
+          "value": "4 ports RJ45 2,5 GbE avec contrôleurs Intel I225 (Intel I226 en option)"
+        },
+        {
+          "label": "Console",
+          "value": "1 port console RJ45 distinct des quatre ports Ethernet"
+        },
+        {
+          "label": "USB",
+          "value": "2 × USB 3.0"
+        },
+        {
+          "label": "Affichage",
+          "value": "Circuit graphique Intel intégré, 1 sortie VGA"
+        },
+        {
+          "label": "Stockage",
+          "value": "1 emplacement pour SSD mSATA et 1 connecteur SATA 3.0"
+        },
+        {
+          "label": "Connectivité sans fil",
+          "value": "1 emplacement Mini PCIe pour une carte Wi-Fi ou 4G demi-format ou pleine taille. 1 emplacement M.2 pour un module 5G. Le Wi-Fi et le réseau mobile ne peuvent pas fonctionner simultanément."
+        },
+        {
+          "label": "Voyants et commandes",
+          "value": "Voyants d’état à l’avant, voyants d’alimentation et d’activité du disque à l’arrière, bouton de réinitialisation"
+        },
+        {
+          "label": "BIOS",
+          "value": "BIOS AMI EFI"
+        },
+        {
+          "label": "Démarrage et récupération",
+          "value": "Mise sous tension automatique, démarrage programmé, Wake-on-LAN, démarrage PXE et chien de garde"
+        },
+        {
+          "label": "Alimentation",
+          "value": "12 V CC, 4 A, prise cylindrique de 5,5 × 2,5 mm"
+        },
+        {
+          "label": "Boîtier",
+          "value": "Tôle peinte avec refroidissement par ventilateur"
+        },
+        {
+          "label": "Dimensions",
+          "value": "200 × 175 × 40 mm"
+        },
+        {
+          "label": "Poids",
+          "value": "1,1 kg en version barebone, 1,5 kg entièrement assemblé"
+        },
+        {
+          "label": "Dimensions de l’emballage",
+          "value": "330 × 230 × 80 mm"
+        },
+        {
+          "label": "Température de fonctionnement",
+          "value": "De 0 à 50 °C avec un disque dur standard ou de −20 à 50 °C avec un SSD industriel. Circulation d’air requise."
+        },
+        {
+          "label": "Humidité",
+          "value": "5 à 90 % d’humidité relative, sans condensation"
+        },
+        {
+          "label": "Certifications",
+          "value": "La brochure mentionne CE, CCC, FCC et RoHS. Vérifiez leur validité pour la configuration commandée."
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrb1/front.webp",
+          "title": "MCSRB1 · Ports Ethernet, console, USB et VGA"
+        },
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrb1/rear.webp",
+          "title": "MCSRB1 · Voyants d’état"
+        }
+      ],
+      "specificationHeading": "Caractéristiques techniques du MCSRB1",
+      "featureHeading": "Réseau et stockage",
+      "advantageSummary": "Les contrôleurs Intel I225 sont fournis en standard. Les Intel I226 sont disponibles en option. Pour fonctionner en dessous de 0 °C, le boîtier nécessite un SSD industriel et une bonne circulation de l’air.",
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Processeur",
+          "description": "Intel Celeron J4105 ou J6412, quatre cœurs dans les deux cas"
+        },
+        {
+          "icon": "Network",
+          "title": "Réseau",
+          "description": "4 ports RJ45 2,5 GbE avec contrôleurs Intel I225 (Intel I226 en option)"
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Stockage",
+          "description": "1 emplacement pour SSD mSATA et 1 connecteur SATA 3.0"
+        }
+      ]
+    },
+    "it": {
+      "tagline": "Dispositivo di rete con quattro porte 2,5 GbE e Intel Celeron J4105 o J6412",
+      "description": "MCSRB1 dispone di quattro porte Ethernet da 2,5 GbE, contrassegnate da ETH0 a ETH3, e di una porta console RJ45 separata. Per la connessione wireless si può scegliere una scheda Wi-Fi o un modulo 4G o 5G. Wi-Fi e rete mobile si usano in alternativa.",
+      "highlights": [
+        "Intel Celeron J4105 / J6412",
+        "4 × 2,5 GbE RJ45",
+        "DDR4 · fino a 8 GB",
+        "4G / 5G opzionale"
+      ],
+      "specs": [
+        {
+          "label": "Modello",
+          "value": "MCSRB1"
+        },
+        {
+          "label": "Processore",
+          "value": "Intel Celeron J4105 o J6412, entrambi a quattro core"
+        },
+        {
+          "label": "Memoria",
+          "value": "1 slot SO-DIMM DDR4, fino a 8 GB"
+        },
+        {
+          "label": "Rete",
+          "value": "4 porte RJ45 da 2,5 GbE con controller Intel I225 (Intel I226 opzionale)"
+        },
+        {
+          "label": "Console",
+          "value": "1 porta console RJ45 separata dalle quattro porte Ethernet"
+        },
+        {
+          "label": "USB",
+          "value": "2 × USB 3.0"
+        },
+        {
+          "label": "Uscita video",
+          "value": "Grafica Intel integrata, 1 uscita VGA"
+        },
+        {
+          "label": "Archiviazione",
+          "value": "1 slot per SSD mSATA e 1 connettore SATA 3.0"
+        },
+        {
+          "label": "Espansione wireless",
+          "value": "1 slot Mini PCIe per una scheda Wi-Fi o 4G a formato ridotto o intero. 1 slot M.2 per un modulo 5G. Wi-Fi e rete mobile non possono funzionare contemporaneamente."
+        },
+        {
+          "label": "Indicatori e comandi",
+          "value": "LED di stato anteriori, LED di alimentazione e attività del disco posteriori, pulsante di ripristino"
+        },
+        {
+          "label": "BIOS",
+          "value": "BIOS AMI EFI"
+        },
+        {
+          "label": "Avvio e ripristino",
+          "value": "Accensione automatica, avvio programmato, Wake-on-LAN, avvio PXE e timer watchdog"
+        },
+        {
+          "label": "Alimentazione",
+          "value": "12 V CC, 4 A, presa cilindrica da 5,5 × 2,5 mm"
+        },
+        {
+          "label": "Telaio",
+          "value": "Lamiera verniciata con raffreddamento a ventola"
+        },
+        {
+          "label": "Dimensioni",
+          "value": "200 × 175 × 40 mm"
+        },
+        {
+          "label": "Peso",
+          "value": "1,1 kg in versione barebone, 1,5 kg a sistema completo"
+        },
+        {
+          "label": "Dimensioni dell’imballaggio",
+          "value": "330 × 230 × 80 mm"
+        },
+        {
+          "label": "Temperatura di esercizio",
+          "value": "Da 0 a 50 °C con HDD commerciale o da −20 a 50 °C con SSD industriale. È necessaria la circolazione dell’aria."
+        },
+        {
+          "label": "Umidità",
+          "value": "Umidità relativa dal 5 al 90%, senza condensa"
+        },
+        {
+          "label": "Certificazioni",
+          "value": "La brochure riporta CE, CCC, FCC e RoHS. Verificare la validità per la configurazione ordinata."
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrb1/front.webp",
+          "title": "MCSRB1 · Porte Ethernet, console, USB e VGA"
+        },
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrb1/rear.webp",
+          "title": "MCSRB1 · Indicatori di stato"
+        }
+      ],
+      "specificationHeading": "Specifiche tecniche di MCSRB1",
+      "featureHeading": "Rete e archiviazione",
+      "advantageSummary": "I controller Intel I225 sono di serie. Intel I226 è disponibile come opzione. Per lavorare sotto 0 °C occorre un SSD industriale. Lasciare spazio intorno al telaio per la circolazione dell’aria.",
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Processore",
+          "description": "Intel Celeron J4105 o J6412, entrambi a quattro core"
+        },
+        {
+          "icon": "Network",
+          "title": "Rete",
+          "description": "4 porte RJ45 da 2,5 GbE con controller Intel I225 (Intel I226 opzionale)"
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Archiviazione",
+          "description": "1 slot per SSD mSATA e 1 connettore SATA 3.0"
+        }
+      ]
+    },
+    "es": {
+      "tagline": "Equipo de red con cuatro puertos de 2,5 GbE e Intel Celeron J4105 o J6412",
+      "description": "El MCSRB1 incorpora cuatro puertos Ethernet de 2,5 GbE, identificados como ETH0 a ETH3, y un puerto de consola RJ45 independiente. Para la conexión inalámbrica se puede elegir una tarjeta Wi-Fi o un módulo 4G o 5G. El Wi-Fi y la red móvil se usan por separado.",
+      "highlights": [
+        "Intel Celeron J4105 / J6412",
+        "4 × 2,5 GbE RJ45",
+        "DDR4 · hasta 8 GB",
+        "4G / 5G opcional"
+      ],
+      "specs": [
+        {
+          "label": "Modelo",
+          "value": "MCSRB1"
+        },
+        {
+          "label": "Procesador",
+          "value": "Intel Celeron J4105 o J6412, ambos de cuatro núcleos"
+        },
+        {
+          "label": "Memoria",
+          "value": "1 ranura SO-DIMM DDR4, hasta 8 GB"
+        },
+        {
+          "label": "Red",
+          "value": "4 puertos RJ45 de 2,5 GbE con controladores Intel I225 (Intel I226 opcional)"
+        },
+        {
+          "label": "Consola",
+          "value": "1 puerto de consola RJ45 independiente de los cuatro puertos Ethernet"
+        },
+        {
+          "label": "USB",
+          "value": "2 × USB 3.0"
+        },
+        {
+          "label": "Salida de vídeo",
+          "value": "Gráficos Intel integrados, 1 salida VGA"
+        },
+        {
+          "label": "Almacenamiento",
+          "value": "1 ranura para SSD mSATA y 1 conector SATA 3.0"
+        },
+        {
+          "label": "Expansión inalámbrica",
+          "value": "1 ranura Mini PCIe para una tarjeta Wi-Fi o 4G de tamaño medio o completo. 1 ranura M.2 para un módulo 5G. El Wi-Fi y la red móvil no se pueden usar al mismo tiempo."
+        },
+        {
+          "label": "Indicadores y controles",
+          "value": "Indicadores LED de estado en la parte frontal, LED de alimentación y actividad del disco en la parte posterior, botón de reinicio"
+        },
+        {
+          "label": "BIOS",
+          "value": "BIOS AMI EFI"
+        },
+        {
+          "label": "Arranque y recuperación",
+          "value": "Encendido automático, arranque programado, Wake-on-LAN, arranque PXE y temporizador watchdog"
+        },
+        {
+          "label": "Alimentación",
+          "value": "12 V CC, 4 A, conector cilíndrico de 5,5 × 2,5 mm"
+        },
+        {
+          "label": "Carcasa",
+          "value": "Chapa metálica pintada con refrigeración por ventilador"
+        },
+        {
+          "label": "Dimensiones",
+          "value": "200 × 175 × 40 mm"
+        },
+        {
+          "label": "Peso",
+          "value": "1,1 kg en versión barebone, 1,5 kg con el equipo completo"
+        },
+        {
+          "label": "Dimensiones del embalaje",
+          "value": "330 × 230 × 80 mm"
+        },
+        {
+          "label": "Temperatura de funcionamiento",
+          "value": "De 0 a 50 °C con un HDD comercial o de −20 a 50 °C con un SSD industrial. Se requiere circulación de aire."
+        },
+        {
+          "label": "Humedad",
+          "value": "Del 5 al 90 % de humedad relativa, sin condensación"
+        },
+        {
+          "label": "Certificaciones",
+          "value": "El folleto indica CE, CCC, FCC y RoHS. Confirme su validez para la configuración solicitada."
+        }
+      ],
+      "galleryCards": [
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrb1/front.webp",
+          "title": "MCSRB1 · Puertos Ethernet, de consola, USB y VGA"
+        },
+        {
+          "image": "/assets/products/firewall/reviewed/mcsrb1/rear.webp",
+          "title": "MCSRB1 · Indicadores de estado"
+        }
+      ],
+      "specificationHeading": "Especificaciones técnicas del MCSRB1",
+      "featureHeading": "Red y almacenamiento",
+      "advantageSummary": "Los controladores Intel I225 vienen de serie. Los Intel I226 son opcionales. Para trabajar por debajo de 0 °C se necesita un SSD industrial. Deje espacio alrededor de la carcasa para que circule el aire.",
+      "features": [
+        {
+          "icon": "Cpu",
+          "title": "Procesador",
+          "description": "Intel Celeron J4105 o J6412, ambos de cuatro núcleos"
+        },
+        {
+          "icon": "Network",
+          "title": "Red",
+          "description": "4 puertos RJ45 de 2,5 GbE con controladores Intel I225 (Intel I226 opcional)"
+        },
+        {
+          "icon": "HardDrive",
+          "title": "Almacenamiento",
+          "description": "1 ranura para SSD mSATA y 1 conector SATA 3.0"
+        }
+      ]
+    }
+  },
+  "sourceBrochure": "软路由SR/MCSRB1 brochure.pdf",
+  "sourceSha256": "9de92312b82e5ef83c54888f9ac9e40fa08c727eecbec1d8eb79f9247f1a6d31",
+  "specifications": [
+    {
+      "label": "Model",
+      "value": "MCSRB1"
+    },
+    {
+      "label": "CPU",
+      "value": "Intel Celeron J4105 or J6412, both quad-core"
+    },
+    {
+      "label": "Memory",
+      "value": "1 × DDR4 SO-DIMM slot, up to 8 GB"
+    },
+    {
+      "label": "Network",
+      "value": "4 × 2.5GbE RJ45 with Intel I225 controllers (Intel I226 optional)"
+    },
+    {
+      "label": "Console",
+      "value": "1 × RJ45 console port, separate from the four Ethernet ports"
+    },
+    {
+      "label": "USB",
+      "value": "2 × USB 3.0"
+    },
+    {
+      "label": "Display",
+      "value": "Integrated Intel graphics, 1 × VGA output"
+    },
+    {
+      "label": "Storage",
+      "value": "1 × mSATA SSD slot and 1 × SATA 3.0 connector"
+    },
+    {
+      "label": "Wireless expansion",
+      "value": "1 × Mini PCIe for a half-size or full-size Wi-Fi or 4G card. 1 × M.2 for a 5G module. Wi-Fi and cellular connections are mutually exclusive."
+    },
+    {
+      "label": "Indicators and controls",
+      "value": "Front status LEDs, rear power and drive activity LEDs, reset button"
+    },
+    {
+      "label": "BIOS",
+      "value": "AMI EFI BIOS"
+    },
+    {
+      "label": "Startup and recovery",
+      "value": "Automatic power-on, scheduled startup, Wake-on-LAN, PXE boot and watchdog timer"
+    },
+    {
+      "label": "Power",
+      "value": "12 V DC, 4 A, 5.5 × 2.5 mm barrel jack"
+    },
+    {
+      "label": "Enclosure",
+      "value": "Painted sheet metal with fan cooling"
+    },
+    {
+      "label": "Dimensions",
+      "value": "200 × 175 × 40 mm"
+    },
+    {
+      "label": "Weight",
+      "value": "1.1 kg barebone, 1.5 kg fully assembled"
+    },
+    {
+      "label": "Package size",
+      "value": "330 × 230 × 80 mm"
+    },
+    {
+      "label": "Operating temperature",
+      "value": "0 to 50 °C with a commercial HDD or −20 to 50 °C with an industrial SSD. Airflow required."
+    },
+    {
+      "label": "Humidity",
+      "value": "5–90% RH, non-condensing"
+    },
+    {
+      "label": "Certifications",
+      "value": "CE, CCC, FCC and RoHS listed in the brochure. Confirm coverage for the ordered configuration."
+    }
+  ]
+}

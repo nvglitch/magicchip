@@ -523,5 +523,9 @@ export const modelThumbnails: Record<string, { image: string; source: string }> 
   "mcnuc-6": {
     "image": "/assets/products/thumbnails/mcnuc-6.webp",
     "source": "/assets/products/commercial/dpc/mcnuc-6/front.webp"
+  },
+  "mcsrb1": {
+    "image": "/assets/products/thumbnails/mcsrb1.webp",
+    "source": "/assets/products/firewall/reviewed/mcsrb1/front.webp"
   }
 };

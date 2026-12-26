@@ -83,7 +83,7 @@ assert.equal(matchSearch(fixture([{ label: 'Dimensions', value: '159 × 80 × 13
 assert(matchSearch(power('65 W USB-C PD input'), '65W'));
 assert(matchSearch(power('65W USB-C PD input'), '65 W'));
 const products = siteSearchIndex.filter(e => e.type === 'product');
-assert.equal(products.length, 166);
+assert.equal(products.length, 167);
 assert(products.every(e => e.specs?.length));
 assert.equal(new Set(products.map(e => e.href)).size, products.length);
 for (const query of ['MCDPC2', 'Core Ultra 96GB Thunderbolt 4', 'Dampfkammer', 'chambre à vapeur', 'camera di vapore', 'cámara de vapor']) {
@@ -137,7 +137,7 @@ for (const entry of products) assert.equal(searchSite(entry.title)[0]?.href, ent
   assert(searchSite('MCIPCB9 DDR3L').some(entry => entry.href.endsWith('#sku-type-a')));
   assert(searchSite('MCIPCB9 J4125 DDR4').some(entry => entry.href.endsWith('#sku-type-b')));
   assert(!reviewed.some(item => ['mcipcb16', 'mcsrg31f'].includes(item.id)));
-  for (const id of ['mcipca1', 'mcipca2', 'mcipcb11', 'mcipcb9', 'mcsrg1', 'mcsrg2']) {
+  for (const id of ['mcipca1', 'mcipca2', 'mcipcb11', 'mcipcb9', 'mcsrb1', 'mcsrg1', 'mcsrg2']) {
     const item = reviewed.find(item => item.id === id);
     assert(item);
     assert.equal(Object.keys(item.translations).length, 4);
@@ -155,6 +155,16 @@ for (const entry of products) assert.equal(searchSite(entry.title)[0]?.href, ent
 }
 const commercialNetworkModels = load('lib/commercial-catalog.ts').commercialCatalog.filter(item => item.series === '10G');
 const firewallNetworkModels = load('lib/firewall-catalog.ts').firewallCatalog;
+const mcsrb1 = firewallNetworkModels.find(item => item.id === 'mcsrb1');
+assert.equal(mcsrb1.series, '4L');
+assert.deepEqual(mcsrb1.specs, mcsrb1.specifications);
+const mcsrb1Path = '/products/firewall-mini-pc/mcsrb1';
+for (const query of ['MCSRB1 4LAN 2USB', 'MCSRB1 J4105', 'MCSRB1 J6412', 'MCSRB1 I225', 'MCSRB1 RJ45 console']) {
+  assert(searchSite(query).some(entry => entry.href === mcsrb1Path), query);
+}
+for (const query of ['MCSRB1 5LAN', 'MCSRB1 3USB']) {
+  assert(!searchSite(query).some(entry => entry.href === mcsrb1Path), query);
+}
 const tenGigabitIds = ['mcnas100', 'mcnas11', 'mcnas12', 'mcnas14a', 'mcnas14b', 'mcnash10', 'mcnash14', 'mcnash15', 'mcr10', 'mcr20', 'mcsrc26', 'mcsrh15'];
 assert.equal(commercialNetworkModels.map(item => item.id).sort().join(','), tenGigabitIds.join(','));
 assert(!firewallNetworkModels.some(item => tenGigabitIds.includes(item.id)));

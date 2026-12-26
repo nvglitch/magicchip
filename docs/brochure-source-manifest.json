@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "sourceRoot": "D:\\本地资源库\\电脑相关\\电脑册子归档\\ver2",
-  "observedAtUtc": "2026-12-21T10:02:30.959562+00:00",
+  "observedAtUtc": "2026-12-26T07:10:35.914350+00:00",
   "observationOnly": false,
-  "totalPdfCount": 120,
-  "inScopePdfCount": 112,
+  "totalPdfCount": 121,
+  "inScopePdfCount": 113,
   "statusCounts": {
     "deferred-by-user": 2,
     "excluded-custom": 7,
@@ -13,10 +13,10 @@
     "superseded-by-merged-brochure": 22,
     "superseded-by-relocated-brochure": 15,
     "superseded-by-renamed-brochure": 11,
-    "updated": 54,
+    "updated": 55,
     "verified-current": 49
   },
-  "previousObservation": "brochure-history/before-2026-12-21-mcsrn100-rename.json",
+  "previousObservation": "brochure-history/before-2026-12-26-mcsrb1-update.json",
   "files": [
     {
       "relativePath": "AIPC/MCAIPC1 brochure.pdf",
@@ -544,7 +544,7 @@
       "hrefs": [
         "/products/industrial-mini-pc/mcipcb1"
       ],
-      "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
+      "lastPendingReviewAtUtc": "2026-12-26T07:10:35.914350+00:00",
       "lastPendingReviewResult": "复核源册文字、SHA-256 和本地产品记录。既有疑点待确认。"
     },
     {
@@ -589,7 +589,7 @@
       "previousSha256": "9845fc0d5add7dc19109c423c471051a9deb471ac1d7de3cbff5fe76abeb7f9c",
       "observedAtUtc": "2026-11-19T02:12:01.644178+00:00",
       "partialUpdate": true,
-      "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
+      "lastPendingReviewAtUtc": "2026-12-26T07:10:35.914350+00:00",
       "lastPendingReviewResult": "复核源册文字、SHA-256 和本地产品记录。既有疑点待确认。",
       "lastPartialUpdate": {
         "sha256": "6945c7dc17a592ec197fab85fb61c0e3f5ee2941395330921e105831efd6ea3d",
@@ -636,7 +636,7 @@
       "changeSincePreviousObservation": "unchanged",
       "reviewedAtUtc": "2026-12-21T02:16:50.468819+00:00",
       "previousSha256": "747e9e9214d76ab83c66e2fb5e187602209091d79eda292e1b8134cd0f5b8c4b",
-      "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
+      "lastPendingReviewAtUtc": "2026-12-26T07:10:35.914350+00:00",
       "lastPendingReviewResult": "复核源册文字、SHA-256 和本地产品记录。既有疑点待确认。"
     },
     {
@@ -739,7 +739,7 @@
       "hrefs": [
         "/products/industrial-mini-pc/mcipcb15"
       ],
-      "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
+      "lastPendingReviewAtUtc": "2026-12-26T07:10:35.914350+00:00",
       "lastPendingReviewResult": "复核源册文字、SHA-256 和本地产品记录。既有疑点待确认。"
     },
     {
@@ -987,7 +987,7 @@
       "hrefs": [
         "/products/industrial-mini-pc/mcipcb2"
       ],
-      "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
+      "lastPendingReviewAtUtc": "2026-12-26T07:10:35.914350+00:00",
       "lastPendingReviewResult": "复核源册文字、SHA-256 和本地产品记录。既有疑点待确认。"
     },
     {
@@ -1088,7 +1088,7 @@
       ],
       "reviewedAtUtc": "2026-12-21T02:16:50.468819+00:00",
       "notes": "已同步明确的网口和存储参数；册子将 N5105 芯片组误写为 Alder Lake-N，待来源核实。 2026-12-18 再核对相同指纹册子和官网对应参数，上述资料疑点仍存在；保留原应用指纹。 2026-12-21 再核对相同指纹及对应网站参数，既有疑点仍在。",
-      "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
+      "lastPendingReviewAtUtc": "2026-12-26T07:10:35.914350+00:00",
       "lastPendingReviewResult": "复核源册文字、SHA-256 和本地产品记录。既有疑点待确认。"
     },
     {
@@ -1109,7 +1109,7 @@
       ],
       "reviewedAtUtc": "2026-12-21T02:16:50.468819+00:00",
       "notes": "CPU/平台命名与芯片组表述冲突，未照搬存疑项目。 2026-12-18 再核对相同指纹册子和官网对应参数，上述资料疑点仍存在；保留原应用指纹。 2026-12-21 再核对相同指纹及对应网站参数，既有疑点仍在。",
-      "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
+      "lastPendingReviewAtUtc": "2026-12-26T07:10:35.914350+00:00",
       "lastPendingReviewResult": "复核源册文字、SHA-256 和本地产品记录。既有疑点待确认。"
     },
     {
@@ -1657,8 +1657,8 @@
       "notes": "新版参数表列 4 个 RJ45，两张后板参考照片各显示 2 个。新版内存表缺少 11 代规格。页面已标明订购时确认，应用指纹保留在此前完整核实版本。 2026-12-18 再核对相同指纹册子和官网对应参数，上述资料疑点仍存在；保留原应用指纹。 2026-12-21 再核对相同指纹及对应网站参数，既有疑点仍在。",
       "previousSha256": "9de88443cbf0b1795d08159ac9a753ab206596a89d78840db5cc69394835efd0",
       "partialUpdate": true,
-      "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
-      "lastPendingReviewResult": "两种后板和无争议参数已核对并同步。四网口与参考照片不一致，11 代内存未列规格。",
+      "lastPendingReviewAtUtc": "2026-12-26T07:10:35.914350+00:00",
+      "lastPendingReviewResult": "复核源册文字、SHA-256 和本地产品记录。既有疑点待确认。",
       "lastPartialUpdate": "新增 10 USB / 6 COM 和 6 USB / 12 COM 两个配置，使用新版正面、后面板、尺寸图及五语规格。"
     },
     {
@@ -2853,7 +2853,7 @@
       "status": "pending-confirmation",
       "partialUpdate": true,
       "partialAppliedAtUtc": "2026-10-13T09:54:12.159012+00:00",
-      "lastPendingReviewAtUtc": "2026-12-03T01:48:17.812608+00:00",
+      "lastPendingReviewAtUtc": "2026-12-26T07:10:35.914350+00:00",
       "lastPendingReviewResult": "复核源册文字、SHA-256 和本地产品记录。既有疑点待确认。"
     },
     {
@@ -2889,6 +2889,26 @@
       "status": "deferred-by-user",
       "reviewedAtUtc": "2026-10-13T09:54:12.159012+00:00",
       "notes": "用户于 2026-10-13 明确要求暂不上架 N4。册子内存速率及显示版本有冲突，未生成网页、图片或路由。首次扫描曾观察到该文件，最终复核已不在来源目录；保留历史观察记录。"
+    },
+    {
+      "relativePath": "软路由SR/MCSRB1 brochure.pdf",
+      "sizeBytes": 2474519,
+      "modifiedAtUtc": "2026-12-24T06:35:52.176786+00:00",
+      "observedSha256": "9de92312b82e5ef83c54888f9ac9e40fa08c727eecbec1d8eb79f9247f1a6d31",
+      "appliedSha256": "9de92312b82e5ef83c54888f9ac9e40fa08c727eecbec1d8eb79f9247f1a6d31",
+      "excluded": false,
+      "present": true,
+      "status": "updated",
+      "changeSincePreviousObservation": "new",
+      "modelIds": [
+        "mcsrb1"
+      ],
+      "hrefs": [
+        "/products/firewall-mini-pc/mcsrb1"
+      ],
+      "reviewedAtUtc": "2026-12-26T07:10:35.914350+00:00",
+      "appliedAtUtc": "2026-12-26T07:10:35.914350+00:00",
+      "notes": "2026-12-26 新增防火墙 4L 独立型号 MCSRB1。4 个 2.5GbE RJ45，Intel I225 标配、I226 选配，独立 RJ45 控制台口另列。2 个 USB 3.0。按 HDD/工业 SSD 区分工作温度，Wi-Fi 与蜂窝网络互斥。原册两张面板图按原裁切和软蒙版输出透明 WebP，接口面板作为首图并生成透明预览。五语详情、分类、搜索、SEO、站点地图、生产构建及桌面与手机页面已验证。"
     },
     {
       "relativePath": "软路由SR/MCSRC26 brochure.pdf",
@@ -3048,7 +3068,7 @@
       "excluded": false,
       "present": true,
       "status": "updated",
-      "changeSincePreviousObservation": "new",
+      "changeSincePreviousObservation": "unchanged",
       "modelIds": [
         "mcsrn100"
       ],

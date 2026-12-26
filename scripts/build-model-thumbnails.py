@@ -26,13 +26,20 @@ def build(item):
     if not match: raise ValueError('No detail hero: '+item['href'])
     source=html.unescape(match[1]); assert source.startswith('/assets/'),source
     im=Image.open(ROOT/'public'/source.lstrip('/')).convert('RGBA')
-    bg=Image.new('RGBA',im.size,'white');bg.alpha_composite(im);im=bg.convert('RGB')
-    diff=ImageChops.difference(im,Image.new('RGB',im.size,'white'))
-    mask=diff.convert('L').point(lambda v:255 if v>24 else 0)
+    alpha=im.getchannel('A')
+    transparent=alpha.getextrema()[0]<255
+    if transparent:
+        mask=alpha
+    else:
+        im=im.convert('RGB')
+        diff=ImageChops.difference(im,Image.new('RGB',im.size,'white'))
+        mask=diff.convert('L')
+    mask=mask.point(lambda v:255 if v>24 else 0)
     box=mask.getbbox(); assert box,source
     im=im.crop(box);scale=min(576/im.width,320/im.height)
     im=im.resize((round(im.width*scale),round(im.height*scale)),Image.Resampling.LANCZOS)
-    canvas=Image.new('RGB',(640,400),'white');canvas.paste(im,((640-im.width)//2,(400-im.height)//2))
+    canvas=Image.new(im.mode,(640,400),(255,255,255,0) if transparent else 'white')
+    canvas.paste(im,((640-im.width)//2,(400-im.height)//2))
     mid=item['href'].split('/')[-1];target=f'/assets/products/thumbnails/{mid}.webp'
     dest=ROOT/'public'/target.lstrip('/');dest.parent.mkdir(parents=True,exist_ok=True);canvas.save(dest,'WEBP',quality=90)
     return mid,dict(image=target,source=source)

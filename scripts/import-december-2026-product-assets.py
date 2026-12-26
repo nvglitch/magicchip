@@ -1,4 +1,4 @@
-"""Render the six reviewed December brochures; never modify the source PDFs."""
+"""Render the reviewed December brochures, optionally selecting model IDs."""
 import importlib.util
 from pathlib import Path
 import sys
@@ -16,17 +16,19 @@ FILES = {
     'mcipcb9': '工控机IPC/B系列/MCIPCB9 brochure.pdf',
     'mcsrg1': '软路由SR/MCSRG1 Brochure.pdf',
     'mcsrg2': '软路由SR/MCSRG2 Brochure.pdf',
+    'mcsrb1': '软路由SR/MCSRB1 brochure.pdf',
 }
 sys.dont_write_bytecode = True
 module = importlib.util.spec_from_file_location('product_views', ROOT / 'scripts/pdf-product-images.py')
 helper = importlib.util.module_from_spec(module)
 module.loader.exec_module(helper)
 
-for model, relative in FILES.items():
+for model in sys.argv[1:] or FILES:
+    relative = FILES[model]
     source = SOURCE / relative
     reader = PdfReader(source)
     assert len(reader.pages) == 1 and model.upper() in reader.pages[0].extract_text()
-    if model in ('mcipca1', 'mcipca2', 'mcipcb11'):
+    if model in ('mcipca1', 'mcipca2', 'mcipcb11', 'mcsrb1'):
         views = helper.rendered_images(reader.pages[0], scale=6)
         if model == 'mcipcb11':
             # The smaller middle occurrence is an old processor badge, not a panel.
@@ -51,7 +53,9 @@ for model, relative in FILES.items():
     folder.mkdir(parents=True, exist_ok=True)
     for side, view in zip(('front', 'rear'), views):
         view.thumbnail((1050, 1050), Image.Resampling.LANCZOS)
-        canvas = Image.new('RGBA', (1200, 1200), 'white')
+        transparent = model == 'mcsrb1'
+        canvas = Image.new('RGBA', (1200, 1200), (255, 255, 255, 0) if transparent else 'white')
         canvas.alpha_composite(view, ((1200 - view.width) // 2, (1200 - view.height) // 2))
-        canvas.convert('RGB').save(folder / f'{side}.webp', 'WEBP', quality=92, method=4)
+        output = canvas if transparent else canvas.convert('RGB')
+        output.save(folder / f'{side}.webp', 'WEBP', quality=92, method=4)
     print(model, 'front / rear rendered')

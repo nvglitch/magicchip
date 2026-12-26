@@ -16,7 +16,7 @@ import { germanAiCopy } from '@/lib/ai-product-german';
 export const SITE_URL = 'https://szmagicchip.com';
 export const SITE_NAME = 'MagicChip';
 // Update this only when the published site or product catalog materially changes.
-export const SITE_CONTENT_LAST_UPDATED = new Date('2026-12-21T00:00:00.000Z');
+export const SITE_CONTENT_LAST_UPDATED = new Date('2026-12-26T00:00:00.000Z');
 export const DEFAULT_SOCIAL_IMAGE = '/assets/brand/og-default.png';
 
 export type SeoEntry = {
@@ -56,6 +56,13 @@ const productPageTitles: Partial<Record<string, Partial<Record<Language, string>
     fr: 'MCN1 Mini PC Intel N95/N100/N150',
     it: 'MCN1 Mini PC Intel N95/N100/N150',
     es: 'MCN1 Mini PC Intel N95/N100/N150',
+  },
+  '/products/firewall-mini-pc/mcsrb1': {
+    en: 'MCSRB1 4-Port 2.5GbE Firewall PC, J4105 or J6412',
+    de: 'MCSRB1 Firewall-PC mit 4 × 2,5 GbE, J4105 oder J6412',
+    fr: 'MCSRB1 PC pare-feu à 4 ports 2,5 GbE, J4105 ou J6412',
+    it: 'MCSRB1 PC firewall con 4 porte 2,5 GbE, J4105 o J6412',
+    es: 'MCSRB1 PC cortafuegos con 4 puertos 2,5 GbE, J4105 o J6412',
   },
   '/products/commercial-mini-pc/mcnuc-6': {
     en: 'MCNUC-6 Core Ultra H RTX 4060 Mini PC',
